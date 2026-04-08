@@ -1,0 +1,63 @@
+
+services:
+  scraper:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hiring-scraper
+    image: hiring-scraper:latest
+    volumes:
+      - ./data:/app/data
+      - ./config_sf_startups.yaml:/app/config_sf_startups.yaml:ro
+    environment:
+      - PYTHONUNBUFFERED=1
+    profiles:
+      - run
+    command: python3 scrape_parallel.py
+
+  interactive:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hiring-interactive
+    image: hiring-scraper:latest
+    volumes:
+      - ./data:/app/data
+      - ./config_sf_startups.yaml:/app/config_sf_startups.yaml:ro
+    stdin_open: true
+    tty: true
+    profiles:
+      - interactive
+    command: python3 scrape_interactive.py
+
+  viewer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hiring-viewer
+    image: hiring-scraper:latest
+    ports:
+      - "8765:8765"
+    volumes:
+      - ./data:/app/data
+    profiles:
+      - viewer
+    command: python3 serve_results.py --port 8765
+
+  # Run scraper then viewer
+  full:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hiring-full
+    image: hiring-scraper:latest
+    ports:
+      - "8765:8765"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    profiles:
+      - full
+    command: |
+      sh -c "python3 scrape_parallel.py && python3 serve_results.py --port 8765"

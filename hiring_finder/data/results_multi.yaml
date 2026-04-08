@@ -1,0 +1,315 @@
+summary:
+  total_jobs: 7503
+  total_filtered: 0
+  companies_scraped: 74
+  companies_with_jobs: 49
+  companies_with_filtered_jobs: 0
+  filters:
+    location:
+    - San Francisco
+    - New York
+    - Seattle
+    remote_only: false
+    include_interns: false
+    ai_ml_keywords: ai engineer|ml|machine learning|llm|agent|data scientist|research|platform|sre
+  generated_at: 2026-04-08 15:23
+  sources:
+    greenhouse_api: 7421
+    company: 82
+companies:
+  Abacus AI:
+    count: 10
+    ai_ml_count: 0
+    jobs: []
+  Adept:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Aeva:
+    count: 4
+    ai_ml_count: 0
+    jobs: []
+  Anduril:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Anthropic:
+    count: 424
+    ai_ml_count: 0
+    jobs: []
+  Apex:
+    count: 2
+    ai_ml_count: 0
+    jobs: []
+  Axiom:
+    count: 14
+    ai_ml_count: 0
+    jobs: []
+  Cerebras:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Character.AI:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Clarifai:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  ClickHouse:
+    count: 167
+    ai_ml_count: 0
+    jobs: []
+  Cloudflare:
+    count: 506
+    ai_ml_count: 0
+    jobs: []
+  Cohere:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Comet:
+    count: 6
+    ai_ml_count: 0
+    jobs: []
+  Cribl:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  CrowdStrike:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Databricks:
+    count: 853
+    ai_ml_count: 0
+    jobs: []
+  Datadog:
+    count: 428
+    ai_ml_count: 0
+    jobs: []
+  Dataiku:
+    count: 54
+    ai_ml_count: 0
+    jobs: []
+  Dragos:
+    count: 29
+    ai_ml_count: 0
+    jobs: []
+  EdgeDB:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Elastic:
+    count: 208
+    ai_ml_count: 0
+    jobs: []
+  ElevenLabs:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Fastly:
+    count: 54
+    ai_ml_count: 0
+    jobs: []
+  Figma:
+    count: 155
+    ai_ml_count: 0
+    jobs: []
+  Fivetran:
+    count: 160
+    ai_ml_count: 0
+    jobs: []
+  Groq:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Hugging Face:
+    count: 10
+    ai_ml_count: 0
+    jobs: []
+  IAI:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Impulse:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Inflection:
+    count: 4
+    ai_ml_count: 0
+    jobs: []
+  Lightricks:
+    count: 29
+    ai_ml_count: 0
+    jobs: []
+  Magic:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Materialize:
+    count: 4
+    ai_ml_count: 0
+    jobs: []
+  Mercury:
+    count: 58
+    ai_ml_count: 0
+    jobs: []
+  Mistral AI:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  MongoDB:
+    count: 434
+    ai_ml_count: 0
+    jobs: []
+  NVIDIA:
+    count: 7
+    ai_ml_count: 0
+    jobs: []
+  Neon:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  New Relic:
+    count: 57
+    ai_ml_count: 0
+    jobs: []
+  Nexus:
+    count: 3
+    ai_ml_count: 0
+    jobs: []
+  Okta:
+    count: 370
+    ai_ml_count: 0
+    jobs: []
+  OpenAI:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Outrider:
+    count: 3
+    ai_ml_count: 0
+    jobs: []
+  Palantir:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Palo Alto Networks:
+    count: 1
+    ai_ml_count: 0
+    jobs: []
+  Perplexity AI:
+    count: 10
+    ai_ml_count: 0
+    jobs: []
+  PlanetScale:
+    count: 5
+    ai_ml_count: 0
+    jobs: []
+  Pure Storage:
+    count: 350
+    ai_ml_count: 0
+    jobs: []
+  Replicate:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Rocket Lab:
+    count: 260
+    ai_ml_count: 0
+    jobs: []
+  Rubrik:
+    count: 183
+    ai_ml_count: 0
+    jobs: []
+  Runway:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Scale AI:
+    count: 168
+    ai_ml_count: 0
+    jobs: []
+  SentinelOne:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Shield:
+    count: 10
+    ai_ml_count: 0
+    jobs: []
+  Shield AI:
+    count: 10
+    ai_ml_count: 0
+    jobs: []
+  Sierra:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Snorkel:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  SpaceX:
+    count: 1550
+    ai_ml_count: 0
+    jobs: []
+  Stability AI:
+    count: 15
+    ai_ml_count: 0
+    jobs: []
+  Sumo Logic:
+    count: 41
+    ai_ml_count: 0
+    jobs: []
+  SuperAnnotate:
+    count: 10
+    ai_ml_count: 0
+    jobs: []
+  Symbolic AI:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Tanium:
+    count: 88
+    ai_ml_count: 0
+    jobs: []
+  Tenable:
+    count: 0
+    ai_ml_count: 0
+    jobs: []
+  Together AI:
+    count: 51
+    ai_ml_count: 0
+    jobs: []
+  Turso:
+    count: 10
+    ai_ml_count: 0
+    jobs: []
+  Typeface:
+    count: 29
+    ai_ml_count: 0
+    jobs: []
+  Vercel:
+    count: 78
+    ai_ml_count: 0
+    jobs: []
+  Weave:
+    count: 12
+    ai_ml_count: 0
+    jobs: []
+  Yugabyte:
+    count: 22
+    ai_ml_count: 0
+    jobs: []
+  Zscaler:
+    count: 295
+    ai_ml_count: 0
+    jobs: []
+  xAI:
+    count: 252
+    ai_ml_count: 0
+    jobs: []

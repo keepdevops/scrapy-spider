@@ -1,0 +1,8 @@
+__pycache__
+*.pyc
+*.pyo
+.git
+.gitignore
+venv
+scrapy_hiring_env
+*.log

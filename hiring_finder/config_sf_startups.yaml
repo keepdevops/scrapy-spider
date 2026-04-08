@@ -1,0 +1,36 @@
+crawler:
+  name: "sf_bay_area_ai_startups"
+
+  companies:
+    - name: "OpenAI"
+      careers_url: "https://openai.com/careers"
+      allowed_domain: "openai.com"
+    - name: "Anthropic"
+      careers_url: "https://www.anthropic.com/careers"
+      allowed_domain: "anthropic.com"
+    - name: "Scale AI"
+      careers_url: "https://scale.com/careers"
+      allowed_domain: "scale.com"
+    - name: "Perplexity AI"
+      careers_url: "https://www.perplexity.ai/hub/careers"
+      allowed_domain: "perplexity.ai"
+
+  startup_sources:
+    - name: "Wellfound Bay Area AI"
+      base_url: "https://wellfound.com/jobs?locations=san-francisco-bay-area"
+      allowed_domain: "wellfound.com"
+
+  roles_to_match:
+    - "software engineer"
+    - "ai"
+    - "machine learning"
+    - "python"
+    - "llm"
+    - "research scientist"
+
+  playwright:
+    wait_for_selector: "div.job-card, article.job, a[href*='/jobs/'], .greenhouse-job"
+    timeout: 60000
+
+  max_pages_per_source: 30
+  download_delay: 4.0

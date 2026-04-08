@@ -1,0 +1,1223 @@
+{
+  "summary": {
+    "total_jobs": 11544,
+    "total_filtered": 103,
+    "companies_scraped": 91,
+    "companies_with_jobs": 57,
+    "companies_with_filtered_jobs": 21,
+    "filters": {
+      "location": [
+        "Remote",
+        "Bay Area"
+      ],
+      "remote_only": false,
+      "include_interns": false,
+      "ai_ml_keywords": "ai engineer|ml|machine learning|llm|agent|data scientist|research|platform|sre"
+    },
+    "generated_at": "2026-04-08 23:18",
+    "sources": {
+      "greenhouse_api": 11289,
+      "company": 12,
+      "lever_api": 243
+    }
+  },
+  "companies": {
+    "A16Z": {
+      "count": 21,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Abacus AI": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Adept": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Aeva": {
+      "count": 4,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Airtable": {
+      "count": 57,
+      "ai_ml_count": 3,
+      "jobs": [
+        {
+          "title": "AI Agent Architect, Customer Experience",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/airtable/jobs/8409168002",
+          "description": "Airtable is the no-code app platform that empowers people closest to the work to accelerate their most critical business processes. More than 500,000 organizations, including 80% of the Fortune 100, rely on Airtable to transform how work gets done.",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Software Engineer, Infrastructure (2-8 YOE)",
+          "location": "San Francisco, CA; New York, NY; Remote - US (Seattle, WA only)",
+          "url": "https://job-boards.greenhouse.io/airtable/jobs/8400373002",
+          "description": "Airtable is the no-code app platform that empowers people closest to the work to accelerate their most critical business processes. More than 500,000 organizations, including 80% of the Fortune 100, rely on Airtable to transform how work gets done.",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Software Engineer, Infrastructure (8+ YOE)",
+          "location": "San Francisco, CA; New York, NY; Remote - US (Seattle, WA only)",
+          "url": "https://job-boards.greenhouse.io/airtable/jobs/8400388002",
+          "description": "Airtable is the no-code app platform that empowers people closest to the work to accelerate their most critical business processes. More than 500,000 organizations, including 80% of the Fortune 100, rely on Airtable to transform how work gets done.",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Anduril": {
+      "count": 1800,
+      "ai_ml_count": 1,
+      "jobs": [
+        {
+          "title": "Senior Machine Learning Engineer, Sentry Tower",
+          "location": "Irvine, California, United States; Remote",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/4927589007?gh_jid=4927589007",
+          "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Anthropic": {
+      "count": 423,
+      "ai_ml_count": 8,
+      "jobs": [
+        {
+          "title": "Infrastructure Tax Lead",
+          "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5123851008",
+          "description": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quick",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "IT Systems Engineer, Corporate Systems & Infrastructure",
+          "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/4887952008",
+          "description": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quick",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Research Engineer, Agents",
+          "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/4017544008",
+          "description": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quick",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Research Engineer, Environment Scaling",
+          "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/4951064008",
+          "description": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quick",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Research Engineer/Research Scientist, Pre-training",
+          "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/4616971008",
+          "description": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quick",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Research Engineer, Reward Models Platform",
+          "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5024831008",
+          "description": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quick",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Research Engineer, Universes",
+          "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5061517008",
+          "description": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quick",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Research Scientist, Reward Models",
+          "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5024835008",
+          "description": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quick",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Apex": {
+      "count": 2,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Asana": {
+      "count": 149,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Axiom": {
+      "count": 14,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Braze": {
+      "count": 182,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Brex": {
+      "count": 252,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Calendly": {
+      "count": 21,
+      "ai_ml_count": 2,
+      "jobs": [
+        {
+          "title": "Machine Learning Engineer",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/calendly/jobs/8381613002",
+          "description": "What\u2019s in it for you?&nbsp; Ready to make a serious impact? Millions of people already rely on Calendly, and we\u2019re still in the midst of exciting product growth \u2014 it\u2019s a fantastic time to join u",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Machine Learning Engineer",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/calendly/jobs/8494187002",
+          "description": "What\u2019s in it for you?&nbsp; Ready to make a serious impact? Millions of people already rely on Calendly, and we\u2019re still in the midst of exciting product growth \u2014 it\u2019s a fantastic time to join u",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Cerebras": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Character.AI": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Clarifai": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "ClickHouse": {
+      "count": 167,
+      "ai_ml_count": 14,
+      "jobs": [
+        {
+          "title": "Cloud Platform Engineer - Control Plane",
+          "location": "United States (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5802320004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Cloud Platform Engineer - Control Plane",
+          "location": "Netherlands (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5802319004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Backend Engineer - Infrastructure (ClickPipes)",
+          "location": "Canada (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5776994004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Infrastructure Engineer - Postgres",
+          "location": "United States (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5706417004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Infrastructure Engineer - Postgres",
+          "location": "India (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5717944004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Software Engineer - Cloud Infrastructure",
+          "location": "United States(Remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5819674004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Software Engineer - Cloud Infrastructure",
+          "location": "Singapore (Remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5819676004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Software Engineer - Cloud Infrastructure",
+          "location": "Canada(Remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5819679004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Software Engineer - Cloud Infrastructure",
+          "location": "Amsterdam(Remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5819678004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Software Engineer - Cloud Infrastructure",
+          "location": "London(Remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5819677004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Software Engineer (Infrastructure) - HyperDX",
+          "location": "Germany (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5727347004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Software Engineer (Infrastructure) - HyperDX",
+          "location": "United States (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5727344004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Software Engineer (Infrastructure) - HyperDX",
+          "location": "Netherlands (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5727345004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Software Engineer (Infrastructure) - HyperDX",
+          "location": "United Kingdom (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5727346004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Cloudflare": {
+      "count": 506,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Cohere": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Comet": {
+      "count": 6,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Cribl": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "CrowdStrike": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Databricks": {
+      "count": 854,
+      "ai_ml_count": 2,
+      "jobs": [
+        {
+          "title": "AI Engineer - FDE (Forward Deployed Engineer)",
+          "location": "Remote - India",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8099751002",
+          "description": "CSQ326R35 Mission The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks. We deliver professional services engagements to help our custome",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Principal Data Scientist",
+          "location": "Remote - California; San Francisco, California; Seattle, Washington",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8456277002",
+          "description": "RDQ427R169 While candidates in the listed locations are encouraged for this role, we are open to remote candidates in other locations. Databricks is looking for a Principal Data Scientist to",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Datadog": {
+      "count": 430,
+      "ai_ml_count": 6,
+      "jobs": [
+        {
+          "title": "Senior AI Engineer - APM Integrations",
+          "location": "Germany, Remote; Italy, Remote; Spain, Remote",
+          "url": "https://careers.datadoghq.com/detail/7582805/?gh_jid=7582805",
+          "description": "IDM is the team that works on Datadog APM integrations: the parts that connect Datadog to the tools and services customers use. The team\u2019s job is to make it easier for engineers to build and maintain integrations over time, and to keep quality and reliability high.&nbsp;You will ",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Technical Curriculum Developer - Cloud Infrastructure",
+          "location": "California, USA, Remote; New York, USA, Remote",
+          "url": "https://careers.datadoghq.com/detail/7555494/?gh_jid=7555494",
+          "description": "As a Senior Technical Curriculum Developer, you will join our Customer Education &amp; Training team to deliver exceptional cloud engineering learning content to our customers, including the Datadog Learning Center, workshops, and certifications. You will work closely with both o",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff AI Engineer - MCP Services",
+          "location": "Portugal, Remote",
+          "url": "https://careers.datadoghq.com/detail/7627410/?gh_jid=7627410",
+          "description": "Datadog\u2019s MCP team is scaling the capabilities of our MCP Services \u2014 an interface that enables external agents like Claude and Cursor, as well as internal Datadog AI Agents, to interact with Datadog data. As a Staff Engineer, you\u2019ll play a critical role in evolving this agent-fri",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff AI Engineer - MCP Services",
+          "location": "France, Remote; Germany, Remote; Ireland, Remote; Italy, Remote; Spain, Remote; Switzerland, Remote",
+          "url": "https://careers.datadoghq.com/detail/7627404/?gh_jid=7627404",
+          "description": "Datadog\u2019s MCP team is scaling the capabilities of our MCP Services \u2014 an interface that enables external agents like Claude and Cursor, as well as internal Datadog AI Agents, to interact with Datadog data. As a Staff Engineer, you\u2019ll play a critical role in evolving this agent-fri",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff AI Engineer - Notebooks ",
+          "location": "Portugal, Remote",
+          "url": "https://careers.datadoghq.com/detail/7627445/?gh_jid=7627445",
+          "description": "We're looking for a Staff Software Engineer with deep experience in AI/ML to join the Notebooks team. Datadog Notebooks provide a flexible tool for ad-hoc data analysis, collaborative investigations, and technical documentation. Its fluidity makes it an ideal surface for agents a",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff AI Engineer - Notebooks ",
+          "location": "France, Remote; Germany, Remote; Ireland, Remote; Italy, Remote; Spain, Remote; Switzerland, Remote",
+          "url": "https://careers.datadoghq.com/detail/7627429/?gh_jid=7627429",
+          "description": "We're looking for a Staff Software Engineer with deep experience in AI/ML to join the Notebooks team. Datadog Notebooks provide a flexible tool for ad-hoc data analysis, collaborative investigations, and technical documentation. Its fluidity makes it an ideal surface for agents a",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Dataiku": {
+      "count": 54,
+      "ai_ml_count": 2,
+      "jobs": [
+        {
+          "title": "General Manager - Agent Process Engineering",
+          "location": "United Kingdom, London; United States, Remote",
+          "url": "https://job-boards.greenhouse.io/dataiku/jobs/5728707004",
+          "description": "Dataiku is the Platform for AI Success, the enterprise orchestrati",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Infrastructure Engineer",
+          "location": "France, Paris; France, Remote; Germany, Berlin - Remote; Netherlands, Remote; United Kingdom, London; United Kingdom, Remote",
+          "url": "https://job-boards.greenhouse.io/dataiku/jobs/5753150004",
+          "description": "Dataiku is the Platform for AI Success, the enterprise orchestrati",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Dragos": {
+      "count": 29,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "EdgeDB": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Elastic": {
+      "count": 210,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "ElevenLabs": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Fastly": {
+      "count": 53,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Figma": {
+      "count": 156,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Fivetran": {
+      "count": 160,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Groq": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Hugging Face": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "IAI": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Impulse": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Inflection": {
+      "count": 4,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Intercom": {
+      "count": 190,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Klaviyo": {
+      "count": 242,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Lightricks": {
+      "count": 29,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Loom": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Magic": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Materialize": {
+      "count": 4,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Mercury": {
+      "count": 58,
+      "ai_ml_count": 4,
+      "jobs": [
+        {
+          "title": "Senior Data Scientist - Banking",
+          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+          "url": "https://job-boards.greenhouse.io/mercury/jobs/5799320004",
+          "description": "In the 1950s, Norman Borlaug embarked on an effort to breed a new type of wheat that was disease resistant and had higher yields. In the outskirts of Mexico City, he combined his background of agricultural research and theoretical knowledge with careful experimentation and dilige",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Infrastructure Engineer",
+          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+          "url": "https://job-boards.greenhouse.io/mercury/jobs/5832466004",
+          "description": "Imagine being a pioneer, venturing through the uncharted territories of the cloud. You're not just navigating; you're shaping the landscape, constructing robust architectures that withstand the tests of time and scale. At Mercury, your mission, should you choose to accept it, is ",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Machine Learning Engineer",
+          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+          "url": "https://job-boards.greenhouse.io/mercury/jobs/5639559004",
+          "description": "Before 1965, it was extremely difficult and time-consuming to analyze complicated signals, like radio or images.&nbsp; You could solve it, but you had to throw a ton of compute at it.&nbsp; That all changed with the invention of the Fast Fourier transform, which could efficiently",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Product Manager - API & Agentic Banking",
+          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+          "url": "https://job-boards.greenhouse.io/mercury/jobs/5867562004",
+          "description": "At Mercury, we are building the banking* stack for startups and doing so with a focus on building a high-craft, simple, and powerful product experience.&nbsp; We believe the future of financial software is infrastructure that works on your behalf. Mercury's API is",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Miro": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Mistral AI": {
+      "count": 147,
+      "ai_ml_count": 27,
+      "jobs": [
+        {
+          "title": "AI Engineer, Product",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/c79ff8ed-6689-4dda-aec6-979a5dc767d0",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied AI Engineer, Fullstack Software Engineer - EMEA",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/aceffeba-c4e9-4b3b-adff-e7e78b986c5c",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily working life. </div",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied AI Engineer, Senior/Staff Devops/SRE - EMEA",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/3e51d533-1f2d-48e3-9a2b-33fc7e8b0c0c",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily working life. </div",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied AI Engineer, Senior/Staff Fullstack Software Engineer - Singapore",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/5538042e-f157-4a2c-a9ee-e412de9ba761",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily working life. </div",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied AI,  Senior/Staff Forward Deployed Machine Learning Engineer - Singapore",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/5993e633-2c23-4054-801e-1da4c2adadc5",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily worki",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied AI, AI Engineer for Mistral",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/3d9a6ece-1f8c-4e0b-a275-fde6300ed1f8",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily worki",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied AI, Forward Deployed Machine Learning Engineer - EMEA",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/77f6fd1b-65cf-45d8-9b68-594c62732f62",
+          "description": "About The Job Mistral AI is seeking a Applied AI Engineer to facilitate the adoption of its products among customers and collaborate with them to address complex technical challenges. </d",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied AI, Forward Deployed Machine Learning Engineer - Montreal",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/a73cb128-b07e-437c-b82d-57b06661c52b",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily working life. </div",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied AI, Forward Deployed Machine Learning Engineer - Morocco",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/cb2137e6-d6b1-47d7-8450-6370a61f2b79",
+          "description": "About The Job Mistral AI is seeking a Applied AI Engineer to facilitate the adoption of its products among customers and collaborate with them to address complex technical challenges. </d",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied AI, Forward Deployed Machine Learning Engineer- Singapore",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/6fc7ccb5-47bb-4eab-aea0-55929403315d",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily working life. </div",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied AI, Technical Lead - Forward Deployed AI Engineer",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/ebfdc0da-13fd-4ae9-9861-bedb5ff493ea",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily working life.",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied AI, Technical Lead, Forward Deployed AI Engineer - EMEA",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/e2cf255f-49c8-4630-afe0-7f665f51f01f",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily worki",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied AI, Technical Lead, Forward Deployed AI Engineer - Montreal",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/042d7b29-279b-48e2-a44b-c7bdc3180dab",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily worki",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied Scientist / Research Engineer - EMEA",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/b7ae8fc4-5779-4ad2-8f5b-632b4d9498cf",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily working life. </div",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied Scientist / Research Engineer - Multimodal (Come to Singapore)",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/825819e9-dc32-4eb5-9d9b-1b8dbbcb1496",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily working life. </div",
+          "source": "lever_api"
+        },
+        {
+          "title": "Applied Scientist / Research Engineer - Singapore",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/c41d9d9e-f0ea-4621-a4a9-3f10dfa9ae84",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily working life. </div",
+          "source": "lever_api"
+        },
+        {
+          "title": "CyberSecurity Team Lead, Infrastructure and Application",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/c9b75928-dd48-4432-b6f1-fc0b24e51657",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily",
+          "source": "lever_api"
+        },
+        {
+          "title": "Data Scientist",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/bf5bcae2-839b-492e-a5bc-11d4427ee843",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time and enhance learning and creativity. Our technology is designed to integrate seamlessly into",
+          "source": "lever_api"
+        },
+        {
+          "title": "Infrastructure Solution Architect - EMEA",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/1d8de5a6-9794-4919-9c43-b2494e6cfa0f",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily",
+          "source": "lever_api"
+        },
+        {
+          "title": "Infrastructure Solution Architect - US",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/01384cb8-1218-4116-a040-2c97eb1a300b",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily",
+          "source": "lever_api"
+        },
+        {
+          "title": "Machine Learning Engineer, Open-Source Software - Paris/London",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/ef4c26fc-3fdb-4dd2-a64e-95264ee769dd",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily",
+          "source": "lever_api"
+        },
+        {
+          "title": "Research Engineer - Robotics",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/ef744f52-3ceb-42f1-84f6-1c8bde220eb1",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily worki",
+          "source": "lever_api"
+        },
+        {
+          "title": "Research Engineer, Machine Learning",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/bada0014-0f32-4370-b55f-81c5595c7339",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily working life.",
+          "source": "lever_api"
+        },
+        {
+          "title": "Research Engineer, Machine Learning - Paris/London/Zurich/Warsaw",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/07447e1d-7900-46d4-b61b-186f2f76847f",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily working life.",
+          "source": "lever_api"
+        },
+        {
+          "title": "Research Platform Engineer - Paris/London",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/df0d75c1-97ef-4e50-85e6-0ffd8f5b7d7c",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily working life.",
+          "source": "lever_api"
+        },
+        {
+          "title": "Software Engineer, Deployment Infrastructure",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/31364497-4081-454a-b50c-12d15daf6876",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily worki",
+          "source": "lever_api"
+        },
+        {
+          "title": "Software Engineer, Enterprise Agents",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/mistral/3eef7a1f-cd9d-430e-ac67-9d52534c346a",
+          "description": "About Mistral At Mistral AI, we believe in the power of AI to simplify tasks, save time, and enhance learning and creativity. Our technology is designed to integrate seamlessly into daily",
+          "source": "lever_api"
+        }
+      ]
+    },
+    "MongoDB": {
+      "count": 434,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "NVIDIA": {
+      "count": 7,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Neon": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "New Relic": {
+      "count": 57,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Nexus": {
+      "count": 3,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Okta": {
+      "count": 370,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "OpenAI": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Outrider": {
+      "count": 3,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Palantir": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Palo Alto Networks": {
+      "count": 1,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Perplexity AI": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Plaid": {
+      "count": 96,
+      "ai_ml_count": 6,
+      "jobs": [
+        {
+          "title": "Data Scientist - Fraud",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/plaid/619ed4a1-1bfb-4ad9-8309-b073135ec771",
+          "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We\u2019re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid",
+          "source": "lever_api"
+        },
+        {
+          "title": "Data Scientist - Network Value",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/plaid/18503c02-17a0-4c47-98c8-155b0b6ccc2a",
+          "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We\u2019re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid",
+          "source": "lever_api"
+        },
+        {
+          "title": "Senior Data Scientist - Data Foundations & AI",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/plaid/0512e257-f07a-481e-8496-d2f86e6caf1a",
+          "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We\u2019re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid",
+          "source": "lever_api"
+        },
+        {
+          "title": "Senior Machine Learning Engineer - Fraud (Research Scientist)",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/plaid/e28926e1-4d8d-4419-95e2-42ade249e998",
+          "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We\u2019re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid",
+          "source": "lever_api"
+        },
+        {
+          "title": "Senior Machine Learning Engineer - Payments",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/plaid/b7d3a770-946b-4b08-92d3-e02506742066",
+          "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We\u2019re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tool",
+          "source": "lever_api"
+        },
+        {
+          "title": "Senior Software Engineer - Data Infrastructure",
+          "location": "Bay Area / Remote",
+          "url": "https://jobs.lever.co/plaid/05b0ae3f-ec60-48d6-ae27-1bd89d928c47",
+          "description": "We believe that the way people interact with their finances will drastically improve in the next few years. We\u2019re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid",
+          "source": "lever_api"
+        }
+      ]
+    },
+    "PlanetScale": {
+      "count": 5,
+      "ai_ml_count": 1,
+      "jobs": [
+        {
+          "title": "Software Engineer - Infrastructure",
+          "location": "San Francisco Bay Area or Remote",
+          "url": "https://job-boards.greenhouse.io/planetscale/jobs/4036240009",
+          "description": "PlanetScale is growing rapidly and reinventing the database space. The PlanetScale platform offers both Postgres and Vitess clusters. Vitess, an open-source database clustering system for horizontal scaling of MySQL, enables businesses to efficiently handle large-scale data workl",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Pure Storage": {
+      "count": 349,
+      "ai_ml_count": 1,
+      "jobs": [
+        {
+          "title": "Applied AI Engineer",
+          "location": "Remote, United States",
+          "url": "https://job-boards.greenhouse.io/purestorage/jobs/7644129",
+          "description": "We\u2019re in an unbelievably exciting area of tech and are fundamentally reshaping the data storage industry. Here, you lead with innovative thinking, grow along with us, and join the smartest team in the industry. This type of work\u2014",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Replicate": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Rocket Lab": {
+      "count": 259,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Rubrik": {
+      "count": 183,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Runway": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Scale AI": {
+      "count": 168,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "SentinelOne": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Shield": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Shield AI": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Sierra": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Snorkel": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "SpaceX": {
+      "count": 1547,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Square": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Stability AI": {
+      "count": 15,
+      "ai_ml_count": 3,
+      "jobs": [
+        {
+          "title": "Multimodal Generative AI Researcher",
+          "location": "Remote",
+          "url": "http://stability.ai/careers?gh_jid=4770256101",
+          "description": "Multimodal Generative AI Researcher Location: Remote&nbsp; About the Role We\u2019re looking for a Research Scientist with deep expertise in <str",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Research Scientist \u2013 Controlled 3D Generation",
+          "location": "Remote",
+          "url": "http://stability.ai/careers?gh_jid=4711065101",
+          "description": "Research Scientist \u2013 Controlled 3D Generation Location: Remote About the Role We\u2019re seeking a Research Scientist passionate about 3D",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Research Scientist \u2013 VLM Generalist",
+          "location": "Remote",
+          "url": "http://stability.ai/careers?gh_jid=4711066101",
+          "description": "Research Scientist \u2013 VLM Generalist Location: Remote&nbsp; About the Role We\u2019re looking for a Research Scientist with deep expertise in <str",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Stripe": {
+      "count": 495,
+      "ai_ml_count": 5,
+      "jobs": [
+        {
+          "title": "Engineering Program Manager, Infrastructure",
+          "location": "Remote in the US",
+          "url": "https://stripe.com/jobs/search?gh_jid=7747178",
+          "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Machine Learning Engineer, Stripe Assistant ",
+          "location": "Seattle; San Francisco; New York City; Remote",
+          "url": "https://stripe.com/jobs/search?gh_jid=7629052",
+          "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to a",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Product Manager, ML Foundations and GenAI",
+          "location": "Seattle, San Francisco, New York, US - Remote",
+          "url": "https://stripe.com/jobs/search?gh_jid=7517535",
+          "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to a",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Product Manager, Stripe Infrastructure",
+          "location": "Remote in the US",
+          "url": "https://stripe.com/jobs/search?gh_jid=6651889",
+          "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to a",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Staff Product Designer, Agentic Commerce",
+          "location": "SF, Seattle, New York, Remote in the US",
+          "url": "https://stripe.com/jobs/search?gh_jid=7688069",
+          "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to a",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Sumo Logic": {
+      "count": 41,
+      "ai_ml_count": 1,
+      "jobs": [
+        {
+          "title": "Staff Threat Research Engineer",
+          "location": "Remote, USA",
+          "url": "https://job-boards.greenhouse.io/sumologic/jobs/7505134",
+          "description": "Mission Threat Labs\u2019 mission is to keep our customers safe from cybersecurity attacks. We do this by advancing the art and science of detection: turning threat intelligence and threat research into practical, high\u2011quality detections that pow",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "SuperAnnotate": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Symbolic AI": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Tanium": {
+      "count": 88,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Tenable": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Toast": {
+      "count": 278,
+      "ai_ml_count": 2,
+      "jobs": [
+        {
+          "title": " Senior Manager, Data Science and Machine Learning",
+          "location": "Remote, US",
+          "url": "https://careers.toasttab.com/jobs?gh_jid=7452435",
+          "description": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. As a Senior Engineering Manager for ML &amp; AI, you will partner across the R&am",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Software Engineer - Application Infrastructure",
+          "location": "Remote, USA",
+          "url": "https://careers.toasttab.com/jobs?gh_jid=7727235",
+          "description": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. We are looking for an experienced software engineer to play a critical role in furthe",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Together AI": {
+      "count": 51,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Turso": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Twilio": {
+      "count": 135,
+      "ai_ml_count": 8,
+      "jobs": [
+        {
+          "title": "Machine Learning Engineer",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7702644",
+          "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Infrastructure Engineer",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7474040",
+          "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Manager, Platform Engineering - Secure Supply Chain",
+          "location": "Remote - Canada",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7708025",
+          "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Manager, Platform Engineering - Secure Supply Chain",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7755317",
+          "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Software Engineer (L3) Infrastructure",
+          "location": "Remote - Canada",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7767260",
+          "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Machine Learning Engineer (L4)",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7716287",
+          "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Machine Learning Engineer (L4)",
+          "location": "Remote - India",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7520997",
+          "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Software Engineer - LLM / AI Agents",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7351031",
+          "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Typeface": {
+      "count": 29,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Vercel": {
+      "count": 78,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Weave": {
+      "count": 12,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Webflow": {
+      "count": 47,
+      "ai_ml_count": 4,
+      "jobs": [
+        {
+          "title": "Lead AI Engineer, Enterprise AI Operations",
+          "location": "U.S. Remote",
+          "url": "https://job-boards.greenhouse.io/webflow/jobs/7689676",
+          "description": "At Webflow, we\u2019re building the world\u2019s leading AI-native Digital Experience Platform, and we\u2019re doing it as a remote-first company built on trust, transparency, and a whole lot of creativity. This work takes grit, because we move fast, without ever sacrificing craft or quality. O",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Security Engineer, Infrastructure & Automation",
+          "location": "U.S. Remote",
+          "url": "https://job-boards.greenhouse.io/webflow/jobs/7689341",
+          "description": "At Webflow, we\u2019re building the world\u2019s leading AI-native Digital Experience Platform, and we\u2019re doing it as a remote-first company built on trust, transparency, and a whole lot of creativity. This work takes grit, because we move fast, without ever sacrificing craft or quality. O",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Staff Engineer - Infrastructure and Architecture",
+          "location": "CA Remote (BC & ON only); U.S. Remote",
+          "url": "https://job-boards.greenhouse.io/webflow/jobs/7670863",
+          "description": "At Webflow, we\u2019re building the world\u2019s leading AI-native Digital Experience Platform, and we\u2019re doing it as a remote-first company built on trust, transparency, and a whole lot of creativity. This work takes grit, because we move fast, without ever sacrificing craft or quality. O",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Distributed Systems Engineer - Collaboration",
+          "location": "U.S. Remote",
+          "url": "https://job-boards.greenhouse.io/webflow/jobs/7630474",
+          "description": "At Webflow, we\u2019re building the world\u2019s leading AI-native Digital Experience Platform, and we\u2019re doing it as a remote-first company built on trust, transparency, and a whole lot of creativity. This work takes grit, because we move fast, without ever sacrificing craft or quality. O",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Yugabyte": {
+      "count": 22,
+      "ai_ml_count": 1,
+      "jobs": [
+        {
+          "title": "Staff Platform Engineer (Control Plane)",
+          "location": "Remote, USA",
+          "url": "https://job-boards.greenhouse.io/yugabyte/jobs/4656184006",
+          "description": "At Yugabyte , we are on a mission to become the default transactional database for enterprises building cloud-native applications. YugabyteDB is our PostgreSQL-compatible distributed database for cloud-native apps. Resil",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "Zapier": {
+      "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Zscaler": {
+      "count": 295,
+      "ai_ml_count": 2,
+      "jobs": [
+        {
+          "title": "Sr. Staff Program Manager - Cloud Infrastructure Services",
+          "location": "Remote - USA; San Jose, California, USA",
+          "url": "https://job-boards.greenhouse.io/zscaler/jobs/5056483007",
+          "description": "About Zscaler Zscaler accelerates digital transformation to ensure our customers can be more agile, efficient, resilient, and secure. As an AI-forward enterprise , we are c",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Technical Program Manager - Hosted Infrastructure Operations",
+          "location": "Remote - Netherlands",
+          "url": "https://job-boards.greenhouse.io/zscaler/jobs/5065968007",
+          "description": "About Zscaler Zscaler accelerates digital transformation to ensure our customers can be more agile, efficient, resilient, and secure. As an AI-forward enterprise , we are c",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
+    "xAI": {
+      "count": 252,
+      "ai_ml_count": 0,
+      "jobs": []
+    }
+  }
+}
