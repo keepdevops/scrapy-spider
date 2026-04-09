@@ -65,6 +65,8 @@
         .job-card h4 a:hover { text-decoration: underline; }
         .job-card .meta { display: flex; gap: 15px; font-size: 0.85rem; color: #94a3b8; margin-bottom: 10px; flex-wrap: wrap; }
         .job-card .meta span { display: flex; align-items: center; gap: 5px; }
+        .job-card .salary { background: #22c55e; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
+        .job-card .salary.high { background: #f59e0b; }
         .job-card .description { font-size: 0.9rem; color: #cbd5e1; line-height: 1.5; }
         .job-card .footer { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; flex-wrap: wrap; gap: 10px; }
         .job-card .source { background: #334155; padding: 3px 8px; border-radius: 4px; font-size: 0.75rem; color: #94a3b8; }
@@ -110,6 +112,13 @@
                 </select>
                 <select id="companyFilter">
                     <option value="">All Companies</option>
+                </select>
+                <select id="salaryFilter">
+                    <option value="">All Salaries</option>
+                    <option value="300">$300k+</option>
+                    <option value="275">$275k+</option>
+                    <option value="250">$250k+</option>
+                    <option value="200">$200k+</option>
                 </select>
                 <input type="text" id="locationFilter" placeholder="Location (e.g., Remote, Bay Area)">
             </div>
@@ -200,9 +209,10 @@
             
             // Stats
             const stats = data.summary || {};
+            const highPayCount = data.high_paying_jobs ? data.high_paying_jobs.length : 0;
             document.getElementById('stats').innerHTML = `
-                <div class="stat-card"><div class="value">${stats.total_jobs || 0}</div><div class="label">Total Jobs</div></div>
-                <div class="stat-card"><div class="value">${stats.total_filtered || allJobs.length}</div><div class="label">Showing</div></div>
+                <div class="stat-card"><div class="value">${stats.total_jobs_found || stats.total_jobs || 0}</div><div class="label">Total Jobs</div></div>
+                <div class="stat-card"><div class="value">${highPayCount}</div><div class="label">$300k+ Jobs</div></div>
                 <div class="stat-card"><div class="value">${Object.keys(data.companies || {}).length}</div><div class="label">Companies</div></div>
                 <div class="stat-card"><div class="value">${allJobs.filter(j => j.source === 'greenhouse_api').length}</div><div class="label">via API</div></div>
             `;
@@ -225,6 +235,7 @@
             const searchText = document.getElementById('jobSearch').value.toLowerCase();
             const sourceFilter = document.getElementById('sourceFilter').value;
             const companyFilter = document.getElementById('companyFilter').value;
+            const salaryFilter = document.getElementById('salaryFilter').value;
             const locationFilter = document.getElementById('locationFilter').value.toLowerCase();
             
             let totalJobs = 0;
@@ -246,6 +257,12 @@
                     if (searchText && !searchStr.includes(searchText)) return false;
                     if (currentFilter && !title.includes(currentFilter)) return false;
                     if (sourceFilter && job.source !== sourceFilter) return false;
+                    if (salaryFilter) {
+                        const salary = job.salary_range || '';
+                        const minSalary = parseInt(salaryFilter) * 1000;
+                        const match = salary.match(/\$(\d{2,3})/);
+                        if (!match || parseInt(match[1]) * 1000 < minSalary) return false;
+                    }
                     if (locationFilter && !loc.includes(locationFilter)) return false;
                     
                     return true;
@@ -263,15 +280,16 @@
                         <div class="company-jobs">
                             ${jobs.map(job => `
                                 <div class="job-card">
-                                    <h4><a href="${job.url || '#'}" target="_blank">${job.title || 'N/A'}</a></h4>
+                                    <h4><a href="${job.job_url || '#'}" target="_blank">${job.job_title || 'N/A'}</a></h4>
+                                    ${job.salary_range ? `<div class="meta"><span class="salary">${job.salary_range}</span></div>` : ''}
                                     <div class="meta">
                                         <span>📍 ${job.location || 'N/A'}</span>
                                         <span>🏢 ${company}</span>
                                     </div>
-                                    ${job.description ? `<div class="description">${job.description.substring(0, 150)}...</div>` : ''}
+                                    ${job.description_snippet ? `<div class="description">${job.description_snippet.substring(0, 150)}...</div>` : ''}
                                     <div class="footer">
                                         <span class="source">${job.source || 'unknown'}</span>
-                                        <a href="${job.url || '#'}" target="_blank" class="btn">Apply →</a>
+                                        <a href="${job.job_url || '#'}" target="_blank" class="btn">Apply →</a>
                                     </div>
                                 </div>
                             `).join('')}
@@ -304,6 +322,7 @@
             document.getElementById('jobSearch').value = '';
             document.getElementById('sourceFilter').value = '';
             document.getElementById('companyFilter').value = '';
+            document.getElementById('salaryFilter').value = '';
             document.getElementById('locationFilter').value = '';
             currentFilter = '';
             document.querySelectorAll('.tag').forEach(t => t.classList.remove('active'));
@@ -371,6 +390,7 @@
         
         document.getElementById('sourceFilter').addEventListener('change', renderJobs);
         document.getElementById('companyFilter').addEventListener('change', renderJobs);
+        document.getElementById('salaryFilter').addEventListener('change', renderJobs);
         document.getElementById('locationFilter').addEventListener('input', () => {
             clearTimeout(searchTimeout);
             searchTimeout = setTimeout(renderJobs, 300);
