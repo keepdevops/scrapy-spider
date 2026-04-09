@@ -1,8 +1,113 @@
 summary:
-  total_hiring_companies: 4
-  total_jobs_found: 206
-  generated_at: 2026-04-09 10:23
+  total_hiring_companies: 8
+  total_jobs_found: 316
+  generated_at: 2026-04-09 11:17
 companies:
+  Amazon AI:
+    job_count: 17
+    jobs:
+    - job_title: Machine Learning
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Machine Learning Science
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Project/Program/Product Management--Technical(40)40 jobs
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: SDE-Machine Learning, AgentCore
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Sr. Machine Learning Engineer, Special Projects
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Machine Learning Engineer, Ad Response Prediction
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Knowledge of machine learning model architecture and inference
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Machine Learning Engineer, GenAI, Amazon Connect
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Knowledge of Machine Learning and LLM fundamentals, including transformer architecture, training/inference lifecycles, and optimization techniques
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Applied Scientist, Brand Protection Machine Learning
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Machine Learning Engineer II, Special Projects
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Machine Learning Engineer, AWS Applied AI Solution
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Applied Scientist, Brand Protection Machine Learning
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Machine Learning Engineer II, Shopping Conversation Foundation
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Hands-on experience with deep learning and/or machine learning methods (e.g. for training, fine tuning, and inference)
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Sr. Machine Learning Engineer, AWS Applied AI Solution
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Knowledge of Machine Learning and LLM fundamentals, including transformer architecture, training/inference lifecycles, and optimization techniques
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Machine Learning Science
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Project/Program/Product Management--Technical(40)40 jobs
+      salary_range: $200,000 - $300,000
+      source: company
   Anthropic:
     job_count: 2
     jobs:
@@ -10,70 +115,637 @@ companies:
       location: Bay Area / Remote
       job_url: https://www.anthropic.com/engineering
       description_snippet: Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Engineering at Anthropic
       location: Bay Area / Remote
       job_url: https://www.anthropic.com/engineering
       description_snippet: Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
-  OpenAI:
-    job_count: 9
+  Apple AI:
+    job_count: 52
     jobs:
-    - job_title: Research Scientist
+    - job_title: Senior Software Engineer, SDLC Analytics
       location: Bay Area / Remote
-      job_url: https://openai.com/careers
-      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
-      salary_range: ''
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
       source: company
-    - job_title: Research Engineer
+    - job_title: Senior Software Engineer, SDLC Analytics 200650958-0836
       location: Bay Area / Remote
-      job_url: https://openai.com/careers
-      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
-      salary_range: ''
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 958-083
       source: company
-    - job_title: Research Engineer, Codex
+    - job_title: Senior Software Engineer, Apple Services Engineering - Commerce
       location: Bay Area / Remote
-      job_url: https://openai.com/careers
-      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
-      salary_range: ''
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
       source: company
-    - job_title: Research Engineer, Frontier Evals & Environments
+    - job_title: Senior Software Engineer, Apple Services Engineering - Commerce 200656755-0836
       location: Bay Area / Remote
-      job_url: https://openai.com/careers
-      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
-      salary_range: ''
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 755-083
       source: company
-    - job_title: Research Scientist
+    - job_title: Senior Engineering Manager, Apple Data Platform
       location: Bay Area / Remote
-      job_url: https://openai.com/careers
-      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
-      salary_range: ''
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
       source: company
-    - job_title: Research EngineerResearchSan Francisco
+    - job_title: Senior Engineering Manager, Apple Data Platform 200656390-0836
       location: Bay Area / Remote
-      job_url: https://openai.com/careers/research-engineer-san-francisco/
-      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
-      salary_range: ''
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 390-083
       source: company
-    - job_title: Research Engineer, CodexResearchSan Francisco
+    - job_title: Backend Software Engineer (Golang)
       location: Bay Area / Remote
-      job_url: https://openai.com/careers/research-engineer-codex-san-francisco/
-      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
-      salary_range: ''
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
       source: company
-    - job_title: Research Engineer, Frontier Evals & EnvironmentsResearchSan Francisco
+    - job_title: Backend Software Engineer (Golang) 200656749-0157
       location: Bay Area / Remote
-      job_url: https://openai.com/careers/research-engineer-frontier-evals-and-environments-san-francisco/
-      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
-      salary_range: ''
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 749-015
       source: company
-    - job_title: Research ScientistResearchSan Francisco
+    - job_title: Backend Software Engineer (Golang)
       location: Bay Area / Remote
-      job_url: https://openai.com/careers/research-scientist-san-francisco/
-      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
-      salary_range: ''
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Backend Software Engineer (Golang) 200656749-3543
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 749-354
+      source: company
+    - job_title: Server-Side Software Engineer – ASE Enterprise
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Server-Side Software Engineer – ASE Enterprise 200656381-3337
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 381-333
+      source: company
+    - job_title: Senior Software Engineer, SDLC Analytics
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200650958-0836/senior-software-engineer-sdlc-analytics?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Facilities Chief Engineer, Data Center Operations
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200642894-1902/facilities-chief-engineer-data-center-operations?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Senior Software Engineer, Apple Services Engineering - Commerce
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656755-0836/senior-software-engineer-apple-services-engineering-commerce?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: ASO Global Training Program Manager
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656754-0157/aso-global-training-program-manager?team=CUST
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $275,000 - $350,000+
+      source: company
+    - job_title: Senior Engineering Manager, Apple Data Platform
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656390-0836/senior-engineering-manager-apple-data-platform?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Associate Creative Director, Experience Design
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200626822-3956/associate-creative-director-experience-design?team=MKTG
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Backend Software Engineer (Golang)
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656749-0157/backend-software-engineer-golang?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Backend Software Engineer (Golang)
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656749-3543/backend-software-engineer-golang?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Server-Side Software Engineer – ASE Enterprise
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656381-3337/server-side-software-engineer-ase-enterprise?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Software Image Quality Engineer - Creativity Apps
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200645394-0836/software-image-quality-engineer-creativity-apps?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Senior Art Director
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200627399-3401/senior-art-director?team=MKTG
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Engineering Program Manager, Siri
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656788-0836/engineering-program-manager-siri?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Software OS Developer Engineer
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656765-0836/software-os-developer-engineer?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: SoC Power Flow Methodology Engineer
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200645463-0157/soc-power-flow-methodology-engineer?team=HRDWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: SoC Power Flow Methodology Engineer
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200645463-0505/soc-power-flow-methodology-engineer?team=HRDWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: SoC Power Flow Methodology Engineer
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200645463-0836/soc-power-flow-methodology-engineer?team=HRDWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Senior Software Engineer, SDLC Analytics
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200650958-0836/senior-software-engineer-sdlc-analytics?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Facilities Chief Engineer, Data Center Operations
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200642894-1902/facilities-chief-engineer-data-center-operations?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Senior Software Engineer, Apple Services Engineering - Commerce
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656755-0836/senior-software-engineer-apple-services-engineering-commerce?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: ASO Global Training Program Manager
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656754-0157/aso-global-training-program-manager?team=CUST
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $275,000 - $350,000+
+      source: company
+    - job_title: Senior Engineering Manager, Apple Data Platform
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656390-0836/senior-engineering-manager-apple-data-platform?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Associate Creative Director, Experience Design
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200626822-3956/associate-creative-director-experience-design?team=MKTG
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Backend Software Engineer (Golang)
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656749-0157/backend-software-engineer-golang?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Backend Software Engineer (Golang)
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656749-3543/backend-software-engineer-golang?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Server-Side Software Engineer – ASE Enterprise
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656381-3337/server-side-software-engineer-ase-enterprise?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Software Image Quality Engineer - Creativity Apps
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200645394-0836/software-image-quality-engineer-creativity-apps?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Senior Art Director
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200627399-3401/senior-art-director?team=MKTG
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Engineering Program Manager, Siri
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656788-0836/engineering-program-manager-siri?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Software OS Developer Engineer
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200656765-0836/software-os-developer-engineer?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: SoC Power Flow Methodology Engineer
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200645463-0157/soc-power-flow-methodology-engineer?team=HRDWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: SoC Power Flow Methodology Engineer
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200645463-0505/soc-power-flow-methodology-engineer?team=HRDWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: SoC Power Flow Methodology Engineer
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200645463-0836/soc-power-flow-methodology-engineer?team=HRDWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Apple Leadership
+      location: Bay Area / Remote
+      job_url: https://www.apple.com/leadership/
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: ShareSenior Software Engineer, SDLC Analytics 200650958-0836
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 958-083
+      source: company
+    - job_title: ShareFacilities Chief Engineer, Data Center Operations 200642894-1902
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 894-190
+      source: company
+    - job_title: ShareSenior Software Engineer, Apple Services Engineering - Commerce 200656755-0836
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 755-083
+      source: company
+    - job_title: ShareASO Global Training Program Manager 200656754-0157
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 754-015
+      source: company
+    - job_title: ShareSenior Engineering Manager, Apple Data Platform 200656390-0836
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 390-083
+      source: company
+    - job_title: ShareAssociate Creative Director, Experience Design 200626822-3956
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 822-395
+      source: company
+    - job_title: Senior Software Engineer, SDLC AnalyticsSoftware and ServicesApr 09, 2026LocationCupertinoActions
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/en-us/details/200650958-0836/senior-software-engineer-sdlc-analytics?team=SFTWR
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $200,000 - $275,000
+      source: company
+  Google DeepMind:
+    job_count: 23
+    jobs:
+    - job_title: window["_F_toggles_default_HiringCportalFrontendUi"] = [0x3d380000, 0xf9adff, 0x2002166, ];
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: var _F_cssRowKey = 'boq-hiring.HiringCportalFrontendUi.f2OXrstgGD8.L.W.O';var _F_combinedSignature = 'AIJKeT4BXj1w1vijsv4LvKlXVyyN7Sd78Q';function _DumpException(e) {throw e;}
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: AI/ML Senior Software Engineer, Data Optimization and Platform
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $275,000 - $350,000+
+      source: company
+    - job_title: AI/ML Engineer, National Security, Google Public Sector
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: 6 years of experience building machine learning solutions and working with technical customers.
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Experience with frameworks for deep learning (e.g., Tensorflow, Jax, PyTorch, Ray, etc.), AI accelerators (e.g., TPUs, GPUs), model architectures (e.g., encoders, decoders, transformers), and using machine learning APIs.
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Experience with core GenAI concepts (LLM, Multi-Modal, Large Vision Models) and text, image, video, or audio generation.
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Software Engineer AI/ML Networking
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Experience with core GenAI concepts (e.g., LLM, Multi-Modal) and with text, image, or audio generation.
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Experience in machine learning or artificial intelligence.
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Staff Software Engineer, Generative AI, Core ML
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $275,000 - $350,000+
+      source: company
+    - job_title: 2 years of experience with GenAI techniques (e.g., Large Language Models (LLMs), Multi-Modal, Large Vision Models) or with GenAI-related concepts (language modeling, computer vision).
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Experience in Reinforcement Learning (RLHF, RLAIF) and LLM post-training techniques (SFT, DPO, PPO).
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Senior Software Engineer, ML Performance Infrastructure
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $275,000 - $350,000+
+      source: company
+    - job_title: 5 years of experience in the machine learning field.
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Technical Solutions Engineer, Artificial Intelligence/Machine Learning
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: 5 years of experience in a technical role such as Technical Support, Software Engineering, or Solutions Engineering.
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Experience with Artificial Intelligence (AI) concepts and Machine Learning (ML) techniques.
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Software Engineer, Adversarial ML, Red Team
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: 1 year of experience with machine learning algorithms, architecture or infrastructure.
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Senior Software Engineering Manager, Content Safety
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Software Engineer III, AI/ML, YouTube Ads, User Experiences
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: '1 year of experience with one or more of the following: reinforcement learning (e.g., sequential decision making), ML infrastructure, LLM fine tuning, or specialization in another ML field.'
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+  Meta:
+    job_count: 12
+    jobs:
+    - job_title: Software Engineering
+      location: Bay Area / Remote
+      job_url: https://www.metacareers.com/jobs/?teams[0]=Engineering&locations[0]=Menlo+Park
+      description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Software Engineering
+      location: Bay Area / Remote
+      job_url: https://www.metacareers.com/jobs/?teams[0]=Engineering&locations[0]=Menlo+Park
+      description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Software Engineering
+      location: Bay Area / Remote
+      job_url: https://www.metacareers.com/jobs/?teams[0]=Engineering&locations[0]=Menlo+Park
+      description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Software Engineering
+      location: Bay Area / Remote
+      job_url: https://www.metacareers.com/jobs/?teams[0]=Engineering&locations[0]=Menlo+Park
+      description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Software Engineering
+      location: Bay Area / Remote
+      job_url: https://www.metacareers.com/teams/technology/software-engineering
+      description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Software Engineering
+      location: Bay Area / Remote
+      job_url: https://www.metacareers.com/teams/technology/software-engineering
+      description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Software Engineering
+      location: Bay Area / Remote
+      job_url: https://www.metacareers.com/teams/technology/software-engineering
+      description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Software Engineering
+      location: Bay Area / Remote
+      job_url: https://www.metacareers.com/teams/technology/software-engineering
+      description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Technology TeamsArtificial IntelligenceCreativeInfrastructureMetaverse and WearablesProduct and Program ManagementResearch and DataSecuritySoftware Engineering
+      location: Bay Area / Remote
+      job_url: https://www.metacareers.com/teams/technology/ai
+      description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Software Engineering
+      location: Bay Area / Remote
+      job_url: https://www.metacareers.com/teams/technology/software-engineering
+      description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Software Engineering
+      location: Bay Area / Remote
+      job_url: https://www.metacareers.com/teams/technology/software-engineering
+      description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Software Engineering
+      location: Bay Area / Remote
+      job_url: https://www.metacareers.com/teams/technology/software-engineering
+      description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+      salary_range: $200,000 - $300,000
+      source: company
+  NVIDIA:
+    job_count: 15
+    jobs:
+    - job_title: Add intelligence and efficiency to your business with AI and machine learning
+      location: Bay Area / Remote
+      job_url: https://careers.nvidia.com/search/?location=San+Francisco+CA
+      description_snippet: Add intelligence and efficiency to your business with AI and machine learning
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Add intelligence and efficiency to your business with AI and machine learning
+      location: Bay Area / Remote
+      job_url: https://careers.nvidia.com/search/?location=San+Francisco+CA
+      description_snippet: Add intelligence and efficiency to your business with AI and machine learning
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Artificial Intelligence Computing Leadership from NVIDIA
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/
+      description_snippet: Page Not Found
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: JetsonLeading platform for autonomous machines and embedded applications
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/
+      description_snippet: Leading platform for autonomous machines and embedded applications
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Desktop ManagerEnhance multi-display productivity with NVIDIA RTX Desktop Manager
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/software/rtx-desktop-manager/
+      description_snippet: Simplify AI development with NVIDIA AI Workbench on GPUs
+      salary_range: $275,000 - $350,000+
+      source: company
+    - job_title: OverviewAdd intelligence and efficiency to your business with AI and machine learning
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/solutions/ai/
+      description_snippet: Add intelligence and efficiency to your business with AI and machine learning
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Computer Aided-EngineeringDevelop real-time interactive design using AI-accelerated real-time digital twins
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/solutions/cae/
+      description_snippet: Streamline building, operating, and connecting metaverse apps
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Architecture, Engineering, Construction & Operations
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/industries/aec/
+      description_snippet: Page Not Found
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Artificial Intelligence Computing Leadership from NVIDIA
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/
+      description_snippet: Page Not Found
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: JetsonLeading platform for autonomous machines and embedded applications
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/
+      description_snippet: Leading platform for autonomous machines and embedded applications
+      salary_range: $200,000 - $275,000
+      source: company
+    - job_title: Desktop ManagerEnhance multi-display productivity with NVIDIA RTX Desktop Manager
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/software/rtx-desktop-manager/
+      description_snippet: Simplify AI development with NVIDIA AI Workbench on GPUs
+      salary_range: $275,000 - $350,000+
+      source: company
+    - job_title: OverviewAdd intelligence and efficiency to your business with AI and machine learning
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/solutions/ai/
+      description_snippet: Add intelligence and efficiency to your business with AI and machine learning
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Computer Aided-EngineeringDevelop real-time interactive design using AI-accelerated real-time digital twins
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/solutions/cae/
+      description_snippet: Streamline building, operating, and connecting metaverse apps
+      salary_range: $200,000 - $300,000
+      source: company
+    - job_title: Architecture, Engineering, Construction & Operations
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/industries/aec/
+      description_snippet: Page Not Found
+      salary_range: $150,000 - $220,000
+      source: company
+    - job_title: Artificial Intelligence Computing Leadership from NVIDIA
+      location: Bay Area / Remote
+      job_url: https://www.nvidia.com/en-us/
+      description_snippet: Page Not Found
+      salary_range: $200,000 - $275,000
       source: company
   Perplexity AI:
     job_count: 28
@@ -82,169 +754,169 @@ companies:
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: AI Software Engineer - Agents
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Engineering Manager - Inference
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Research Engineering Manager - Model Training
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Research Engineering Manager - Model Training
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Software Engineer - Acceleration
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer - AI Platform
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer - Data Flywheel
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Staff Backend Software Engineer - API Platform
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Staff Backend Software Engineer - API Platform
-      salary_range: ''
+      salary_range: $200,000 - $275,000
       source: company
     - job_title: Backend Software Engineer - Mobile
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Senior iOS Software Engineer
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Backend Software Engineer
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Senior/Staff Software Engineer - Infrastructure
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Senior/Staff Software Engineer - Infrastructure
-      salary_range: ''
+      salary_range: $200,000 - $275,000
       source: company
     - job_title: Frontend Engineer - Design Systems
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Full Stack Software Engineer
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Full Stack Software Engineer - Applied AI
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Full Stack Software Engineer - Applied AI
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Full Stack Software Engineer - Finance
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Full Stack Software Engineer - Growth
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer - Agentic Commerce
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Staff Full Stack Software Engineer
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Backend Software Engineer - Search, Crawler Team
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Backend Software Engineer - Search, Crawler Team
-      salary_range: ''
+      salary_range: $150,000 - $220,000
       source: company
     - job_title: Internship - Machine Learning Research Engineer
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Internship - Machine Learning Research Engineer
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Internship - Search Backend Infra Engineer
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Internship - Search Backend Infra Engineer
-      salary_range: ''
+      salary_range: $150,000 - $220,000
       source: company
     - job_title: Internship - Search Machine Learning Engineer
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Internship - Search Machine Learning Engineer
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Internship - Search Machine Learning Engineer
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Internship - Search Machine Learning Engineer
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Research Engineer
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Search Senior Backend/Infrastructure Engineer
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Search Senior Backend/Infrastructure Engineer
-      salary_range: ''
+      salary_range: $200,000 - $275,000
       source: company
     - job_title: Search Senior Machine Learning Engineer
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Software Engineer - Security
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
   Scale AI:
     job_count: 167
@@ -253,1001 +925,1352 @@ companies:
       location: Bay Area / Remote
       job_url: https://scale.com/data-engine
       description_snippet: Our products for RLHF, image annotation, semantic segmentation, 3D point cloud annotation, and LiDAR and RADAR annotation are trusted by industry leaders and deliver world-class accuracy.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer,  Full-Stack – Scale GP
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer,  Full-Stack – Scale GP
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Applied AI Engineer, Enterprise
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Applied AI Engineer, Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Applied AI Engineer, Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Applied AI Engineer, Global Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Applied AI Engineer, Global Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Director, Enterprise Machine Learning & Research
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Director, Enterprise Machine Learning & Research
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Engineering Manager, AgentOps
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Engineering Manager, AgentOps
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Engineering Manager, Global Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Engineering Manager, Security
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Engineering Manager, Security
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Engineering Manager, Security
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Forward Deployed AI Engineering Manager, Enterprise
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Forward Deployed AI Engineering Manager, Enterprise
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Forward Deployed Engineering Manager, GenAI Applications
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Forward Deployed Engineering Manager, GenAI Applications
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Full-Stack Software Engineer, (Forward Deployed), GPS
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Full-Stack Software Engineer, (Forward Deployed), GPS
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Infrastructure Software Engineer, Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Infrastructure Software Engineer, Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Senior Forward Deployed AI Engineer, Enterprise
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Forward Deployed AI Engineer, Enterprise
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Full-Stack Software Engineer, (Forward Deployed), GPS
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Full-Stack Software Engineer, (Forward Deployed), GPS
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Full-Stack Software Engineer, (Forward Deployed), GPS
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer - Internal Tools & Productivity
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer, Agentic Data Products
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer, Backend — Frontier Data
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer, Backend — Frontier Data
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer, Billing Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer, Billing Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer, Connectivity
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer, Connectivity
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer, GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer, GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Software Engineer, AI Developer Tooling
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, AI Developer Tooling
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, AI Developer Tooling
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Enterprise
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Enterprise AI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Enterprise AI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Gen AI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Gen AI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Robotics
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Robotics
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Robotics & Autonomous Systems
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Staff Full-Stack Software Engineer, (Forward Deployed), GPS
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff FullStack Software Engineer, (Forward Deployed), GPS
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Infrastructure Software Engineer, Enterprise AI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Infrastructure Software Engineer, Enterprise AI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, AI Developer Tooling
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, AI Developer Tooling
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, AI Developer Tooling
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Data Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Data Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Full-Stack - Enterprise Gen AI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Full-Stack - Enterprise Gen AI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: AI Product Manager
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: AI Product Manager, Insights
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Forward Deployed Product Manager, Enterprise
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Product Manager
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Product Manager of AI Applications, Global Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Product Manager of AI Applications, Global Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Product Manager of AI Applications, Global Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Product Manager, Gen AI Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Product Manager, Gen AI Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Product Manager, Agentic Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Product Manager, Agentic Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Product Manager, Agentic Platform
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Field Engineering Manager, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Field Engineering Manager, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Field Engineering Manager, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Field Engineering Manager, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Mission Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Mission Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Mission Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Mission Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Mission Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Mission Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Mission Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Mission Software Engineering Manager, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Mission Software Engineering Manager, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Mission Software Engineering Manager, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Mission Software Engineering Manager, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Product Manager, Data Engine
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Machine Learning Engineer - Model Evaluations, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Machine Learning Engineer - Model Evaluations, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Machine Learning Engineer - Model Evaluations, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Machine Learning Engineer - Model Evaluations, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Machine Learning Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Machine Learning Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Machine Learning Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Software Engineer, ARC Team
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, ARC Team
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, ARC Team
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, ARC Team
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Frontier AI Infrastructure
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Frontier AI Infrastructure
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Frontier AI Infrastructure
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Frontier AI Infrastructure
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Senior Software Engineer
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior Software Engineer
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Machine Learning Research Engineer, Agent Data Foundation - Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Research Engineer, Agent Data Foundation - Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Engineer, Global Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Engineer, Global Public Sector
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Research Engineer, Agents - Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Research Engineer, Agents - Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Research Engineer, GenAI Applied ML
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Research Engineer, GenAI Applied ML
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Research Scientist / Engineer, Reasoning
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Research Scientist / Engineer, Reasoning
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Research Scientist / Engineer, Reasoning
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Research Scientist / Research Engineer, Post-Training
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Research Scientist / Research Engineer, Post-Training
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Research Scientist / Research Engineer, Post-Training
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Systems Research Engineer, Agent Post-training - Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Systems Research Engineer, Agent Post-training - Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Manager, Machine Learning Research Scientist, GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Manager, Machine Learning Research Scientist, GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Manager, Machine Learning Research Scientist, GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Research Scientist, Agent Robustness
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Research Scientist, Agent Robustness
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Research Scientist, AI Controls and Monitoring
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Research Scientist, AI Controls and Monitoring
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Research Scientist, Frontier Risk Evaluations
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Research Scientist, Frontier Risk Evaluations
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Senior/Staff Machine Learning Engineer, General Agents, Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Senior/Staff Machine Learning Engineer, General Agents, Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Machine Learning Research Engineer, Agent Post-training - Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Machine Learning Research Engineer, Agent Post-training - Enterprise GenAI
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Machine Learning Research Scientist, LLM Evals
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Machine Learning Research Scientist, LLM Evals
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Machine Learning Research Scientist, LLM Evals
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Machine Learning Research Scientist/ Engineer, Agents
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Machine Learning Research Scientist/ Engineer, Agents
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Staff Machine Learning Research Scientist/ Engineer, Agents
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Tech Lead/Manager, Machine Learning Research Scientist- LLM Evals
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Tech Lead/Manager, Machine Learning Research Scientist- LLM Evals
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Tech Lead/Manager, Machine Learning Research Scientist- LLM Evals
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Machine Learning Research Engineer - Robotics
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Senior Machine Learning Engineer, Computer Vision - Robotics
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Software Engineer, Robotics
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
     - job_title: Machine Learning Fellow - Human Frontier Collective (Canada)
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Machine Learning Fellow - Human Frontier Collective (UK)
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Machine Learning Fellow - Human Frontier Collective (US)
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $275,000 - $350,000+
       source: company
     - job_title: Software Engineer - New Grad
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: ''
+      salary_range: $200,000 - $300,000
       source: company
+high_paying_jobs:
+- job_title: ASO Global Training Program Manager
+  location: Bay Area / Remote
+  job_url: https://jobs.apple.com/en-us/details/200656754-0157/aso-global-training-program-manager?team=CUST
+  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Apple AI
+- job_title: ASO Global Training Program Manager
+  location: Bay Area / Remote
+  job_url: https://jobs.apple.com/en-us/details/200656754-0157/aso-global-training-program-manager?team=CUST
+  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Apple AI
+- job_title: AI/ML Senior Software Engineer, Data Optimization and Platform
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Staff Software Engineer, Generative AI, Core ML
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Senior Software Engineer, ML Performance Infrastructure
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Desktop ManagerEnhance multi-display productivity with NVIDIA RTX Desktop Manager
+  location: Bay Area / Remote
+  job_url: https://www.nvidia.com/en-us/software/rtx-desktop-manager/
+  description_snippet: Simplify AI development with NVIDIA AI Workbench on GPUs
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: NVIDIA
+- job_title: Desktop ManagerEnhance multi-display productivity with NVIDIA RTX Desktop Manager
+  location: Bay Area / Remote
+  job_url: https://www.nvidia.com/en-us/software/rtx-desktop-manager/
+  description_snippet: Simplify AI development with NVIDIA AI Workbench on GPUs
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: NVIDIA
+- job_title: Engineering Manager - Inference
+  location: Bay Area / Remote
+  job_url: https://www.perplexity.ai/hub/careers
+  description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Perplexity AI
+- job_title: Research Engineering Manager - Model Training
+  location: Bay Area / Remote
+  job_url: https://www.perplexity.ai/hub/careers
+  description_snippet: Research Engineering Manager - Model Training
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Perplexity AI
+- job_title: Senior iOS Software Engineer
+  location: Bay Area / Remote
+  job_url: https://www.perplexity.ai/hub/careers
+  description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Perplexity AI
+- job_title: Staff Full Stack Software Engineer
+  location: Bay Area / Remote
+  job_url: https://www.perplexity.ai/hub/careers
+  description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Perplexity AI
+- job_title: Search Senior Machine Learning Engineer
+  location: Bay Area / Remote
+  job_url: https://www.perplexity.ai/hub/careers
+  description_snippet: Curiosity wanted. Join the team building AI for people who expect more.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Perplexity AI
+- job_title: powers the most advanced LLMs, generative models, and computer vision models with high-quality data. We then apply our experience partnering with leading AI companies building these models to help more organizations customize and
+  location: Bay Area / Remote
+  job_url: https://scale.com/data-engine
+  description_snippet: Our products for RLHF, image annotation, semantic segmentation, 3D point cloud annotation, and LiDAR and RADAR annotation are trusted by industry leaders and deliver world-class accuracy.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Software Engineer,  Full-Stack – Scale GP
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Software Engineer,  Full-Stack – Scale GP
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Director, Enterprise Machine Learning & Research
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Director, Enterprise Machine Learning & Research
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Engineering Manager, AgentOps
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Engineering Manager, AgentOps
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Engineering Manager, Global Public Sector
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Engineering Manager, Security
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Engineering Manager, Security
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Engineering Manager, Security
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Forward Deployed AI Engineering Manager, Enterprise
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Forward Deployed AI Engineering Manager, Enterprise
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Forward Deployed Engineering Manager, GenAI Applications
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Forward Deployed Engineering Manager, GenAI Applications
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Forward Deployed AI Engineer, Enterprise
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Forward Deployed AI Engineer, Enterprise
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Full-Stack Software Engineer, (Forward Deployed), GPS
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Full-Stack Software Engineer, (Forward Deployed), GPS
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Full-Stack Software Engineer, (Forward Deployed), GPS
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Software Engineer - Internal Tools & Productivity
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Software Engineer, Agentic Data Products
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Software Engineer, Backend — Frontier Data
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Software Engineer, Backend — Frontier Data
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Software Engineer, Billing Platform
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Software Engineer, Billing Platform
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Software Engineer, Connectivity
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Software Engineer, Connectivity
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Software Engineer, GenAI
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Senior Software Engineer, GenAI
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Staff Full-Stack Software Engineer, (Forward Deployed), GPS
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Staff FullStack Software Engineer, (Forward Deployed), GPS
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Staff Infrastructure Software Engineer, Enterprise AI
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Staff Infrastructure Software Engineer, Enterprise AI
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Staff Software Engineer, AI Developer Tooling
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Staff Software Engineer, AI Developer Tooling
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Staff Software Engineer, AI Developer Tooling
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI
+- job_title: Staff Software Engineer, Data Platform
+  location: Bay Area / Remote
+  job_url: https://scale.com/careers
+  description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+  salary_range: $275,000 - $350,000+
+  source: company
+  company: Scale AI

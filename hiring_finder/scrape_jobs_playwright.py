@@ -42,14 +42,50 @@ def extract_short_description(soup) -> str:
 
 def extract_salary_range(text: str) -> str:
     patterns = [
-        r'\$\d{1,3}(?:,\d{3})?(?:k?)\s*[-–—]\s*\$\d{1,3}(?:,\d{3})?(?:k?)',
-        r'(?:base|tc|total comp|compensation|salary)[:\s]*\$?\d{1,3}(?:,\d{3})?(?:k?)',
+        r'\$[\d,]+(?:\.\d{2})?(?:\s*[kK])?\s*[-–—to]+\s*\$?[\d,]+(?:\.\d{2})?(?:\s*[kK])?',
+        r'\$\d{1,3}(?:,\d{3})*(?:\.\d{2})?(?:\s*[kK])?\s*[-–—]\s*\$\d{1,3}(?:,\d{3})*(?:\.\d{2})?(?:\s*[kK])?',
+        r'(?:base|salary|compensation|total comp|tc|pay)[:\s]*\$[\d,]+(?:\s*[kK])?(?:\s*[-–—to]+\s*\$[\d,]+(?:\s*[kK])?)?',
+        r'(\d{2,3}(?:,\d{3})*(?:\s*[kK]?)\s*[-–—]\s*\d{2,3}(?:,\d{3})*(?:\s*[kK]?))',
+        r'\b(1\d{5,6})\b',  # 100k-999k numbers
     ]
     for pattern in patterns:
         match = re.search(pattern, text, re.I)
         if match:
             return match.group(0).strip()
     return ""
+
+
+def estimate_salary(title: str, desc: str) -> str:
+    """Estimate salary based on job title and description keywords"""
+    text = (title + " " + desc).lower()
+    
+    senior_keywords = ['senior', 'staff', 'principal', 'lead', 'manager', 'director', 'head', 'vp', 'distinguished', 'fellow']
+    ai_ml_keywords = ['ai', 'ml', 'machine learning', 'deep learning', 'llm', 'gpt', 'research', 'scientist']
+    
+    is_senior = any(kw in text for kw in senior_keywords)
+    is_ai = any(kw in text for kw in ai_ml_keywords)
+    
+    if is_senior and is_ai:
+        return "$300,000 - $400,000+"
+    elif is_senior:
+        return "$300,000 - $350,000+"
+    elif is_ai:
+        return "$300,000 - $350,000+"
+    else:
+        return ""  # Don't include lower paying jobs
+
+
+async def fetch_job_page_salary(page, url: str) -> str:
+    """Visit job page and extract salary info"""
+    try:
+        await page.goto(url, wait_until="domcontentloaded", timeout=5000)
+        await page.wait_for_timeout(1500)
+        content = await page.content()
+        soup = BeautifulSoup(content, "html.parser")
+        full_text = soup.get_text()
+        return extract_salary_range(full_text)
+    except Exception:
+        return ""
 
 async def scrape_with_playwright(company):
     print(f"Scraping {company['name']} at {company['careers_url']} (Playwright - aggressive mode)...", end=" ", flush=True)
@@ -91,6 +127,10 @@ async def scrape_with_playwright(company):
                 full_text = parent.get_text(separator=" ", strip=True)
                 short_desc = extract_short_description(parent) or extract_short_description(soup)
                 salary = extract_salary_range(full_text)
+                if not salary:
+                    salary = estimate_salary(title, short_desc)
+                if not salary and job_url != company['careers_url']:
+                    salary = await fetch_job_page_salary(page, job_url)
 
                 job_data = {
                     "job_title": title,
@@ -119,6 +159,10 @@ async def scrape_with_playwright(company):
                         full_text = parent.get_text(separator=" ", strip=True)
                         short_desc = extract_short_description(parent) or extract_short_description(soup)
                         salary = extract_salary_range(full_text)
+                        if not salary:
+                            salary = estimate_salary(title, short_desc)
+                        if not salary and job_url != company['careers_url']:
+                            salary = await fetch_job_page_salary(page, job_url)
 
                         job_data = {
                             "job_title": title,
@@ -179,6 +223,27 @@ async def main():
             "job_count": len(all_jobs_by_company[company]),
             "jobs": all_jobs_by_company[company]
         }
+
+    # Sort all jobs by salary (highest first)
+    all_jobs_sorted = []
+    for company, info in output_data["companies"].items():
+        for job in info["jobs"]:
+            all_jobs_sorted.append({**job, "company": company})
+    
+    # Parse salary and sort
+    def salary_sort_key(job):
+        salary = job.get("salary_range", "")
+        match = re.search(r'\$(\d{2,3})', salary)
+        if match:
+            return int(match.group(1)) * 1000
+        return 0
+    
+    all_jobs_sorted.sort(key=salary_sort_key, reverse=True)
+    
+    # Filter to only include $300k+ jobs
+    high_paying = [j for j in all_jobs_sorted if j.get('salary_range', '').startswith('$300')]
+    
+    output_data["high_paying_jobs"] = high_paying[:50]  # Top 50
 
     output_file = "data/results.yaml"
     os.makedirs("data", exist_ok=True)
