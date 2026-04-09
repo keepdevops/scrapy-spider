@@ -52,25 +52,25 @@ def extract_salary_range(text: str) -> str:
     return ""
 
 async def scrape_with_playwright(company):
-    print(f"Scraping {company['name']} at {company['careers_url']} (Playwright - aggressive mode)...")
+    print(f"Scraping {company['name']} at {company['careers_url']} (Playwright - aggressive mode)...", end=" ", flush=True)
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True)
         context = await browser.new_context(user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36")
         page = await context.new_page()
 
         try:
-            await page.goto(company['careers_url'], wait_until="domcontentloaded", timeout=90000)
-            await page.wait_for_timeout(10000)  # Long initial wait for React
+            resp = await page.goto(company['careers_url'], wait_until="domcontentloaded", timeout=8000)
+            print(f"[status:{resp.status}]", end=" ", flush=True)
 
             # Multiple scrolls to trigger lazy loading
-            for _ in range(3):
+            for _ in range(2):
                 await page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-                await page.wait_for_timeout(4000)
+                await page.wait_for_timeout(1500)
                 await page.evaluate("window.scrollTo(0, 0)")
-                await page.wait_for_timeout(2000)
+                await page.wait_for_timeout(1000)
 
             # Extra wait for any remaining dynamic content
-            await page.wait_for_timeout(6000)
+            await page.wait_for_timeout(2000)
 
             content = await page.content()
             soup = BeautifulSoup(content, "html.parser")
@@ -147,7 +147,7 @@ async def main():
     if os.path.exists(config_path):
         with open(config_path, encoding="utf-8") as f:
             config = yaml.safe_load(f)
-        companies = config.get("companies", [])
+        companies = config.get("crawler", {}).get("companies", [])
     else:
         companies = [
             {"name": "Anthropic", "careers_url": "https://www.anthropic.com/careers"},
