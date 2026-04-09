@@ -1,14 +1,11 @@
 
 services:
   scraper:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    build: .
     container_name: hiring-scraper
     image: hiring-scraper:latest
     volumes:
       - ./data:/app/data
-      - ./config_sf_startups.yaml:/app/config_sf_startups.yaml:ro
     environment:
       - PYTHONUNBUFFERED=1
     profiles:
@@ -16,14 +13,11 @@ services:
     command: python3 scrape_parallel.py
 
   interactive:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    build: .
     container_name: hiring-interactive
     image: hiring-scraper:latest
     volumes:
       - ./data:/app/data
-      - ./config_sf_startups.yaml:/app/config_sf_startups.yaml:ro
     stdin_open: true
     tty: true
     profiles:
@@ -31,9 +25,7 @@ services:
     command: python3 scrape_interactive.py
 
   viewer:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    build: .
     container_name: hiring-viewer
     image: hiring-scraper:latest
     ports:
@@ -44,11 +36,8 @@ services:
       - viewer
     command: python3 serve_results.py --port 8765
 
-  # Run scraper then viewer
   full:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    build: .
     container_name: hiring-full
     image: hiring-scraper:latest
     ports:
@@ -61,3 +50,29 @@ services:
       - full
     command: |
       sh -c "python3 scrape_parallel.py && python3 serve_results.py --port 8765"
+
+  schedule:
+    build: .
+    container_name: hiring-scheduler
+    image: hiring-scraper:latest
+    volumes:
+      - ./data:/app/data
+      - ./email_config.yaml:/app/email_config.yaml:ro
+    environment:
+      - PYTHONUNBUFFERED=1
+    profiles:
+      - schedule
+    command: |
+      sh -c "python3 scrape_parallel.py --remote-only && python3 notify.py"
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: hiring-frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/app/data:ro
+    profiles:
+      - frontend
+    restart: unless-stopped

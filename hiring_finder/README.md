@@ -1,18 +1,21 @@
 # AI/Tech Job Scraper
 
-A high-performance job scraper for AI and tech companies, featuring Greenhouse API integration, parallel scraping, and a browser-based results viewer.
+A high-performance job scraper for AI and tech companies, featuring Greenhouse API integration, parallel scraping, browser-based results viewer, email notifications, and scheduled automation.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Docker](https://img.shields.io/badge/Docker-Ready-blue.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
+[![Scrape Jobs](https://github.com/your-username/hiring_finder/actions/workflows/scrape.yml/badge.svg)](https://github.com/your-username/hiring_finder/actions)
 
 ## Features
 
 - **Multi-Source Scraping**: Greenhouse API, Lever API, direct HTML scraping
-- **74+ Companies**: AI labs, tech giants, defense contractors, startups
+- **80+ Companies**: AI labs, tech giants, defense contractors, startups
 - **Parallel Processing**: Async scraping with Playwright
-- **Smart Filtering**: AI/ML keywords, location, experience level
+- **Smart Filtering**: AI/ML keywords, location, seniority level, role tags
 - **Browser UI**: Dark-themed results viewer with search/export
+- **Email Notifications**: Get alerts when new jobs are found
+- **Scheduled Runs**: Daily automated scraping via cron/Docker
 - **Docker Ready**: One-command deployment
 
 ## Quick Start
@@ -25,7 +28,7 @@ git clone https://github.com/your-username/hiring_finder.git
 cd hiring_finder
 
 # Build image
-docker build -t hiring-scraper .
+docker build -t hiring-scraper:latest .
 
 # Run scraper
 docker run --rm -v "$(pwd)/data:/app/data" hiring-scraper
@@ -87,6 +90,61 @@ open http://localhost:8765/data/viewer.html
 
 Or open `data/viewer.html` directly in your browser after running the scraper.
 
+## Docker Compose Profiles
+
+```bash
+docker compose --profile run up        # Just scraper
+docker compose --profile viewer up    # Just viewer
+docker compose --profile full up      # Both scraper + viewer
+docker compose --profile schedule up   # Scheduled daily run
+```
+
+## Scheduled Scraping
+
+### Option 1: Docker (Recommended)
+
+```bash
+# Set up email config
+cp email_config.example.yaml email_config.yaml
+# Edit email_config.yaml with your SMTP settings
+
+# Start scheduled scraper
+docker compose --profile schedule up -d
+```
+
+### Option 2: Cron
+
+```bash
+# Add to crontab
+crontab -e
+
+# Run daily at 8am
+0 8 * * * cd /path/to/hiring_finder && ./schedule.sh
+```
+
+## Email Notifications
+
+Configure email notifications to get alerted when new jobs are found:
+
+1. Copy the example config:
+   ```bash
+   cp email_config.example.yaml email_config.yaml
+   ```
+
+2. Edit with your SMTP settings (Gmail requires App Password):
+   ```yaml
+   smtp_host: smtp.gmail.com
+   smtp_port: 587
+   smtp_user: your-email@gmail.com
+   smtp_password: your-app-password
+   to_email: recipient@example.com
+   ```
+
+3. Run notifications:
+   ```bash
+   python3 notify.py
+   ```
+
 ## Companies Covered
 
 ### AI Labs
@@ -97,6 +155,7 @@ Or open `data/viewer.html` directly in your browser after running the scraper.
 ### Tech Giants
 - NVIDIA, Databricks, MongoDB, Cloudflare, Elastic
 - Datadog, Okta, Zscaler, Figma, Vercel
+- Airbnb, GitLab, Lyft, Pinterest, Dropbox
 
 ### Defense & Aerospace
 - Anduril, SpaceX, Rocket Lab, Mercury
@@ -114,7 +173,7 @@ Results saved to `data/results.yaml` and `data/results.json`:
 summary:
   total_jobs: 11546
   total_filtered: 103
-  companies_scraped: 74
+  companies_scraped: 80
   companies_with_jobs: 54
   generated_at: "2026-04-08 15:30"
   filters:
@@ -134,28 +193,37 @@ companies:
         source: greenhouse_api
 ```
 
-## Docker Compose Profiles
+## GitHub Actions
 
-```bash
-docker compose --profile run up        # Just scraper
-docker compose --profile viewer up     # Just viewer
-docker compose --profile full up       # Both scraper + viewer
-```
+The scraper can run automatically via GitHub Actions:
+
+1. Fork this repository
+2. Add Secrets to your repo (Settings → Secrets):
+   - `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `TO_EMAIL`
+3. The workflow runs daily at 2 PM UTC
 
 ## Project Structure
 
 ```
 hiring_finder/
 ├── scrape_parallel.py      # Main scraper
-├── serve_results.py       # HTTP server for viewer
-├── Dockerfile             # Docker image
-├── docker-compose.yml     # Docker Compose
-├── requirements.txt      # Python dependencies
+├── serve_results.py         # HTTP server for viewer
+├── notify.py               # Email notifications
+├── schedule.sh             # Scheduled runner script
+├── Dockerfile              # Docker image
+├── docker-compose.yml      # Docker Compose
+├── requirements.txt       # Python dependencies
+├── email_config.example.yaml  # Email config template
+├── .github/
+│   └── workflows/
+│       └── scrape.yml     # GitHub Actions
 ├── data/
-│   ├── results.yaml       # Output (YAML)
+│   ├── results.yaml        # Output (YAML)
 │   ├── results.json       # Output (JSON)
-│   └── viewer.html       # Browser UI
-└── README.md
+│   └── viewer.html        # Browser UI
+├── .gitignore
+├── README.md
+└── LICENSE
 ```
 
 ## Browser UI Features
@@ -177,22 +245,6 @@ The scraper tries multiple sources in order:
 4. **Direct HTML** - Playwright scraping
 5. **Requests fallback** - Simple HTTP requests
 
-## Configuration
-
-Edit `scrape_parallel.py` to add/remove companies:
-
-```python
-DEFAULT_COMPANIES = {
-    "Company Name": "https://careers.company.com",
-    ...
-}
-
-GREENHOUSE_APIS = {
-    "company_key": "https://boards-api.greenhouse.io/v1/boards/company/jobs",
-    ...
-}
-```
-
 ## Troubleshooting
 
 ### Playwright fails with bot detection
@@ -207,6 +259,10 @@ curl "https://boards-api.greenhouse.io/v1/boards/COMPANY/jobs"
 ### Docker build fails
 Ensure you have Docker Desktop installed and running.
 
+### Email not sending
+- For Gmail: Use an [App Password](https://support.google.com/accounts/answer/185833)
+- Check SMTP settings in email_config.yaml
+
 ## Contributing
 
 1. Fork the repository
@@ -217,9 +273,3 @@ Ensure you have Docker Desktop installed and running.
 ## License
 
 MIT License - feel free to use and modify.
-
-## Acknowledgments
-
-- [Greenhouse API](https://developers.greenhouse.io/) - Job board API
-- [Playwright](https://playwright.dev/) - Browser automation
-- [js-yaml](https://cdnjs.com/libraries/js-yaml) - YAML parsing in browser

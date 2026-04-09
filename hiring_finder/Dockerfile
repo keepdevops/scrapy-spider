@@ -26,9 +26,11 @@ RUN playwright install --with-deps chromium
 # Create user
 RUN useradd -m -u 1001 scrapyuser && \
     mkdir -p /app/data /ms-playwright && \
-    chown -R scrapyuser:scpyuser /app /ms-playwright 2>/dev/null || true
+    chown -R scrapyuser:scrapyuser /app /ms-playwright 2>/dev/null || true
 
 USER scrapyuser
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
+
+VOLUME ["/app/data"]
 
 CMD ["python3", "scrape_parallel.py"]

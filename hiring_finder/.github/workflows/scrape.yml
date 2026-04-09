@@ -1,0 +1,66 @@
+name: Scrape Jobs
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 14 * * *'  # Run daily at 2 PM UTC
+  push:
+    branches: [main]
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          playwright install chromium
+
+      - name: Run scraper
+        run: |
+          python3 scrape_parallel.py --remote-only
+
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: job-results
+          path: data/results.yaml
+          retention-days: 7
+
+      - name: Send notification
+        if: github.event_name == 'schedule'
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          TO_EMAIL: ${{ secrets.TO_EMAIL }}
+        run: |
+          if [ -n "$SMTP_HOST" ]; then
+            cat > email_config.yaml << EOF
+            smtp_host: $SMTP_HOST
+            smtp_port: $SMTP_PORT
+            smtp_user: $SMTP_USER
+            smtp_password: $SMTP_PASSWORD
+            to_email: $TO_EMAIL
+            EOF
+            python3 notify.py
+          fi
+
+      - name: Commit results
+        if: github.event_name == 'schedule'
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/results.yaml
+          git diff --staged --quiet || git commit -m "Update job results $(date +%Y-%m-%d)"
+          git push

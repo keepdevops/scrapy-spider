@@ -6,6 +6,7 @@ import sys
 import argparse
 import yaml
 import json
+import time
 from collections import defaultdict
 from datetime import datetime
 from urllib.parse import urljoin
@@ -19,7 +20,110 @@ USER_AGENTS = [
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36",
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15",
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 EdgA/133.0.0.0",
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:126.0) Gecko/20100101 Firefox/126.0",
 ]
+
+VIEWPORTS = [
+    {"width": 1920, "height": 1080},
+    {"width": 1536, "height": 864},
+    {"width": 1440, "height": 900},
+    {"width": 1366, "height": 768},
+    {"width": 2560, "height": 1440},
+    {"width": 1280, "height": 720},
+]
+
+PROXY_LIST = [
+    None,
+]
+
+def get_proxy():
+    proxy = random.choice(PROXY_LIST) if PROXY_LIST else None
+    if proxy:
+        return {"server": f"http://{proxy}"} if not proxy.startswith("http") else {"server": proxy}
+    return None
+
+STEEALTH_SCRIPT = """
+Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
+Object.defineProperty(navigator, 'plugins', { get: () => {
+    const plugins = [];
+    for (let i = 0; i < 5; i++) plugins.push({ name: 'Plugin ' + i, filename: 'plugin-' + i + '.dll' });
+    return Object.defineProperties(plugins, {
+        length: { value: 5 },
+        0: { value: plugins[0] },
+        1: { value: plugins[1] },
+        2: { value: plugins[2] },
+        3: { value: plugins[3] },
+        4: { value: plugins[4] }
+    });
+}});
+Object.defineProperty(navigator, 'languages', { get: () => ['en-US', 'en', 'es'] });
+Object.defineProperty(navigator, 'language', { get: () => 'en-US' });
+Object.defineProperty(navigator, 'languages', { get: () => ['en-US', 'en'] });
+window.chrome = { runtime: {}, loadTimes: function(){}, csi: function(){} };
+const originalQuery = window.navigator.permissions.query;
+window.navigator.permissions.query = (parameters) => (
+    parameters.name === 'notifications' ?
+    Promise.resolve({ state: Notification.permission }) :
+    originalQuery(parameters)
+);
+Object.defineProperty(navigator, 'permissions', { get: () => ({ query: (params) => Promise.resolve({ state: 'granted' }) }) });
+Object.defineProperty(navigator, 'hardwareConcurrency', { get: () => Math.floor(Math.random() * 4) + 8 });
+Object.defineProperty(navigator, 'deviceMemory', { get: () => Math.floor(Math.random() * 4) + 8 });
+const getContext = HTMLCanvasElement.prototype.getContext;
+HTMLCanvasElement.prototype.getContext = function(type, attributes) {
+    const context = getContext.call(this, type, attributes);
+    if (type === '2d') {
+        const originalFillText = context.fillText;
+        context.fillText = function(...args) { return originalFillText.apply(this, args); };
+    }
+    return context;
+};
+CanvasRenderingContext2D.prototype.getImageData = function(x, y, w, h) {
+    const canvas = this.canvas;
+    const tempCanvas = document.createElement('canvas');
+    tempCanvas.width = canvas.width;
+    tempCanvas.height = canvas.height;
+    const tempCtx = tempCanvas.getContext('2d');
+    tempCtx.drawImage(canvas, 0, 0);
+    const imageData = this.getImageData(x, y, w, h);
+    const data = imageData.data;
+    for (let i = 0; i < data.length; i += 4) {
+        data[i] = (data[i] + 1) % 256;
+        data[i + 1] = (data[i + 1] + 2) % 256;
+        data[i + 2] = (data[i + 2] + 3) % 256;
+    }
+    return imageData;
+};
+window.matchMedia = window.matchMedia || function() { return { matches: false, addListener: () => {}, removeListener: () => {} }; };
+if (window.screen) {
+    Object.defineProperty(window.screen, 'availWidth', { get: () => window.screen.width });
+    Object.defineProperty(window.screen, 'availHeight', { get: () => window.screen.height });
+}
+Object.defineProperty(URL, 'createObjectURL', { value: () => '' });
+Navigator.prototype.getGamepads = () => Array(4).fill(null);
+window.require = undefined;
+"""
+
+def get_stealth_headers():
+    return {
+        "User-Agent": random.choice(USER_AGENTS),
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "gzip, deflate, br",
+        "DNT": "1",
+        "Connection": "keep-alive",
+        "Upgrade-Insecure-Requests": "1",
+        "Sec-Fetch-Dest": "document",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-Site": "none",
+        "Sec-Fetch-User": "?1",
+        "Cache-Control": "max-age=0",
+    }
 
 DEFAULT_COMPANIES = {
     "Sierra": "https://sierra.ai/careers",
@@ -113,6 +217,14 @@ DEFAULT_COMPANIES = {
     "Zapier": "https://zapier.com/careers",
     "Miro": "https://miro.com/careers",
     "A16Z": "https://a16z.com/careers",
+    "Airbnb": "https://airbnb.com/careers",
+    "GitLab": "https://gitlab.com/jobs",
+    "Lyft": "https://lyft.com/careers",
+    "Instacart": "https://instacart.com/careers",
+    "Pinterest": "https://pinterest.com/careers",
+    "Dropbox": "https://dropbox.com/jobs",
+    "LinkedIn": "https://linkedin.com/careers",
+    "Netlify": "https://netlify.com/careers",
 }
 
 GREENHOUSE_APIS = {
@@ -175,21 +287,135 @@ GREENHOUSE_APIS = {
     "zapier": "https://boards-api.greenhouse.io/v1/boards/zapier/jobs?content=true",
     "miro": "https://boards-api.greenhouse.io/v1/boards/miro/jobs?content=true",
     "a16z": "https://boards-api.greenhouse.io/v1/boards/a16z/jobs?content=true",
+    "airbnb": "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs?content=true",
+    "gitlab": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+    "lyft": "https://boards-api.greenhouse.io/v1/boards/lyft/jobs?content=true",
+    "instacart": "https://boards-api.greenhouse.io/v1/boards/instacart/jobs?content=true",
+    "pinterest": "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs?content=true",
+    "dropbox": "https://boards-api.greenhouse.io/v1/boards/dropbox/jobs?content=true",
+    "linkedin": "https://boards-api.greenhouse.io/v1/boards/linkedin/jobs?content=true",
+    "netlify": "https://boards-api.greenhouse.io/v1/boards/netlify/jobs?content=true",
+    "coinbase": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs?content=true",
+    "robinhood": "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs?content=true",
+    "notion": "https://boards-api.greenhouse.io/v1/boards/notion/jobs?content=true",
+    "linear": "https://boards-api.greenhouse.io/v1/boards/linear/jobs?content=true",
+    "figma": "https://boards-api.greenhouse.io/v1/boards/figma/jobs?content=true",
+    "descript": "https://boards-api.greenhouse.io/v1/boards/descript/jobs?content=true",
+    "reread": "https://boards-api.greenhouse.io/v1/boards/reread/jobs?content=true",
+    "runway": "https://boards-api.greenhouse.io/v1/boards/runwayml/jobs?content=true",
+    "characterai": "https://boards-api.greenhouse.io/v1/boards/characterai/jobs?content=true",
+    "impossible": "https://boards-api.greenhouse.io/v1/boards/impossiblefoods/jobs?content=true",
+    "scale": "https://boards-api.greenhouse.io/v1/boards/scaleai/jobs?content=true",
+    "replicate": "https://boards-api.greenhouse.io/v1/boards/replicate/jobs?content=true",
+    "cohere": "https://boards-api.greenhouse.io/v1/boards/cohere/jobs?content=true",
+    "adept": "https://boards-api.greenhouse.io/v1/boards/adeptai/jobs?content=true",
+    "hugging": "https://boards-api.greenhouse.io/v1/boards/huggingface/jobs?content=true",
+    "sierra": "https://boards-api.greenhouse.io/v1/boards/sierra/jobs?content=true",
+    "perplexity": "https://boards-api.greenhouse.io/v1/boards/perplexityai/jobs?content=true",
+    "magic": "https://boards-api.greenhouse.io/v1/boards/magic/jobs?content=true",
+    "symbolic": "https://boards-api.greenhouse.io/v1/boards/symbolicai/jobs?content=true",
+    "ele": "https://boards-api.greenhouse.io/v1/boards/elevenlabs/jobs?content=true",
+    "cerebras": "https://boards-api.greenhouse.io/v1/boards/cerebras/jobs?content=true",
+    "groq": "https://boards-api.greenhouse.io/v1/boards/groq/jobs?content=true",
+    "nvidia": "https://boards-api.greenhouse.io/v1/boards/nvidia/jobs?content=true",
+    "tenable": "https://boards-api.greenhouse.io/v1/boards/tenable/jobs?content=true",
+    "crowdstrike": "https://boards-api.greenhouse.io/v1/boards/crowdstrike/jobs?content=true",
+    "sentinelone": "https://boards-api.greenhouse.io/v1/boards/sentinelone/jobs?content=true",
+    "palantir": "https://boards-api.greenhouse.io/v1/boards/palantir/jobs?content=true",
+    "shieldai": "https://boards-api.greenhouse.io/v1/boards/shieldai/jobs?content=true",
+    "neon": "https://boards-api.greenhouse.io/v1/boards/neon/jobs?content=true",
+    "turso": "https://boards-api.greenhouse.io/v1/boards/turso/jobs?content=true",
+    "edgedb": "https://boards-api.greenhouse.io/v1/boards/edgedb/jobs?content=true",
+    "clarifai": "https://boards-api.greenhouse.io/v1/boards/clarifai/jobs?content=true",
+    "snorkel": "https://boards-api.greenhouse.io/v1/boards/snorkel/jobs?content=true",
+    "superannotate": "https://boards-api.greenhouse.io/v1/boards/superannotate/jobs?content=true",
+    "ai21": "https://boards-api.greenhouse.io/v1/boards/ai21/jobs?content=true",
+    "writer": "https://boards-api.greenhouse.io/v1/boards/writer/jobs?content=true",
+    "jasper": "https://boards-api.greenhouse.io/v1/boards/jasper/jobs?content=true",
+    "mutual": "https://boards-api.greenhouse.io/v1/boards/mutual/jobs?content=true",
+    "recur": "https://boards-api.greenhouse.io/v1/boards/recur/jobs?content=true",
+    "braintrust": "https://boards-api.greenhouse.io/v1/boards/braintrust/jobs?content=true",
+    "tome": "https://boards-api.greenhouse.io/v1/boards/tome/jobs?content=true",
+    "gamma": "https://boards-api.greenhouse.io/v1/boards/gamma/jobs?content=true",
+    "vimeo": "https://boards-api.greenhouse.io/v1/boards/vimeo/jobs?content=true",
+    "fathom": "https://boards-api.greenhouse.io/v1/boards/fathom/jobs?content=true",
+    "riverside": "https://boards-api.greenhouse.io/v1/boards/riverside/jobs?content=true",
+    "descript": "https://boards-api.greenhouse.io/v1/boards/descript/jobs?content=true",
+    "snack": "https://boards-api.greenhouse.io/v1/boards/snack/jobs?content=true",
+    "substack": "https://boards-api.greenhouse.io/v1/boards/substack/jobs?content=true",
+    "arc": "https://boards-api.greenhouse.io/v1/boards/arc/jobs?content=true",
+    "phi": "https://boards-api.greenhouse.io/v1/boards/philips/jobs?content=true",
+    "siemens": "https://boards-api.greenhouse.io/v1/boards/siemens/jobs?content=true",
+    "bosch": "https://boards-api.greenhouse.io/v1/boards/bosch/jobs?content=true",
+    "schneider": "https://boards-api.greenhouse.io/v1/boards/schneider/jobs?content=true",
+    "emb": "https://boards-api.greenhouse.io/v1/boards/emb/jobs?content=true",
+    "luminar": "https://boards-api.greenhouse.io/v1/boards/luminar/jobs?content=true",
+    "rivian": "https://boards-api.greenhouse.io/v1/boards/rivian/jobs?content=true",
+    "lucid": "https://boards-api.greenhouse.io/v1/boards/lucid/jobs?content=true",
+    "cruise": "https://boards-api.greenhouse.io/v1/boards/cruise/jobs?content=true",
+    "waymo": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs?content=true",
+    "zoox": "https://boards-api.greenhouse.io/v1/boards/zoox/jobs?content=true",
+    "aurora": "https://boards-api.greenhouse.io/v1/boards/aurora/jobs?content=true",
+    "nuro": "https://boards-api.greenhouse.io/v1/boards/nuro/jobs?content=true",
+    "gopro": "https://boards-api.greenhouse.io/v1/boards/gopro/jobs?content=true",
+    "fitbit": "https://boards-api.greenhouse.io/v1/boards/fitbit/jobs?content=true",
+    "ring": "https://boards-api.greenhouse.io/v1/boards/ring/jobs?content=true",
+    "blink": "https://boards-api.greenhouse.io/v1/boards/blink/jobs?content=true",
 }
 
 ASHBY_APIS = {
+    "rippling": "https://api.ashbyhq.com/posting-info/job-board?companyId=rippling",
+    "notion": "https://api.ashbyhq.com/posting-info/job-board?companyId=notion",
 }
 
 LEVER_APIS = {
     "mistral": "https://api.lever.co/v0/postings/mistral?mode=json",
     "plaid": "https://api.lever.co/v0/postings/plaid?mode=json",
+    "robinhood": "https://api.lever.co/v0/postings/robinhood?mode=json",
+    "affirm": "https://api.lever.co/v0/postings/affirm?mode=json",
+    "coinbase": "https://api.lever.co/v0/postings/coinbase?mode=json",
+    "brex": "https://api.lever.co/v0/postings/brex?mode=json",
+    "scale": "https://api.lever.co/v0/postings/scale?mode=json",
+    "anyscale": "https://api.lever.co/v0/postings/anyscale?mode=json",
+    "neural": "https://api.lever.co/v0/postings/neural?mode=json",
+    "anyscale": "https://api.lever.co/v0/postings/anyscale?mode=json",
+    "together": "https://api.lever.co/v0/postings/together?mode=json",
+    "replicate": "https://api.lever.co/v0/postings/replicate?mode=json",
+    "clarifai": "https://api.lever.co/v0/postings/clarifai?mode=json",
+    "snorkel": "https://api.lever.co/v0/postings/snorkel?mode=json",
+    "human": "https://api.lever.co/v0/postings/human?mode=json",
+    "imagen": "https://api.lever.co/v0/postings/imagen?mode=json",
+    "writer": "https://api.lever.co/v0/postings/writer?mode=json",
+    "jasper": "https://api.lever.co/v0/postings/jasper?mode=json",
+    "synthesia": "https://api.lever.co/v0/postings/synthesia?mode=json",
+    "runway": "https://api.lever.co/v0/postings/runway?mode=json",
+    "stability": "https://api.lever.co/v0/postings/stability?mode=json",
+    "cohere": "https://api.lever.co/v0/postings/cohere?mode=json",
+    "adept": "https://api.lever.co/v0/postings/adept?mode=json",
+    "inflection": "https://api.lever.co/v0/postings/inflection?mode=json",
 }
 
 WORKDAY_APIS = {
+    "nvidia": "https://nvidia.wd5.myworkdayjobs.com/apiconsumer",
 }
 
 KEYWORDS = re.compile(r'(software engineer|ai engineer|research scientist|research engineer|machine learning|llm|platform|sre|security|product)', re.I)
 BAD_PHRASES = re.compile(r'(intern|manager|director|vp|head of|contractor|entry.level|apply now|submit|skip to|try claude|claude code|products|pricing|log in|overview|help|security|platform overview)', re.I)
+
+SENIOR_KEYWORDS = re.compile(r'(senior|staff|principal|lead|ii|iii|iv|sr\.|sr )', re.I)
+JUNIOR_KEYWORDS = re.compile(r'(intern|entry.level|graduate|junior|jr\.|jr |associate|trainee)', re.I)
+
+ROLE_TAGS = {
+    "ai_ml": ["ai", "ml", "machine learning", "deep learning", "llm", "nlp", "computer vision", "generative", "genai"],
+    "backend": ["backend", "backend engineer", "server", "api"],
+    "frontend": ["frontend", "front-end", "web", "ui", "ux"],
+    "fullstack": ["fullstack", "full-stack", "full stack"],
+    "mobile": ["mobile", "ios", "android", "react native"],
+    "devops": ["devops", "sre", "site reliability", "infrastructure", "platform"],
+    "data": ["data engineer", "data scientist", "analytics", "data analyst"],
+    "security": ["security", "infosec", "cybersecurity"],
+    "product": ["product manager", "pm", "program manager"],
+}
 
 def get_realistic_headers(referer=""):
     return {
@@ -394,23 +620,29 @@ async def human_like_scroll(page, intensity=6):
     await asyncio.sleep(1.2)
 
 async def apply_stealth_async(context):
-    await context.add_init_script("""
-        Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
-        Object.defineProperty(navigator, 'plugins', { get: () => [1, 2, 3, 4, 5] });
-        Object.defineProperty(navigator, 'languages', { get: () => ['en-US', 'en'] });
-        window.chrome = { runtime: {} };
-        const originalQuery = window.navigator.permissions.query;
-        window.navigator.permissions.query = (parameters) => (
-            parameters.name === 'notifications' ?
-            Promise.resolve({ state: Notification.permission }) :
-            originalQuery(parameters)
-        );
-        Object.defineProperty(navigator, 'permissions', { get: () => ({ query: () => Promise.resolve({ state: 'granted' }) }) });
-    """)
-    await context.set_extra_http_headers({
-        "Accept-Language": "en-US,en;q=0.9",
-    })
+    await context.add_init_script(STEEALTH_SCRIPT)
+    await context.set_extra_http_headers(get_stealth_headers())
     await context.set_default_timeout(90000)
+
+async def try_playwright_with_retry(page, url, max_retries=3):
+    for attempt in range(max_retries):
+        try:
+            viewport = random.choice(VIEWPORTS)
+            await page.context.set_viewport_size(viewport)
+            
+            await page.goto(url, wait_until="domcontentloaded", timeout=60000)
+            
+            await asyncio.sleep(random.uniform(1, 3))
+            await human_like_scroll(page, random.randint(3, 8))
+            
+            return await page.content()
+        except Exception as e:
+            if attempt < max_retries - 1:
+                wait_time = (attempt + 1) * 2
+                await asyncio.sleep(wait_time)
+            else:
+                raise e
+    return None
 
 COMPANY_KEY_MAP = {
     "sierra": "sierra",
@@ -504,6 +736,16 @@ COMPANY_KEY_MAP = {
     "zapier": "zapier",
     "miro": "miro",
     "a16z": "a16z",
+    "airbnb": "airbnb",
+    "gitlab": "gitlab",
+    "lyft": "lyft",
+    "instacart": "instacart",
+    "pinterest": "pinterest",
+    "dropbox": "dropbox",
+    "linkedin": "linkedin",
+    "netlify": "netlify",
+    "coinbase": "coinbase",
+    "robinhood": "robinhood",
 }
 
 def get_company_key(company_name: str) -> str:

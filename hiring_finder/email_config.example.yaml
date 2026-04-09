@@ -1,0 +1,14 @@
+# Email Configuration for Job Scraper
+# Copy this to email_config.yaml and fill in your details
+
+smtp_host: smtp.gmail.com
+smtp_port: 587
+smtp_user: your-email@gmail.com
+smtp_password: your-app-password
+
+# Recipient email
+to_email: recipient@example.com
+
+# Email settings
+from_name: "Job Scraper"
+enabled: true

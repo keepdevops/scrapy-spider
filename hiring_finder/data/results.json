@@ -1,10 +1,10 @@
 {
   "summary": {
-    "total_jobs": 11544,
-    "total_filtered": 103,
-    "companies_scraped": 91,
-    "companies_with_jobs": 57,
-    "companies_with_filtered_jobs": 21,
+    "total_jobs": 12548,
+    "total_filtered": 174,
+    "companies_scraped": 99,
+    "companies_with_jobs": 65,
+    "companies_with_filtered_jobs": 26,
     "filters": {
       "location": [
         "Remote",
@@ -14,9 +14,9 @@
       "include_interns": false,
       "ai_ml_keywords": "ai engineer|ml|machine learning|llm|agent|data scientist|research|platform|sre"
     },
-    "generated_at": "2026-04-08 23:18",
+    "generated_at": "2026-04-08 23:49",
     "sources": {
-      "greenhouse_api": 11289,
+      "greenhouse_api": 12293,
       "company": 12,
       "lever_api": 243
     }
@@ -41,6 +41,89 @@
       "count": 4,
       "ai_ml_count": 0,
       "jobs": []
+    },
+    "Airbnb": {
+      "count": 238,
+      "ai_ml_count": 11,
+      "jobs": [
+        {
+          "title": "Engineering Manager, Network Infrastructure (Cloud)",
+          "location": "Remote - USA",
+          "url": "https://careers.airbnb.com/positions/7343909?gh_jid=7343909",
+          "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Machine Learning Engineer, Trust",
+          "location": "Remote-USA",
+          "url": "https://careers.airbnb.com/positions/7700249?gh_jid=7700249",
+          "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Software Engineer, Data Infrastructure",
+          "location": "USA - Remote ",
+          "url": "https://careers.airbnb.com/positions/7683174?gh_jid=7683174",
+          "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Software Engineer, Infrastructure",
+          "location": "Remote - Brazil",
+          "url": "https://careers.airbnb.com/positions/7391864?gh_jid=7391864",
+          "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Staff Machine Learning Engineer, Communication & Connectivity",
+          "location": "Remote - USA",
+          "url": "https://careers.airbnb.com/positions/7005605?gh_jid=7005605",
+          "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Staff Machine Learning Engineer, Trust",
+          "location": "Remote - USA",
+          "url": "https://careers.airbnb.com/positions/7592146?gh_jid=7592146",
+          "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Staff Software Engineer, Network Infrastructure",
+          "location": "Remote - USA",
+          "url": "https://careers.airbnb.com/positions/7600470?gh_jid=7600470",
+          "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Software Engineer, Infrastructure",
+          "location": "Remote - US",
+          "url": "https://careers.airbnb.com/positions/6602436?gh_jid=6602436",
+          "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff GenAI Backend Engineer, Automation Foundation",
+          "location": "Remote - USA",
+          "url": "https://careers.airbnb.com/positions/7463421?gh_jid=7463421",
+          "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Machine Learning Engineer - Community Support Engineering",
+          "location": "Remote - USA",
+          "url": "https://careers.airbnb.com/positions/7116975?gh_jid=7116975",
+          "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Listings and Host Tools Data and AI",
+          "location": "Remote-USA",
+          "url": "https://careers.airbnb.com/positions/7454348?gh_jid=7454348",
+          "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2",
+          "source": "greenhouse_api"
+        }
+      ]
     },
     "Airtable": {
       "count": 57,
@@ -70,7 +153,7 @@
       ]
     },
     "Anduril": {
-      "count": 1800,
+      "count": 1801,
       "ai_ml_count": 1,
       "jobs": [
         {
@@ -83,7 +166,7 @@
       ]
     },
     "Anthropic": {
-      "count": 423,
+      "count": 422,
       "ai_ml_count": 8,
       "jobs": [
         {
@@ -426,6 +509,117 @@
       "ai_ml_count": 0,
       "jobs": []
     },
+    "Dropbox": {
+      "count": 101,
+      "ai_ml_count": 15,
+      "jobs": [
+        {
+          "title": "Atlassian Cloud Platform Engineer",
+          "location": "Remote - Mexico",
+          "url": "https://jobs.dropbox.com/listing/7626205?gh_jid=7626205",
+          "description": "Role Description Dropbox Corporate IT is looking for an Atlassian Cloud Administrator to own and evolve our Atlassian ecosystem, including Jira Cloud, C",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Atlassian Cloud Platform Engineer",
+          "location": "Remote - Poland",
+          "url": "https://jobs.dropbox.com/listing/7525048?gh_jid=7525048",
+          "description": "Role Description Dropbox Corporate IT is looking for an Atlassian Cloud Administrator to own and evolve our Atlassian ecosystem, including Jira Cloud, C",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Data Scientist",
+          "location": "Remote - Canada: Select locations",
+          "url": "https://jobs.dropbox.com/listing/7762007?gh_jid=7762007",
+          "description": "Role Description We're looking for a <span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qovvz",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Data Scientist",
+          "location": "Remote - US: Select locations",
+          "url": "https://jobs.dropbox.com/listing/7762004?gh_jid=7762004",
+          "description": "Role Description We're looking for a <span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qovvz",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Data Scientist",
+          "location": "Remote - Mexico",
+          "url": "https://jobs.dropbox.com/listing/7762009?gh_jid=7762009",
+          "description": "Role Description We're looking for a <span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qovvz",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Infrastructure Software Engineer",
+          "location": "Remote - US: Select locations",
+          "url": "https://jobs.dropbox.com/listing/6330390?gh_jid=6330390",
+          "description": "Role Description <span class=\" author-d-1gg9uz65z1iz85zgdz68zmqk",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Infrastructure Software Engineer",
+          "location": "Remote - Canada: Select locations",
+          "url": "https://jobs.dropbox.com/listing/6330388?gh_jid=6330388",
+          "description": "Role Description <span class=\" author-d-1gg9uz65z1iz85zgdz68zmqk",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Infrastructure Software Engineer, Telemetry",
+          "location": "Remote - Mexico",
+          "url": "https://jobs.dropbox.com/listing/7684429?gh_jid=7684429",
+          "description": "Role Description <",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Infrastructure Software Engineer, Telemetry",
+          "location": "Remote - Poland",
+          "url": "https://jobs.dropbox.com/listing/7684426?gh_jid=7684426",
+          "description": "Role Description <",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Data Scientist, AI Products",
+          "location": "Remote - US: Select locations",
+          "url": "https://jobs.dropbox.com/listing/7729761?gh_jid=7729761",
+          "description": "Role Description How many times do you get the opportunity to be on the ground floor of a big and important mission? What if you",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Data Scientist, AI Products",
+          "location": "Remote - Canada: Select locations",
+          "url": "https://jobs.dropbox.com/listing/7729764?gh_jid=7729764",
+          "description": "Role Description How many times do you get the opportunity to be on the ground floor of a big and important mission? What if you",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Data Scientist, Marketing",
+          "location": "Remote - Canada: Select locations",
+          "url": "https://jobs.dropbox.com/listing/7680914?gh_jid=7680914",
+          "description": "Role Description We're looking for a Senior Data Scientist to partner with Marketing, Brand, Product and Finance teams to answer key questions about the effectiveness of marketing across all our paid and owned channels. We solve challenging problems and boost busine",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Data Scientist, Marketing",
+          "location": "Remote - US: Select locations",
+          "url": "https://jobs.dropbox.com/listing/7680911?gh_jid=7680911",
+          "description": "Role Description We're looking for a Senior Data Scientist to partner with Marketing, Brand, Product and Finance teams to answer key questions about the effectiveness of marketing across all our paid and owned channels. We solve challenging problems and boost busine",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Infrastructure Software Engineer",
+          "location": "Remote - Poland",
+          "url": "https://jobs.dropbox.com/listing/6333181?gh_jid=6333181",
+          "description": "Role Description As an Infrastructure Engineer, your role will be crucial in shaping",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Infrastructure Software Engineer, DevFleet",
+          "location": "Remote - Poland",
+          "url": "https://jobs.dropbox.com/listing/7749441?gh_jid=7749441",
+          "description": "Role Description As an Infrastructure Engineer on the Developer Platform team, your role will be crucial in shaping and co",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
     "EdgeDB": {
       "count": 0,
       "ai_ml_count": 0,
@@ -452,9 +646,85 @@
       "jobs": []
     },
     "Fivetran": {
-      "count": 160,
+      "count": 161,
       "ai_ml_count": 0,
       "jobs": []
+    },
+    "GitLab": {
+      "count": 183,
+      "ai_ml_count": 10,
+      "jobs": [
+        {
+          "title": "Engineering Manager, AI Engineering:Workflow Catalog",
+          "location": "Remote, EMEA; Remote, US-Southeast",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8484753002",
+          "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Engineering Manager, Infrastructure Platforms",
+          "location": "Remote, India",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8489179002",
+          "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Infrastructure Security Engineer (USA)",
+          "location": "Remote, US",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8459132002",
+          "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Manager, Infrastructure Security (USA)",
+          "location": "Remote, US",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8468166002",
+          "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Principal Engineer, Infrastructure Platforms",
+          "location": "Remote, Australia; Remote, Canada; Remote, France; Remote, Germany; Remote, India; Remote, Ireland; Remote, Israel; Remote, Japan; Remote, Netherlands; Remote, Singapore; Remote, South Korea; Remote, Spain; Remote, United Kingdom; Remote, US",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8366595002",
+          "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior AI Engineer",
+          "location": "Remote, EMEA",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8464072002",
+          "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Backend Engineer(Golang),Software Supply Chain Security: Auth Infrastructure",
+          "location": "Remote, Americas; Remote, APAC; Remote, Canada",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8157520002",
+          "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Backend Engineer (Ruby and/or Go), Tenant Scale; Cells Infrastructure",
+          "location": "Remote, Americas; Remote, APAC; Remote, EMEA",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8437148002",
+          "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Fullstack Engineer (TypeScript), AI Engineering: Editor Extensions",
+          "location": "Remote, APAC; Remote, Canada; Remote, Ireland; Remote, Netherlands; Remote, United Kingdom; Remote, US-Southeast",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8452278002",
+          "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Backend (Python) Engineer, AI Engineering:Duo Chat",
+          "location": "Remote, Americas; Remote, Canada; Remote, Ireland; Remote, Netherlands; Remote, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8450446002",
+          "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+          "source": "greenhouse_api"
+        }
+      ]
     },
     "Groq": {
       "count": 0,
@@ -481,6 +751,124 @@
       "ai_ml_count": 0,
       "jobs": []
     },
+    "Instacart": {
+      "count": 133,
+      "ai_ml_count": 16,
+      "jobs": [
+        {
+          "title": "Engineering Manager, Machine Learning (Caper)",
+          "location": "United States - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=7759475",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Principal Product Manager, Agentic Commerce",
+          "location": "United States - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=7597064",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Principal Product Manager, Agentic Commerce",
+          "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+          "url": "https://instacart.careers/job/?gh_jid=7597066",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Applied Scientist II, Ads Optimization",
+          "location": "United States - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=7793391",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Data Scientist - Ads Auctions",
+          "location": "United States - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=7762552",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Data Scientist - Ads Auctions",
+          "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+          "url": "https://instacart.careers/job/?gh_jid=7762531",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Data Scientist II - AI for Analytics",
+          "location": "United States - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=7779561",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Data Scientist II - AI for Analytics",
+          "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+          "url": "https://instacart.careers/job/?gh_jid=7779563",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Machine Learning Engineer II, Ads Response Prediction",
+          "location": "United States - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=7776451",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Machine Learning Engineer II, Growth Modeling",
+          "location": "USA - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=7566001",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Machine Learning Engineer II, Search & Recommendations Ranking",
+          "location": "US - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=7565508",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Staff Machine Learning Engineer, Ads Quality",
+          "location": "United States - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=6967732",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Staff Machine Learning Engineer, Search & Discovery",
+          "location": "United States - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=7723662",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Staff Software Engineer, Ads Infrastructure & Systems",
+          "location": "United States - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=7066269",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Staff Software Engineer, Data Infrastructure",
+          "location": "United States - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=7766600",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Senior Staff Software Engineer, Data Infrastructure",
+          "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+          "url": "https://instacart.careers/job/?gh_jid=7766602",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api"
+        }
+      ]
+    },
     "Intercom": {
       "count": 190,
       "ai_ml_count": 0,
@@ -496,8 +884,18 @@
       "ai_ml_count": 0,
       "jobs": []
     },
+    "LinkedIn": {
+      "count": 53,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
     "Loom": {
       "count": 0,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
+    "Lyft": {
+      "count": 155,
       "ai_ml_count": 0,
       "jobs": []
     },
@@ -760,6 +1158,11 @@
       "ai_ml_count": 0,
       "jobs": []
     },
+    "Netlify": {
+      "count": 2,
+      "ai_ml_count": 0,
+      "jobs": []
+    },
     "New Relic": {
       "count": 57,
       "ai_ml_count": 0,
@@ -799,6 +1202,145 @@
       "count": 0,
       "ai_ml_count": 0,
       "jobs": []
+    },
+    "Pinterest": {
+      "count": 133,
+      "ai_ml_count": 19,
+      "jobs": [
+        {
+          "title": "Director, Machine Learning Engineering \u2013 Growth ",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7586364",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Engineering Manager, Agent Foundations",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7494628",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Engineering Manager II, Machine Learning \u2013 User Understanding",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7494658",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Machine Learning Engineer, Core Engineering",
+          "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121450",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Manager II, Machine Learning-Content Success",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7528427",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Manager II, Machine Learning Engineering, Core Engineering ",
+          "location": "San Francisco, CA, US;  Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7075176",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Manager II, Machine Learning-Search",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7239260",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Principal Machine Learning Engineer, Growth",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7488434",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Sr. Data Scientist, Core",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6087213",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Sr. Data Scientist, Gen AI Automation",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7527221",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Sr. Data Scientist, tvScientific",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7642251",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Sr. Machine Learning Engineer, tvScientific",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7642268",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Sr. Staff Data & Applied Scientist, GenAI & Labeling Platforms",
+          "location": "Palo Alto, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7775686",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Sr. Staff GenAI Content & Conversational Designer, Monetization",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7684632",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Sr. Staff Technical Program Manager, GenAI",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7295394",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Data Scientist, Ad Measurement Products",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6482819",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Data Scientist, Engagement Ecosystem ",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6819404",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Content Quality Signals",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7531060",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        },
+        {
+          "title": "Staff Software Engineer, Agent Foundations",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7494612",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api"
+        }
+      ]
     },
     "Plaid": {
       "count": 96,
@@ -880,7 +1422,7 @@
       "jobs": []
     },
     "Rocket Lab": {
-      "count": 259,
+      "count": 260,
       "ai_ml_count": 0,
       "jobs": []
     },
@@ -925,7 +1467,7 @@
       "jobs": []
     },
     "SpaceX": {
-      "count": 1547,
+      "count": 1550,
       "ai_ml_count": 0,
       "jobs": []
     },
@@ -1066,7 +1608,7 @@
       "jobs": []
     },
     "Twilio": {
-      "count": 135,
+      "count": 137,
       "ai_ml_count": 8,
       "jobs": [
         {
@@ -1085,15 +1627,15 @@
         },
         {
           "title": "Senior Manager, Platform Engineering - Secure Supply Chain",
-          "location": "Remote - Canada",
-          "url": "https://job-boards.greenhouse.io/twilio/jobs/7708025",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7755317",
           "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
           "source": "greenhouse_api"
         },
         {
           "title": "Senior Manager, Platform Engineering - Secure Supply Chain",
-          "location": "Remote - US",
-          "url": "https://job-boards.greenhouse.io/twilio/jobs/7755317",
+          "location": "Remote - Canada",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7708025",
           "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
           "source": "greenhouse_api"
         },
@@ -1133,7 +1675,7 @@
       "jobs": []
     },
     "Vercel": {
-      "count": 78,
+      "count": 79,
       "ai_ml_count": 0,
       "jobs": []
     },
@@ -1195,7 +1737,7 @@
       "jobs": []
     },
     "Zscaler": {
-      "count": 295,
+      "count": 293,
       "ai_ml_count": 2,
       "jobs": [
         {

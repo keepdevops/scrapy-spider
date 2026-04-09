@@ -1,0 +1,24 @@
+# Example results.yaml
+# This is a sample file showing the expected output format
+
+summary:
+  total_jobs: 1000
+  total_filtered: 50
+  companies_scraped: 60
+  companies_with_jobs: 40
+  generated_at: "2026-04-08 15:00"
+  filters:
+    location: ["Remote", "Bay Area"]
+    remote_only: false
+    include_interns: false
+
+companies:
+  Anthropic:
+    count: 100
+    ai_ml_count: 25
+    jobs:
+      - title: Senior AI Engineer
+        location: San Francisco, CA
+        url: https://anthropic.com/careers/123
+        description: "Build Claude..."
+        source: greenhouse_api
