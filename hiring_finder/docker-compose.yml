@@ -65,14 +65,3 @@ services:
     command: |
       sh -c "python3 scrape_parallel.py --remote-only && python3 notify.py"
     restart: unless-stopped
-
-  frontend:
-    build: ./frontend
-    container_name: hiring-frontend
-    ports:
-      - "3000:3000"
-    volumes:
-      - ./data:/app/data:ro
-    profiles:
-      - frontend
-    restart: unless-stopped

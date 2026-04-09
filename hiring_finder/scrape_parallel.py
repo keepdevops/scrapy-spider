@@ -8,12 +8,66 @@ import yaml
 import json
 import time
 from collections import defaultdict
-from datetime import datetime
-from urllib.parse import urljoin
+from datetime import datetime, timedelta
+from urllib.parse import urljoin, urlparse, parse_qs
 
 from playwright.async_api import async_playwright
 from bs4 import BeautifulSoup
 import requests
+from tqdm import tqdm
+
+
+class CircuitBreaker:
+    def __init__(self, failure_threshold=5, timeout=60):
+        self.failure_threshold = failure_threshold
+        self.timeout = timeout
+        self.failures = defaultdict(int)
+        self.last_failure = defaultdict(lambda: None)
+        self.opened = set()
+    
+    def is_open(self, key):
+        if key in self.opened:
+            if time.time() - self.last_failure[key] > self.timeout:
+                self.opened.discard(key)
+                self.failures[key] = 0
+                return False
+            return True
+        return False
+    
+    def record_failure(self, key):
+        self.failures[key] += 1
+        self.last_failure[key] = time.time()
+        if self.failures[key] >= self.failure_threshold:
+            self.opened.add(key)
+    
+    def record_success(self, key):
+        self.failures[key] = 0
+        self.opened.discard(key)
+
+
+circuit_breaker = CircuitBreaker(failure_threshold=3, timeout=120)
+
+
+def exponential_backoff(attempt, base_delay=1, max_delay=30):
+    delay = min(base_delay * (2 ** attempt) + random.uniform(0, 1), max_delay)
+    return delay
+
+
+def rate_limited(max_calls=10, window=60):
+    calls = []
+    def _rate_limit():
+        now = time.time()
+        calls[:] = [t for t in calls if now - t < window]
+        if len(calls) >= max_calls:
+            sleep_time = window - (now - calls[0])
+            if sleep_time > 0:
+                time.sleep(sleep_time)
+        calls.append(time.time())
+    return _rate_limit
+
+
+api_rate_limit = rate_limited(max_calls=15, window=60)
+
 
 USER_AGENTS = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36",
@@ -126,105 +180,50 @@ def get_stealth_headers():
     }
 
 DEFAULT_COMPANIES = {
-    "Sierra": "https://sierra.ai/careers",
     "Anthropic": "https://www.anthropic.com/careers",
-    "Perplexity AI": "https://www.perplexity.ai/hub/careers",
-    "Scale AI": "https://scale.com/careers",
     "Databricks": "https://www.databricks.com/company/careers",
     "Together AI": "https://www.together.ai/careers",
-    "OpenAI": "https://openai.com/careers/",
     "Anduril": "https://www.anduril.com/careers",
-    "NVIDIA": "https://www.nvidia.com/en-us/about-nvidia/careers/",
     "xAI": "https://x.ai/careers",
-    "Adept": "https://www.adept.ai/careers",
-    "Character.AI": "https://character.ai/careers",
-    "Runway": "https://runwayml.com/careers",
-    "Cohere": "https://cohere.com/careers",
     "Mistral AI": "https://mistral.ai/careers",
-    "ElevenLabs": "https://elevenlabs.io/careers",
-    "Cerebras": "https://www.cerebras.net/careers",
-    "Groq": "https://groq.com/careers",
-    "Replicate": "https://replicate.com/careers",
-    "Magic": "https://magic.dev/careers",
-    "Symbolic AI": "https://symbolic.ai/careers",
-    "Hugging Face": "https://huggingface.co/jobs",
+    "Scale AI": "https://scale.com/careers",
     "Stability AI": "https://stability.ai/careers",
     "Inflection": "https://inflection.ai/careers",
     "Figma": "https://figma.com/careers",
-    "Abacus AI": "https://abacus.ai/careers",
-    "Weave": "https://weave.io/careers",
-    "Nexus": "https://nexus.io/careers",
-    "Palo Alto Networks": "https://paloaltonetworks.com/careers",
-    "Cribl": "https://cribl.io/careers",
-    "Clarifai": "https://clarifai.com/careers",
-    "Snorkel": "https://snorkel.ai/careers",
-    "SuperAnnotate": "https://superannotate.com/careers",
     "Cloudflare": "https://cloudflare.com/careers",
-    "MongoDB": "https://mongodb.com/careers",
     "Datadog": "https://datadog.com/careers",
     "Elastic": "https://elastic.co/careers",
     "Vercel": "https://vercel.com/careers",
-    "Fastly": "https://fastly.com/careers",
     "Okta": "https://okta.com/careers",
-    "Zscaler": "https://zscaler.com/careers",
-    "Lightricks": "https://lightricks.com/careers",
-    "Typeface": "https://typeface.ai/careers",
     "ClickHouse": "https://clickhouse.com/careers",
-    "PlanetScale": "https://planetscale.com/careers",
     "New Relic": "https://newrelic.com/careers",
-    "Sumo Logic": "https://sumologic.com/careers",
     "Fivetran": "https://fivetran.com/careers",
     "Yugabyte": "https://yugabyte.com/careers",
     "Materialize": "https://materialize.com/careers",
-    "Outrider": "https://outrider.com/careers",
-    "Comet": "https://comet.com/careers",
-    "Dataiku": "https://dataiku.com/careers",
-    "EdgeDB": "https://edgedb.com/careers",
-    "Neon": "https://neon.tech/careers",
-    "Turso": "https://turso.tech/careers",
     "SpaceX": "https://spacex.com/careers",
     "Rocket Lab": "https://rocketlab.com/careers",
     "Palantir": "https://palantir.com/careers",
-    "Shield AI": "https://shield.ai/careers",
     "Mercury": "https://mercury.com/careers",
-    "Pure Storage": "https://purestorage.com/careers",
-    "Rubrik": "https://rubrik.com/careers",
-    "Dragos": "https://dragos.com/careers",
-    "Tanium": "https://tanium.com/careers",
-    "Tenable": "https://tenable.com/careers",
-    "CrowdStrike": "https://crowdstrike.com/careers",
-    "SentinelOne": "https://sentinelone.com/careers",
-    "Axiom": "https://axiom.ai/careers",
-    "IAI": "https://iai.co.il/careers",
-    "Apex": "https://apex.space/careers",
-    "Impulse": "https://impulse.space/careers",
-    "Aeva": "https://aeva.com/careers",
-    "Shield": "https://shield.com/careers",
     "Stripe": "https://stripe.com/jobs",
     "Brex": "https://brex.com/careers",
-    "Intercom": "https://intercom.com/careers",
     "Braze": "https://braze.com/careers",
     "Twilio": "https://twilio.com/careers",
     "Plaid": "https://plaid.com/careers",
-    "Toast": "https://toasttab.com/careers",
     "Klaviyo": "https://klaviyo.com/careers",
     "Asana": "https://asana.com/careers",
     "Airtable": "https://airtable.com/careers",
     "Webflow": "https://webflow.com/careers",
     "Square": "https://squareup.com/careers",
-    "Loom": "https://loom.com/careers",
-    "Calendly": "https://calendly.com/careers",
     "Zapier": "https://zapier.com/careers",
-    "Miro": "https://miro.com/careers",
-    "A16Z": "https://a16z.com/careers",
     "Airbnb": "https://airbnb.com/careers",
     "GitLab": "https://gitlab.com/jobs",
     "Lyft": "https://lyft.com/careers",
     "Instacart": "https://instacart.com/careers",
     "Pinterest": "https://pinterest.com/careers",
     "Dropbox": "https://dropbox.com/jobs",
-    "LinkedIn": "https://linkedin.com/careers",
     "Netlify": "https://netlify.com/careers",
+    "Coinbase": "https://coinbase.com/careers",
+    "Robinhood": "https://robinhood.com/us/en/about/careers/",
 }
 
 GREENHOUSE_APIS = {
@@ -453,6 +452,84 @@ def clean_html(text: str) -> str:
     text = re.sub(r'\s+', ' ', text).strip()
     return text
 
+
+REQUIREMENTS_PATTERNS = [
+    (re.compile(r'(?:minimum|required|必备|you must|essential|qualification)s?[:\s]*([^\n]+)', re.I), 'requirements'),
+    (re.compile(r'(?:experience|expertise|skills?)[:\s]*([^\n]+)', re.I), 'experience'),
+    (re.compile(r'(?:education|degree|qualification)s?[:\s]*([^\n]+)', re.I), 'education'),
+    (re.compile(r'(?:responsibilities|duties|what you\'ll do)[:\s]*([^\n]+)', re.I), 'responsibilities'),
+    (re.compile(r'(?:preferred|nice to have|bonus|plus)[:\s]*([^\n]+)', re.I), 'preferred'),
+]
+
+TECH_KEYWORDS = re.compile(
+    r'\b(python|java|javascript|typescript|go|rust|c\+\+|sql|react|vue|angular|'
+    r'tensorflow|pytorch|sklearn|numpy|pandas|spark|hadoop|kubernetes|docker|'
+    r'aws|azure|gcp|kubernetes|mlops|llm|gpt|bert|transformer|rag|vector|'
+    r'postgres|mysql|redis|mongodb|elasticsearch|kafka|grpc|rest|graphql)\b',
+    re.I
+)
+
+
+def extract_requirements(description: str) -> dict:
+    if not description:
+        return {'summary': '', 'tech': [], 'years': None}
+    
+    lines = description.split('.')
+    key_lines = []
+    
+    for pattern, label in REQUIREMENTS_PATTERNS:
+        matches = pattern.findall(description)
+        for match in matches[:2]:
+            if len(match) > 30:
+                key_lines.append(match.strip()[:200])
+    
+    tech_stack = list(set(TECH_KEYWORDS.findall(description)))[:15]
+    
+    years_match = re.search(r'(\d+)\+?\s*(?:years?|yrs?)\s*(?:of\s*)?(?:experience|exp)', description, re.I)
+    years_exp = int(years_match.group(1)) if years_match else None
+    
+    summary = ' '.join(key_lines[:3])[:300] if key_lines else description[:200] + "..."
+    
+    return {
+        'summary': summary,
+        'tech': tech_stack,
+        'years': years_exp
+    }
+
+
+def get_cover_letter_context(job: dict) -> str:
+    reqs = extract_requirements(job.get('description', ''))
+    
+    parts = []
+    
+    if job.get('seniority') == 'senior':
+        parts.append("Demonstrate 5+ years of relevant experience and track record of delivering complex projects.")
+    elif job.get('seniority') == 'mid':
+        parts.append("Highlight 2-4 years of hands-on experience with relevant technologies.")
+    
+    if reqs['tech']:
+        top_tech = reqs['tech'][:5]
+        parts.append(f"Emphasize proficiency in: {', '.join(top_tech)}.")
+    
+    if reqs['years']:
+        parts.append(f"Address {reqs['years']}+ years experience requirement directly.")
+    
+    role_types = job.get('role', [])
+    if 'ml-engineer' in role_types:
+        parts.append("Discuss specific ML projects, model training experience, and production deployments.")
+    elif 'research' in role_types:
+        parts.append("Highlight publications, research experience, and academic background.")
+    elif 'infrastructure' in role_types:
+        parts.append("Emphasize scale, reliability, and distributed systems experience.")
+    
+    if job.get('tags'):
+        if 'visa-sponsorship' in job.get('tags', []):
+            parts.append("Confirm eligibility for visa sponsorship if applicable.")
+        if 'clearance' in job.get('tags', []):
+            parts.append("Address security clearance status explicitly.")
+    
+    return ' '.join(parts)
+
 def extract_short_description(elem):
     text = elem.get_text(strip=True)
     if 60 < len(text) < 400 and not re.search(r'©|privacy|terms|cookie', text, re.I):
@@ -504,6 +581,124 @@ def filter_jobs(jobs: list, include_intern: bool = False, min_level: str = "mid"
         filtered.append(job)
     return filtered
 
+
+SENIORITY_PATTERNS = [
+    (re.compile(r'\b(staff|principal|senior architect)\b', re.I), 'senior'),
+    (re.compile(r'\b(senior|sr\.?|sr )\b', re.I), 'senior'),
+    (re.compile(r'\b(junior|jr\.?|jr |entry.?(level)?|associate)\b', re.I), 'junior'),
+    (re.compile(r'\b(intern|internship|trainee|graduate)\b', re.I), 'intern'),
+]
+
+ROLE_PATTERNS = [
+    (re.compile(r'\b(ml engineer|ai engineer|machine learning engineer|deep learning)\b', re.I), 'ml-engineer'),
+    (re.compile(r'\b(research scientist|research engineer|applied scientist)\b', re.I), 'research'),
+    (re.compile(r'\b(backend|back.end|server.side|api)\b', re.I), 'backend'),
+    (re.compile(r'\b(frontend|front.end|ui|ux)\b', re.I), 'frontend'),
+    (re.compile(r'\b(fullstack|full.stack|full stack)\b', re.I), 'fullstack'),
+    (re.compile(r'\b(mobile|ios|android|react native)\b', re.I), 'mobile'),
+    (re.compile(r'\b(devops|sre|site reliability|infrastructure|platform engineer)\b', re.I), 'infrastructure'),
+    (re.compile(r'\b(data engineer|data scientist|analytics)\b', re.I), 'data'),
+    (re.compile(r'\b(security|infosec|cybersecurity)\b', re.I), 'security'),
+    (re.compile(r'\b(product manager|pm|program manager)\b', re.I), 'product'),
+]
+
+TAG_PATTERNS = [
+    (re.compile(r'\bremote\b', re.I), 'remote'),
+    (re.compile(r'\bhybrid\b', re.I), 'hybrid'),
+    (re.compile(r'\b(sponsorship|visa|h1b|green card)\b', re.I), 'visa-sponsorship'),
+    (re.compile(r'\b(clearance|secret|top secret|ts/sci)\b', re.I), 'clearance'),
+    (re.compile(r'\b(founding|cofounder|co-founder)\b', re.I), 'founding'),
+    (re.compile(r'\b(contract|freelance|temp)\b', re.I), 'contract'),
+]
+
+
+def extract_seniority(title: str) -> str:
+    for pattern, level in SENIORITY_PATTERNS:
+        if pattern.search(title):
+            return level
+    return 'mid'
+
+
+def extract_role_tags(title: str) -> list:
+    tags = []
+    for pattern, tag in ROLE_PATTERNS:
+        if pattern.search(title):
+            tags.append(tag)
+    return tags if tags else ['general']
+
+
+def extract_job_tags(title: str, description: str = "") -> list:
+    text = f"{title} {description}".lower()
+    tags = []
+    for pattern, tag in TAG_PATTERNS:
+        if pattern.search(text):
+            tags.append(tag)
+    return tags
+
+
+def classify_job(job: dict) -> dict:
+    title = job.get("job_title", "")
+    description = job.get("description_snippet", "")
+    
+    return {
+        "seniority": extract_seniority(title),
+        "role_type": extract_role_tags(title),
+        "tags": extract_job_tags(title, description)
+    }
+
+
+def normalize_job_key(title: str, url: str) -> str:
+    title_norm = re.sub(r'[^\w\s]', '', title.lower())
+    title_norm = re.sub(r'\s+', ' ', title_norm).strip()
+    url_norm = url.split('?')[0].split('#')[0].rstrip('/').lower()
+    return f"{title_norm}|{url_norm}"
+
+
+def deduplicate_jobs(jobs: list) -> list:
+    seen = set()
+    unique = []
+    for job in jobs:
+        key = normalize_job_key(job.get("job_title", ""), job.get("job_url", ""))
+        if key not in seen:
+            seen.add(key)
+            unique.append(job)
+    return unique
+
+
+COMPANY_METADATA = {
+    "Anthropic": {"industry": "AI Safety", "stage": "Late", "headcount": "200-500"},
+    "Databricks": {"industry": "Data/ML Platform", "stage": "Public", "headcount": "5000+"},
+    "Mistral AI": {"industry": "LLM", "stage": "Early", "headcount": "50-200"},
+    "Scale AI": {"industry": "Data Labeling", "stage": "Late", "headcount": "500-1000"},
+    "Anduril": {"industry": "Defense Tech", "stage": "Late", "headcount": "1000+"},
+    "Stripe": {"industry": "Fintech", "stage": "Public", "headcount": "7000+"},
+    "Airbnb": {"industry": "Travel", "stage": "Public", "headcount": "6000+"},
+    "Figma": {"industry": "Design", "stage": "Public", "headcount": "1000+"},
+    "Coinbase": {"industry": "Crypto", "stage": "Public", "headcount": "3000+"},
+    "Datadog": {"industry": "Observability", "stage": "Public", "headcount": "4000+"},
+    "Cloudflare": {"industry": "Networking", "stage": "Public", "headcount": "3000+"},
+    "Palantir": {"industry": "Data Analytics", "stage": "Public", "headcount": "3000+"},
+    "Pinterest": {"industry": "Social Media", "stage": "Public", "headcount": "3000+"},
+    "Lyft": {"industry": "Rideshare", "stage": "Public", "headcount": "5000+"},
+    "GitLab": {"industry": "DevOps", "stage": "Public", "headcount": "2000+"},
+    "Instacart": {"industry": "Grocery", "stage": "Public", "headcount": "1000+"},
+    "Dropbox": {"industry": "Cloud Storage", "stage": "Public", "headcount": "2000+"},
+    "Netlify": {"industry": "Web Platform", "stage": "Late", "headcount": "300-500"},
+    "Vercel": {"industry": "Web Platform", "stage": "Late", "headcount": "200-500"},
+    "Elastic": {"industry": "Search/DB", "stage": "Public", "headcount": "3000+"},
+    "Twilio": {"industry": "Communications", "stage": "Public", "headcount": "8000+"},
+    "Asana": {"industry": "Productivity", "stage": "Public", "headcount": "1000+"},
+    "Klaviyo": {"industry": "Marketing Tech", "stage": "Public", "headcount": "2000+"},
+    "Brex": {"industry": "Fintech", "stage": "Late", "headcount": "500-1000"},
+    "Robinhood": {"industry": "Fintech", "stage": "Public", "headcount": "3000+"},
+    "SpaceX": {"industry": "Aerospace", "stage": "Private", "headcount": "10000+"},
+    "Rocket Lab": {"industry": "Aerospace", "stage": "Public", "headcount": "1000+"},
+    "Together AI": {"industry": "AI/ML Platform", "stage": "Early", "headcount": "50-200"},
+    "Stability AI": {"industry": "Generative AI", "stage": "Early", "headcount": "100-500"},
+    "Inflection": {"industry": "AI", "stage": "Mid", "headcount": "50-200"},
+    "xAI": {"industry": "AI", "stage": "Early", "headcount": "20-100"},
+}
+
 def parse_args():
     parser = argparse.ArgumentParser(description="AI/Tech Job Scraper")
     parser.add_argument("--location", "-l", nargs="+", default=["Remote", "Bay Area"],
@@ -518,49 +713,148 @@ def parse_args():
                         help="Output file path")
     parser.add_argument("--companies", nargs="*",
                         help="Specific companies to scrape (default: all)")
+    parser.add_argument("--dry-run", action="store_true",
+                        help="Test scrape without saving results")
+    parser.add_argument("--incremental", action="store_true",
+                        help="Only scrape companies that had 0 jobs in previous run")
+    parser.add_argument("--watch", "-w", action="store_true",
+                        help="Watch mode: re-scrape periodically")
+    parser.add_argument("--interval", type=int, default=3600,
+                        help="Interval in seconds for watch mode (default: 3600)")
+    parser.add_argument("--search", "-s",
+                        help="Search jobs in results file (live search)")
     return parser.parse_args()
 
 def format_job_for_yaml(job: dict) -> dict:
-    return {
+    classification = classify_job(job)
+    requirements = extract_requirements(job.get("description_snippet", ""))
+    cover_letter = get_cover_letter_context(job)
+    
+    result = {
         "title": job.get("job_title", ""),
         "location": job.get("location", "Bay Area / Remote"),
         "url": job.get("job_url", ""),
         "description": clean_html(job.get("description_snippet", ""))[:280] if job.get("description_snippet") else "",
-        "source": job.get("source", "company")
+        "source": job.get("source", "company"),
+        "seniority": classification["seniority"],
+        "role": classification["role_type"],
+        "tags": classification["tags"],
     }
+    if job.get("salary_range"):
+        result["salary"] = job["salary_range"]
+    if requirements['tech']:
+        result["tech_stack"] = requirements['tech']
+    if requirements['years']:
+        result["years_exp"] = requirements['years']
+    if cover_letter:
+        result["cover_letter"] = cover_letter
+    return result
 
-def try_greenhouse_api(company_key: str) -> list:
-    api_url = GREENHOUSE_APIS.get(company_key)
-    if not api_url:
+def extract_salary_greenhouse(job: dict) -> str:
+    metadata = job.get("metadata", [])
+    if isinstance(metadata, list):
+        for meta in metadata:
+            if isinstance(meta, dict) and "salary" in str(meta.get("name", "")).lower():
+                value = meta.get("value", "")
+                if value:
+                    return str(value)
+    custom_fields = job.get("custom_fields", [])
+    if isinstance(custom_fields, list):
+        for field in custom_fields:
+            if isinstance(field, dict) and "salary" in str(field.get("name", "")).lower():
+                value = field.get("value", "")
+                if value:
+                    return str(value)
+    return ""
+
+
+def try_greenhouse_api(company_key: str, max_pages: int = 10) -> list:
+    base_url = GREENHOUSE_APIS.get(company_key)
+    if not base_url:
         return []
-    try:
-        resp = requests.get(api_url, headers=get_realistic_headers(), timeout=30)
-        if resp.status_code == 200:
-            data = resp.json()
-            jobs = []
-            for job in data.get("jobs", []):
-                loc = job.get("location", {})
-                location = loc.get("name", "Remote") if isinstance(loc, dict) else (loc or "Remote")
-                jobs.append({
-                    "job_title": job.get("title", ""),
-                    "location": location,
-                    "job_url": job.get("absolute_url", ""),
-                    "description_snippet": job.get("content", "")[:300] if job.get("content") else "",
-                    "salary_range": "",
-                    "source": "greenhouse_api"
-                })
-            return jobs
-    except Exception:
-        pass
-    return []
+    
+    if circuit_breaker.is_open(company_key):
+        return []
+    
+    all_jobs = []
+    parsed = urlparse(base_url)
+    base_path = f"{parsed.scheme}://{parsed.netloc}{parsed.path}"
+    
+    for page in range(1, max_pages + 1):
+        page_url = f"{base_path}?content=true&page={page}"
+        for attempt in range(3):
+            try:
+                api_rate_limit()
+                resp = requests.get(page_url, headers=get_realistic_headers(), timeout=30)
+                
+                if resp.status_code == 429:
+                    wait = exponential_backoff(attempt)
+                    time.sleep(wait)
+                    continue
+                
+                if resp.status_code != 200:
+                    if page == 1:
+                        circuit_breaker.record_failure(company_key)
+                    break
+                
+                circuit_breaker.record_success(company_key)
+                data = resp.json()
+                jobs = data.get("jobs", [])
+                if not jobs:
+                    return all_jobs
+                    
+                for job in jobs:
+                    loc = job.get("location", {})
+                    location = loc.get("name", "Remote") if isinstance(loc, dict) else (loc or "Remote")
+                    salary = extract_salary_greenhouse(job)
+                    all_jobs.append({
+                        "job_title": job.get("title", ""),
+                        "location": location,
+                        "job_url": job.get("absolute_url", ""),
+                        "description_snippet": job.get("content", "")[:300] if job.get("content") else "",
+                        "salary_range": salary,
+                        "source": "greenhouse_api"
+                    })
+                
+                if len(jobs) < 100:
+                    return all_jobs
+                break
+                
+            except requests.exceptions.Timeout:
+                if attempt == 2:
+                    circuit_breaker.record_failure(company_key)
+                    return all_jobs
+                time.sleep(exponential_backoff(attempt))
+            except Exception as e:
+                if attempt == 2:
+                    circuit_breaker.record_failure(company_key)
+                    return all_jobs
+                time.sleep(exponential_backoff(attempt))
+    
+    return all_jobs
 
 def try_ashby_api(company_key: str) -> list:
     api_url = ASHBY_APIS.get(company_key)
     if not api_url:
         return []
-    try:
-        resp = requests.get(api_url, headers=get_realistic_headers(), timeout=30)
-        if resp.status_code == 200:
+    
+    if circuit_breaker.is_open(f"ashby_{company_key}"):
+        return []
+    
+    for attempt in range(3):
+        try:
+            api_rate_limit()
+            resp = requests.get(api_url, headers=get_realistic_headers(), timeout=30)
+            
+            if resp.status_code == 429:
+                time.sleep(exponential_backoff(attempt))
+                continue
+            
+            if resp.status_code != 200:
+                circuit_breaker.record_failure(f"ashby_{company_key}")
+                return []
+            
+            circuit_breaker.record_success(f"ashby_{company_key}")
             data = resp.json()
             jobs = []
             departments = data.get("departments", []) if isinstance(data, dict) else []
@@ -575,31 +869,78 @@ def try_ashby_api(company_key: str) -> list:
                         "source": "ashby_api"
                     })
             return jobs
-    except Exception:
-        pass
+        except requests.exceptions.Timeout:
+            if attempt == 2:
+                circuit_breaker.record_failure(f"ashby_{company_key}")
+                return []
+            time.sleep(exponential_backoff(attempt))
+        except Exception:
+            if attempt == 2:
+                circuit_breaker.record_failure(f"ashby_{company_key}")
+                return []
+            time.sleep(exponential_backoff(attempt))
     return []
+
+def extract_salary_lever(job: dict) -> str:
+    compensation = job.get("compensation", "")
+    if compensation:
+        return compensation
+    
+    pay_rate = job.get("payRate", {})
+    if isinstance(pay_rate, dict):
+        amount = pay_rate.get("amount", "")
+        unit = pay_rate.get("unit", "")
+        if amount:
+            return f"{amount} {unit}".strip()
+    
+    return ""
+
 
 def try_lever_api(company_key: str) -> list:
     api_url = LEVER_APIS.get(company_key)
     if not api_url:
         return []
-    try:
-        resp = requests.get(api_url, headers=get_realistic_headers(), timeout=30)
-        if resp.status_code == 200:
+    
+    if circuit_breaker.is_open(f"lever_{company_key}"):
+        return []
+    
+    for attempt in range(3):
+        try:
+            api_rate_limit()
+            resp = requests.get(api_url, headers=get_realistic_headers(), timeout=30)
+            
+            if resp.status_code == 429:
+                time.sleep(exponential_backoff(attempt))
+                continue
+            
+            if resp.status_code != 200:
+                circuit_breaker.record_failure(f"lever_{company_key}")
+                return []
+            
+            circuit_breaker.record_success(f"lever_{company_key}")
             data = resp.json()
             jobs = []
             for job in data if isinstance(data, list) else data.get("data", []):
+                salary = extract_salary_lever(job)
                 jobs.append({
                     "job_title": job.get("text", "") or job.get("title", ""),
                     "location": job.get("location", "Bay Area / Remote"),
                     "job_url": job.get("absoluteUrl", "") or job.get("hostedUrl", ""),
                     "description_snippet": job.get("description", "")[:300] if job.get("description") else "",
-                    "salary_range": "",
+                    "salary_range": salary,
                     "source": "lever_api"
                 })
             return jobs
-    except Exception:
-        pass
+        except requests.exceptions.Timeout:
+            if attempt == 2:
+                circuit_breaker.record_failure(f"lever_{company_key}")
+                return []
+            time.sleep(exponential_backoff(attempt))
+        except Exception:
+            if attempt == 2:
+                circuit_breaker.record_failure(f"lever_{company_key}")
+                return []
+            time.sleep(exponential_backoff(attempt))
     return []
 
 def try_all_apis(company_key: str) -> list:
@@ -838,19 +1179,85 @@ async def scrape_company(page, company_name: str, base_url: str):
                             })
 
     print(f"    → Found {len(jobs)} unique jobs for {company_name}")
-    return company_name, jobs
+    return company_name, deduplicate_jobs(jobs)
 
-async def main():
-    args = parse_args()
+def load_previous_results() -> dict:
+    prev_path = "data/previous_results.json"
+    if os.path.exists(prev_path):
+        with open(prev_path) as f:
+            return json.load(f)
+    return {}
+
+
+def save_previous_results(results: dict):
+    prev_path = "data/previous_results.json"
+    os.makedirs("data", exist_ok=True)
+    with open(prev_path, "w") as f:
+        json.dump(results, f, indent=2)
+
+
+def search_results_file(query: str):
+    results_path = "data/results.yaml"
+    if not os.path.exists(results_path):
+        print(f"Results file not found: {results_path}")
+        print("Run the scraper first: python scrape_parallel.py")
+        return
     
-    print("\n" + "="*95)
-    print("Bay Area AI/Tech Hiring Scraper - Enhanced Version")
-    print("="*95)
+    with open(results_path) as f:
+        data = yaml.safe_load(f)
     
-    print(f"\nFilters:")
-    print(f"  Location: {args.location if not args.remote_only else 'Remote only'}")
-    print(f"  Include interns: {args.include_interns}")
-    print(f"  Min level: {args.min_level}")
+    query_lower = query.lower()
+    matches = []
+    
+    for company, info in data.get("companies", {}).items():
+        for job in info.get("jobs", []):
+            title = job.get("title", "").lower()
+            location = job.get("location", "").lower()
+            description = job.get("description", "").lower()
+            
+            if query_lower in title or query_lower in location or query_lower in description:
+                matches.append({
+                    "company": company,
+                    **job
+                })
+    
+    if not matches:
+        print(f"No jobs matching '{query}'")
+        return
+    
+    print(f"\nFound {len(matches)} matching jobs:\n")
+    print("-" * 80)
+    for job in matches[:50]:
+        print(f"[{job['company']}] {job['title']}")
+        print(f"  📍 {job.get('location', 'N/A')} | {job.get('seniority', 'N/A')}")
+        print(f"  {job.get('url', '')}")
+        if job.get('tech_stack'):
+            print(f"  Tech: {', '.join(job['tech_stack'][:5])}")
+        print()
+    
+    if len(matches) > 50:
+        print(f"... and {len(matches) - 50} more. Use viewer for full list.")
+
+
+def run_watch_mode(args):
+    while True:
+        try:
+            print(f"\n{datetime.now().strftime('%Y-%m-%d %H:%M:%S')} - Starting scrape...")
+            asyncio.run(run_single_scrape(args))
+            print(f"Scrape complete. Next run in {args.interval} seconds...")
+            time.sleep(args.interval)
+        except KeyboardInterrupt:
+            print("\n\nWatch mode stopped.")
+            break
+        except Exception as e:
+            print(f"Error in watch mode: {e}")
+            print(f"Retrying in {args.interval} seconds...")
+            time.sleep(args.interval)
+
+
+async def run_single_scrape(args):
+    global circuit_breaker
+    circuit_breaker = CircuitBreaker(failure_threshold=3, timeout=120)
     
     set_location_filter(args.location, args.remote_only)
     
@@ -859,7 +1266,150 @@ async def main():
         for name, url in DEFAULT_COMPANIES.items()
         if not args.companies or name.lower() in [c.lower() for c in args.companies]
     ]
+    
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(headless=True)
+        context = await browser.new_context(
+            user_agent=random.choice(USER_AGENTS),
+            viewport={"width": 1920, "height": 1080},
+            locale="en-US"
+        )
+        page = await context.new_page()
+        
+        tasks = [scrape_company(page, comp["name"], comp["careers_url"]) for comp in companies_to_scrape]
+        
+        results = []
+        for coro in asyncio.as_completed(tasks):
+            result = await coro
+            results.append(result)
+        
+        await browser.close()
+    
+    all_jobs_by_company = defaultdict(list)
+    for result in results:
+        if isinstance(result, tuple):
+            company_name, jobs = result
+            all_jobs_by_company[company_name].extend(jobs)
+    
+    all_filtered = defaultdict(list)
+    for company, jobs in all_jobs_by_company.items():
+        filtered = filter_jobs(jobs, include_intern=args.include_interns)
+        if filtered:
+            all_filtered[company] = filtered[:50]
+    
+    total_jobs = sum(len(jobs) for jobs in all_jobs_by_company.values())
+    total_filtered = sum(len(jobs) for jobs in all_filtered.values() if isinstance(jobs, list))
+    sources = defaultdict(int)
+    for jobs in all_jobs_by_company.values():
+        for job in jobs:
+            sources[job.get("source", "unknown")] += 1
+    
+    output_data = {
+        "summary": {
+            "total_jobs": total_jobs,
+            "total_filtered": total_filtered,
+            "companies_scraped": len(all_jobs_by_company),
+            "companies_with_jobs": sum(1 for jobs in all_jobs_by_company.values() if jobs),
+            "companies_with_filtered_jobs": sum(1 for jobs in all_filtered.values() if isinstance(jobs, list) and jobs),
+            "filters": {
+                "location": args.location if not args.remote_only else ["Remote only"],
+                "remote_only": args.remote_only,
+                "include_interns": args.include_interns,
+            },
+            "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
+            "sources": dict(sources)
+        },
+        "companies": {}
+    }
+    
+    for company in sorted(all_jobs_by_company.keys()):
+        jobs = all_jobs_by_company[company]
+        filtered = all_filtered.get(company, [])
+        output_data["companies"][company] = {
+            "count": len(jobs),
+            "ai_ml_count": len(filtered),
+            "jobs": [format_job_for_yaml(job) for job in filtered]
+        }
+    
+    save_previous_results(output_data)
+    
+    os.makedirs(os.path.dirname(args.output) or "data", exist_ok=True)
+    with open(args.output, "w", encoding="utf-8") as f:
+        yaml.dump(output_data, f, default_flow_style=False, sort_keys=False, width=120, allow_unicode=True)
+    
+    json_output = args.output.replace(".yaml", ".json").replace(".yml", ".json")
+    with open(json_output, "w") as f:
+        json.dump(output_data, f, indent=2)
+    
+    print(f"  Total: {total_jobs} jobs | Filtered: {total_filtered} jobs")
+    print(f"  Results saved to: {args.output}")
 
+
+async def main():
+    args = parse_args()
+    
+    if args.search:
+        search_results_file(args.search)
+        return
+    
+    print("\n" + "="*95)
+    print("Bay Area AI/Tech Hiring Scraper")
+    print("="*95)
+    
+    print(f"\nFilters:")
+    print(f"  Location: {args.location if not args.remote_only else 'Remote only'}")
+    print(f"  Include interns: {args.include_interns}")
+    print(f"  Min level: {args.min_level}")
+    print(f"  Dry run: {args.dry_run}")
+    print(f"  Incremental: {args.incremental}")
+    print(f"  Watch mode: {args.watch} (interval: {args.interval}s)")
+    
+    if args.watch:
+        print(f"\nStarting watch mode - will rescrape every {args.interval} seconds")
+        print("Press Ctrl+C to stop\n")
+        run_watch_mode(args)
+        return
+    
+    set_location_filter(args.location, args.remote_only)
+    
+    previous = load_previous_results() if args.incremental else {}
+    
+    companies_to_scrape = [
+        {"name": name, "careers_url": url}
+        for name, url in DEFAULT_COMPANIES.items()
+        if not args.companies or name.lower() in [c.lower() for c in args.companies]
+    ]
+    
+    if args.incremental and previous:
+        zero_job_companies = {
+            name.lower(): name 
+            for name, info in previous.get("companies", {}).items()
+            if info.get("count", 0) == 0
+        }
+        companies_to_scrape = [
+            c for c in companies_to_scrape 
+            if c["name"].lower() in zero_job_companies
+        ]
+        print(f"\nIncremental mode: scraping {len(companies_to_scrape)} companies with 0 jobs")
+    
+    if args.dry_run:
+        print("\nDry run - testing API connections only")
+        test_results = []
+        for comp in tqdm(companies_to_scrape[:5], desc="Testing APIs"):
+            company_key = get_company_key(comp["name"])
+            jobs, api_name = try_all_apis(company_key)
+            test_results.append({
+                "company": comp["name"],
+                "api": api_name or "none",
+                "jobs_found": len(jobs)
+            })
+        print("\nAPI Test Results:")
+        for r in test_results:
+            print(f"  {r['company']}: {r['api']} - {r['jobs_found']} jobs")
+        return
+    
+    print(f"\nScraping {len(companies_to_scrape)} companies...")
+    
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True)
         context = await browser.new_context(
@@ -870,7 +1420,16 @@ async def main():
         page = await context.new_page()
 
         tasks = [scrape_company(page, comp["name"], comp["careers_url"]) for comp in companies_to_scrape]
-        results = await asyncio.gather(*tasks, return_exceptions=True)
+        
+        with tqdm(total=len(tasks), desc="Scraping", unit="company") as pbar:
+            results = []
+            for coro in asyncio.as_completed(tasks):
+                result = await coro
+                results.append(result)
+                pbar.update(1)
+                if isinstance(result, tuple):
+                    company_name, jobs = result
+                    print(f"  → {company_name}: {len(jobs)} jobs")
 
         await browser.close()
 
@@ -880,7 +1439,6 @@ async def main():
             company_name, jobs = result
             all_jobs_by_company[company_name].extend(jobs)
 
-    # Apply filters
     all_filtered = defaultdict(list)
     for company, jobs in all_jobs_by_company.items():
         filtered = filter_jobs(jobs, include_intern=args.include_interns)
@@ -927,6 +1485,8 @@ async def main():
         if len(filtered) > 50:
             output_data["companies"][company]["truncated"] = True
             output_data["companies"][company]["total_available"] = len(filtered)
+
+    save_previous_results(output_data)
 
     os.makedirs(os.path.dirname(args.output) or "data", exist_ok=True)
     with open(args.output, "w", encoding="utf-8") as f:
