@@ -1,7 +1,7 @@
 summary:
-  total_hiring_companies: 8
-  total_jobs_found: 316
-  generated_at: 2026-04-09 11:17
+  total_hiring_companies: 9
+  total_jobs_found: 288
+  generated_at: 2026-04-09 19:46
 companies:
   Amazon AI:
     job_count: 17
@@ -24,12 +24,6 @@ companies:
       description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
       salary_range: $300,000 - $350,000+
       source: company
-    - job_title: Sr. Machine Learning Engineer, Special Projects
-      location: Bay Area / Remote
-      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
-      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
-      salary_range: $300,000 - $350,000+
-      source: company
     - job_title: Machine Learning Engineer, Ad Response Prediction
       location: Bay Area / Remote
       job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
@@ -37,6 +31,12 @@ companies:
       salary_range: $300,000 - $350,000+
       source: company
     - job_title: Knowledge of machine learning model architecture and inference
+      location: Bay Area / Remote
+      job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+      description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Sr. Machine Learning Engineer, Special Projects
       location: Bay Area / Remote
       job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
       description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
@@ -60,13 +60,13 @@ companies:
       description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
       salary_range: $300,000 - $350,000+
       source: company
-    - job_title: Machine Learning Engineer II, Special Projects
+    - job_title: Machine Learning Engineer, AWS Applied AI Solution
       location: Bay Area / Remote
       job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
       description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
       salary_range: $300,000 - $350,000+
       source: company
-    - job_title: Machine Learning Engineer, AWS Applied AI Solution
+    - job_title: Machine Learning Engineer II, Special Projects
       location: Bay Area / Remote
       job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
       description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
@@ -124,8 +124,32 @@ companies:
       salary_range: $300,000 - $350,000+
       source: company
   Apple AI:
-    job_count: 52
+    job_count: 16
     jobs:
+    - job_title: Machine Learning Engineer
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Machine Learning Engineer 200655299-0836
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 299-083
+      source: company
+    - job_title: Machine Learning Engineer
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Machine Learning Engineer 200655299-3543
+      location: Bay Area / Remote
+      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+      salary_range: 299-354
+      source: company
     - job_title: Senior Software Engineer, SDLC Analytics
       location: Bay Area / Remote
       job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
@@ -136,7 +160,7 @@ companies:
       location: Bay Area / Remote
       job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
       description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
+      salary_range: 958-083
       source: company
     - job_title: Senior Software Engineer, Apple Services Engineering - Commerce
       location: Bay Area / Remote
@@ -148,7 +172,7 @@ companies:
       location: Bay Area / Remote
       job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
       description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
+      salary_range: 755-083
       source: company
     - job_title: Senior Engineering Manager, Apple Data Platform
       location: Bay Area / Remote
@@ -160,13 +184,13 @@ companies:
       location: Bay Area / Remote
       job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
       description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
+      salary_range: 390-083
       source: company
     - job_title: Backend Software Engineer (Golang)
       location: Bay Area / Remote
       job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
       description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
+      salary_range: ''
       source: company
     - job_title: Backend Software Engineer (Golang) 200656749-0157
       location: Bay Area / Remote
@@ -178,7 +202,7 @@ companies:
       location: Bay Area / Remote
       job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
       description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
+      salary_range: ''
       source: company
     - job_title: Backend Software Engineer (Golang) 200656749-3543
       location: Bay Area / Remote
@@ -186,397 +210,139 @@ companies:
       description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
       salary_range: 749-354
       source: company
-    - job_title: "Server-Side Software Engineer \u2013 ASE Enterprise"
+    - job_title: Server-Side Software Engineer – ASE Enterprise
       location: Bay Area / Remote
       job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
       description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
+      salary_range: ''
       source: company
-    - job_title: "Server-Side Software Engineer \u2013 ASE Enterprise 200656381-3337"
+    - job_title: Server-Side Software Engineer – ASE Enterprise 200656381-3337
       location: Bay Area / Remote
       job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
       description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
       salary_range: 381-333
       source: company
-    - job_title: Senior Software Engineer, SDLC Analytics
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200650958-0836/senior-software-engineer-sdlc-analytics?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Facilities Chief Engineer, Data Center Operations
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200642894-1902/facilities-chief-engineer-data-center-operations?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: Senior Software Engineer, Apple Services Engineering - Commerce
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656755-0836/senior-software-engineer-apple-services-engineering-commerce?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: ASO Global Training Program Manager
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656754-0157/aso-global-training-program-manager?team=CUST
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $400,000+
-      source: company
-    - job_title: Senior Engineering Manager, Apple Data Platform
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656390-0836/senior-engineering-manager-apple-data-platform?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Associate Creative Director, Experience Design
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200626822-3956/associate-creative-director-experience-design?team=MKTG
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Backend Software Engineer (Golang)
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656749-0157/backend-software-engineer-golang?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: Backend Software Engineer (Golang)
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656749-3543/backend-software-engineer-golang?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: "Server-Side Software Engineer \u2013 ASE Enterprise"
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656381-3337/server-side-software-engineer-ase-enterprise?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: Software Image Quality Engineer - Creativity Apps
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200645394-0836/software-image-quality-engineer-creativity-apps?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: Senior Art Director
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200627399-3401/senior-art-director?team=MKTG
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Engineering Program Manager, Siri
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656788-0836/engineering-program-manager-siri?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Software OS Developer Engineer
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656765-0836/software-os-developer-engineer?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: SoC Power Flow Methodology Engineer
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200645463-0157/soc-power-flow-methodology-engineer?team=HRDWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: SoC Power Flow Methodology Engineer
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200645463-0505/soc-power-flow-methodology-engineer?team=HRDWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: SoC Power Flow Methodology Engineer
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200645463-0836/soc-power-flow-methodology-engineer?team=HRDWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: Senior Software Engineer, SDLC Analytics
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200650958-0836/senior-software-engineer-sdlc-analytics?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Facilities Chief Engineer, Data Center Operations
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200642894-1902/facilities-chief-engineer-data-center-operations?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: Senior Software Engineer, Apple Services Engineering - Commerce
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656755-0836/senior-software-engineer-apple-services-engineering-commerce?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: ASO Global Training Program Manager
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656754-0157/aso-global-training-program-manager?team=CUST
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $400,000+
-      source: company
-    - job_title: Senior Engineering Manager, Apple Data Platform
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656390-0836/senior-engineering-manager-apple-data-platform?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Associate Creative Director, Experience Design
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200626822-3956/associate-creative-director-experience-design?team=MKTG
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Backend Software Engineer (Golang)
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656749-0157/backend-software-engineer-golang?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: Backend Software Engineer (Golang)
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656749-3543/backend-software-engineer-golang?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: "Server-Side Software Engineer \u2013 ASE Enterprise"
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656381-3337/server-side-software-engineer-ase-enterprise?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: Software Image Quality Engineer - Creativity Apps
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200645394-0836/software-image-quality-engineer-creativity-apps?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: Senior Art Director
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200627399-3401/senior-art-director?team=MKTG
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Engineering Program Manager, Siri
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656788-0836/engineering-program-manager-siri?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Software OS Developer Engineer
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200656765-0836/software-os-developer-engineer?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: SoC Power Flow Methodology Engineer
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200645463-0157/soc-power-flow-methodology-engineer?team=HRDWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: SoC Power Flow Methodology Engineer
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200645463-0505/soc-power-flow-methodology-engineer?team=HRDWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: SoC Power Flow Methodology Engineer
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200645463-0836/soc-power-flow-methodology-engineer?team=HRDWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: Apple Leadership
-      location: Bay Area / Remote
-      job_url: https://www.apple.com/leadership/
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: ShareSenior Software Engineer, SDLC Analytics 200650958-0836
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: ShareFacilities Chief Engineer, Data Center Operations 200642894-1902
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: 894-190
-      source: company
-    - job_title: ShareSenior Software Engineer, Apple Services Engineering - Commerce 200656755-0836
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: ShareASO Global Training Program Manager 200656754-0157
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $400,000+
-      source: company
-    - job_title: ShareSenior Engineering Manager, Apple Data Platform 200656390-0836
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: ShareAssociate Creative Director, Experience Design 200626822-3956
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Senior Software Engineer, SDLC AnalyticsSoftware and ServicesApr 09, 2026LocationCupertinoActions
-      location: Bay Area / Remote
-      job_url: https://jobs.apple.com/en-us/details/200650958-0836/senior-software-engineer-sdlc-analytics?team=SFTWR
-      description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-      salary_range: $300,000 - $350,000+
-      source: company
   Google DeepMind:
-    job_count: 23
+    job_count: 20
     jobs:
     - job_title: window["_F_toggles_default_HiringCportalFrontendUi"] = [0x3d380000, 0xf9adff, 0x2002166, ];
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
-      salary_range: $150,000 - $220,000
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: ''
       source: company
     - job_title: var _F_cssRowKey = 'boq-hiring.HiringCportalFrontendUi.f2OXrstgGD8.L.W.O';var _F_combinedSignature = 'AIJKeT4BXj1w1vijsv4LvKlXVyyN7Sd78Q';function _DumpException(e) {throw e;}
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $350,000+
       source: company
     - job_title: AI/ML Senior Software Engineer, Data Optimization and Platform
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $400,000+
       source: company
     - job_title: AI/ML Engineer, National Security, Google Public Sector
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $350,000+
       source: company
     - job_title: 6 years of experience building machine learning solutions and working with technical customers.
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $350,000+
       source: company
     - job_title: Experience with frameworks for deep learning (e.g., Tensorflow, Jax, PyTorch, Ray, etc.), AI accelerators (e.g., TPUs, GPUs), model architectures (e.g., encoders, decoders, transformers), and using machine learning APIs.
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Software Engineer III, AI/ML, Google Workspace
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $350,000+
       source: company
     - job_title: Experience with core GenAI concepts (LLM, Multi-Modal, Large Vision Models) and text, image, video, or audio generation.
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Senior Software Engineer, AI/ML, Platforms and Devices
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $300,000 - $400,000+
       source: company
     - job_title: Software Engineer AI/ML Networking
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $350,000+
       source: company
     - job_title: Experience with core GenAI concepts (e.g., LLM, Multi-Modal) and with text, image, or audio generation.
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $350,000+
       source: company
     - job_title: Experience in machine learning or artificial intelligence.
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $350,000+
       source: company
     - job_title: Staff Software Engineer, Generative AI, Core ML
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $400,000+
       source: company
     - job_title: 2 years of experience with GenAI techniques (e.g., Large Language Models (LLMs), Multi-Modal, Large Vision Models) or with GenAI-related concepts (language modeling, computer vision).
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $350,000+
       source: company
     - job_title: Experience in Reinforcement Learning (RLHF, RLAIF) and LLM post-training techniques (SFT, DPO, PPO).
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $350,000+
       source: company
-    - job_title: Senior Software Engineer, ML Performance Infrastructure
+    - job_title: 1 year of experience with state of the art GenAI techniques (e.g., LLMs, Multi-Modal, Large Vision Models) or with GenAI-related concepts (language modeling, computer vision).
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Experience with core GenAI concepts (LLM, Multi-Modal, Large Vision Models) and experience with text, image, video, or audio generation.
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Senior Software Engineer, AI/ML GenAI, Core
+      location: Bay Area / Remote
+      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $400,000+
       source: company
-    - job_title: 5 years of experience in the machine learning field.
+    - job_title: 1 year of experience with state of the art GenAI techniques (e.g., LLMs, Multi-Modal, Large Vision Models) or with GenAI-related concepts (language modeling, computer vision).
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $350,000+
       source: company
-    - job_title: Technical Solutions Engineer, Artificial Intelligence/Machine Learning
+    - job_title: Software Engineer III, AI/ML, Core
       location: Bay Area / Remote
       job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: 5 years of experience in a technical role such as Technical Support, Software Engineering, or Solutions Engineering.
-      location: Bay Area / Remote
-      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
-      salary_range: $150,000 - $220,000
-      source: company
-    - job_title: Experience with Artificial Intelligence (AI) concepts and Machine Learning (ML) techniques.
-      location: Bay Area / Remote
-      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Software Engineer, Adversarial ML, Red Team
-      location: Bay Area / Remote
-      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: 1 year of experience with machine learning algorithms, architecture or infrastructure.
-      location: Bay Area / Remote
-      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Senior Software Engineering Manager, Content Safety
-      location: Bay Area / Remote
-      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: Software Engineer III, AI/ML, YouTube Ads, User Experiences
-      location: Bay Area / Remote
-      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
-      salary_range: $300,000 - $350,000+
-      source: company
-    - job_title: '1 year of experience with one or more of the following: reinforcement learning (e.g., sequential decision making), ML infrastructure, LLM fine tuning, or specialization in another ML field.'
-      location: Bay Area / Remote
-      job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-      description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+      description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
       salary_range: $300,000 - $350,000+
       source: company
   Meta:
@@ -703,7 +469,7 @@ companies:
       location: Bay Area / Remote
       job_url: https://www.nvidia.com/en-us/industries/aec/
       description_snippet: Page Not Found
-      salary_range: $150,000 - $220,000
+      salary_range: ''
       source: company
     - job_title: Artificial Intelligence Computing Leadership from NVIDIA
       location: Bay Area / Remote
@@ -739,12 +505,69 @@ companies:
       location: Bay Area / Remote
       job_url: https://www.nvidia.com/en-us/industries/aec/
       description_snippet: Page Not Found
-      salary_range: $150,000 - $220,000
+      salary_range: ''
       source: company
     - job_title: Artificial Intelligence Computing Leadership from NVIDIA
       location: Bay Area / Remote
       job_url: https://www.nvidia.com/en-us/
       description_snippet: Page Not Found
+      salary_range: $300,000 - $350,000+
+      source: company
+  OpenAI:
+    job_count: 9
+    jobs:
+    - job_title: Research Scientist
+      location: Bay Area / Remote
+      job_url: https://openai.com/careers
+      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Research Engineer
+      location: Bay Area / Remote
+      job_url: https://openai.com/careers
+      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Research Engineer, Codex
+      location: Bay Area / Remote
+      job_url: https://openai.com/careers
+      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Research Engineer, Frontier Evals & Environments
+      location: Bay Area / Remote
+      job_url: https://openai.com/careers
+      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Research Scientist
+      location: Bay Area / Remote
+      job_url: https://openai.com/careers
+      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Research EngineerResearchSan Francisco
+      location: Bay Area / Remote
+      job_url: https://openai.com/careers/research-engineer-san-francisco/
+      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Research Engineer, CodexResearchSan Francisco
+      location: Bay Area / Remote
+      job_url: https://openai.com/careers/research-engineer-codex-san-francisco/
+      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Research Engineer, Frontier Evals & EnvironmentsResearchSan Francisco
+      location: Bay Area / Remote
+      job_url: https://openai.com/careers/research-engineer-frontier-evals-and-environments-san-francisco/
+      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
+      salary_range: $300,000 - $350,000+
+      source: company
+    - job_title: Research ScientistResearchSan Francisco
+      location: Bay Area / Remote
+      job_url: https://openai.com/careers/research-scientist-san-francisco/
+      description_snippet: Developing safe and beneficial AI systems requires people from a wide range of disciplines and backgrounds. We’re always looking for curious minds to join our team.
       salary_range: $300,000 - $350,000+
       source: company
   Perplexity AI:
@@ -868,7 +691,7 @@ companies:
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Backend Software Engineer - Search, Crawler Team
-      salary_range: $150,000 - $220,000
+      salary_range: ''
       source: company
     - job_title: Internship - Machine Learning Research Engineer
       location: Bay Area / Remote
@@ -880,7 +703,7 @@ companies:
       location: Bay Area / Remote
       job_url: https://www.perplexity.ai/hub/careers
       description_snippet: Internship - Search Backend Infra Engineer
-      salary_range: $150,000 - $220,000
+      salary_range: ''
       source: company
     - job_title: Internship - Search Machine Learning Engineer
       location: Bay Area / Remote
@@ -919,7 +742,7 @@ companies:
       salary_range: $300,000 - $350,000+
       source: company
   Scale AI:
-    job_count: 167
+    job_count: 169
     jobs:
     - job_title: powers the most advanced LLMs, generative models, and computer vision models with high-quality data. We then apply our experience partnering with leading AI companies building these models to help more organizations customize and
       location: Bay Area / Remote
@@ -927,13 +750,13 @@ companies:
       description_snippet: Our products for RLHF, image annotation, semantic segmentation, 3D point cloud annotation, and LiDAR and RADAR annotation are trusted by industry leaders and deliver world-class accuracy.
       salary_range: $300,000 - $400,000+
       source: company
-    - job_title: "Senior Software Engineer,  Full-Stack \u2013 Scale GP"
+    - job_title: Senior Software Engineer,  Full-Stack – Scale GP
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
       salary_range: $300,000 - $400,000+
       source: company
-    - job_title: "Senior Software Engineer,  Full-Stack \u2013 Scale GP"
+    - job_title: Senior Software Engineer,  Full-Stack – Scale GP
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
@@ -1107,13 +930,13 @@ companies:
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
       salary_range: $300,000 - $400,000+
       source: company
-    - job_title: "Senior Software Engineer, Backend \u2014 Frontier Data"
+    - job_title: Senior Software Engineer, Backend — Frontier Data
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
       salary_range: $300,000 - $400,000+
       source: company
-    - job_title: "Senior Software Engineer, Backend \u2014 Frontier Data"
+    - job_title: Senior Software Engineer, Backend — Frontier Data
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
@@ -1480,6 +1303,24 @@ companies:
       salary_range: $300,000 - $400,000+
       source: company
     - job_title: Mission Software Engineering Manager, Public Sector
+      location: Bay Area / Remote
+      job_url: https://scale.com/careers
+      description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+      salary_range: $300,000 - $400,000+
+      source: company
+    - job_title: Product Manager, Data Engine
+      location: Bay Area / Remote
+      job_url: https://scale.com/careers
+      description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+      salary_range: $300,000 - $400,000+
+      source: company
+    - job_title: Product Manager, Data Engine
+      location: Bay Area / Remote
+      job_url: https://scale.com/careers
+      description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
+      salary_range: $300,000 - $400,000+
+      source: company
+    - job_title: Product Manager, Data Engine
       location: Bay Area / Remote
       job_url: https://scale.com/careers
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
@@ -1887,12 +1728,6 @@ companies:
       description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
       salary_range: $300,000 - $350,000+
       source: company
-    - job_title: Senior Machine Learning Engineer, Computer Vision - Robotics
-      location: Bay Area / Remote
-      job_url: https://scale.com/careers
-      description_snippet: Join Scale and power reliable AI systems. We're hiring engineers, researchers, and operators.
-      salary_range: $300,000 - $400,000+
-      source: company
     - job_title: Software Engineer, Robotics
       location: Bay Area / Remote
       job_url: https://scale.com/careers
@@ -1945,13 +1780,6 @@ high_paying_jobs:
   salary_range: $300,000 - $350,000+
   source: company
   company: Amazon AI
-- job_title: Sr. Machine Learning Engineer, Special Projects
-  location: Bay Area / Remote
-  job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
-  description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Amazon AI
 - job_title: Machine Learning Engineer, Ad Response Prediction
   location: Bay Area / Remote
   job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
@@ -1960,6 +1788,13 @@ high_paying_jobs:
   source: company
   company: Amazon AI
 - job_title: Knowledge of machine learning model architecture and inference
+  location: Bay Area / Remote
+  job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
+  description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Amazon AI
+- job_title: Sr. Machine Learning Engineer, Special Projects
   location: Bay Area / Remote
   job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
   description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
@@ -1987,14 +1822,14 @@ high_paying_jobs:
   salary_range: $300,000 - $350,000+
   source: company
   company: Amazon AI
-- job_title: Machine Learning Engineer II, Special Projects
+- job_title: Machine Learning Engineer, AWS Applied AI Solution
   location: Bay Area / Remote
   job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
   description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
   salary_range: $300,000 - $350,000+
   source: company
   company: Amazon AI
-- job_title: Machine Learning Engineer, AWS Applied AI Solution
+- job_title: Machine Learning Engineer II, Special Projects
   location: Bay Area / Remote
   job_url: https://www.amazon.jobs/en/search?base_query=Machine+Learning&city=Seattle
   description_snippet: Explore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.
@@ -2057,14 +1892,21 @@ high_paying_jobs:
   salary_range: $300,000 - $350,000+
   source: company
   company: Anthropic
-- job_title: Senior Software Engineer, SDLC Analytics
+- job_title: Machine Learning Engineer
   location: Bay Area / Remote
   job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
   description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
   salary_range: $300,000 - $350,000+
   source: company
   company: Apple AI
-- job_title: Senior Software Engineer, SDLC Analytics 200650958-0836
+- job_title: Machine Learning Engineer
+  location: Bay Area / Remote
+  job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
+  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Apple AI
+- job_title: Senior Software Engineer, SDLC Analytics
   location: Bay Area / Remote
   job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
   description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
@@ -2078,170 +1920,9 @@ high_paying_jobs:
   salary_range: $300,000 - $350,000+
   source: company
   company: Apple AI
-- job_title: Senior Software Engineer, Apple Services Engineering - Commerce 200656755-0836
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
 - job_title: Senior Engineering Manager, Apple Data Platform
   location: Bay Area / Remote
   job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Senior Engineering Manager, Apple Data Platform 200656390-0836
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Senior Software Engineer, SDLC Analytics
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200650958-0836/senior-software-engineer-sdlc-analytics?team=SFTWR
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Senior Software Engineer, Apple Services Engineering - Commerce
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200656755-0836/senior-software-engineer-apple-services-engineering-commerce?team=SFTWR
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: ASO Global Training Program Manager
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200656754-0157/aso-global-training-program-manager?team=CUST
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $400,000+
-  source: company
-  company: Apple AI
-- job_title: Senior Engineering Manager, Apple Data Platform
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200656390-0836/senior-engineering-manager-apple-data-platform?team=SFTWR
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Associate Creative Director, Experience Design
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200626822-3956/associate-creative-director-experience-design?team=MKTG
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Senior Art Director
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200627399-3401/senior-art-director?team=MKTG
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Engineering Program Manager, Siri
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200656788-0836/engineering-program-manager-siri?team=SFTWR
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Senior Software Engineer, SDLC Analytics
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200650958-0836/senior-software-engineer-sdlc-analytics?team=SFTWR
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Senior Software Engineer, Apple Services Engineering - Commerce
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200656755-0836/senior-software-engineer-apple-services-engineering-commerce?team=SFTWR
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: ASO Global Training Program Manager
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200656754-0157/aso-global-training-program-manager?team=CUST
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $400,000+
-  source: company
-  company: Apple AI
-- job_title: Senior Engineering Manager, Apple Data Platform
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200656390-0836/senior-engineering-manager-apple-data-platform?team=SFTWR
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Associate Creative Director, Experience Design
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200626822-3956/associate-creative-director-experience-design?team=MKTG
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Senior Art Director
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200627399-3401/senior-art-director?team=MKTG
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Engineering Program Manager, Siri
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200656788-0836/engineering-program-manager-siri?team=SFTWR
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Apple Leadership
-  location: Bay Area / Remote
-  job_url: https://www.apple.com/leadership/
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: ShareSenior Software Engineer, SDLC Analytics 200650958-0836
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: ShareSenior Software Engineer, Apple Services Engineering - Commerce 200656755-0836
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: ShareASO Global Training Program Manager 200656754-0157
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $400,000+
-  source: company
-  company: Apple AI
-- job_title: ShareSenior Engineering Manager, Apple Data Platform 200656390-0836
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: ShareAssociate Creative Director, Experience Design 200626822-3956
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/us/search?search=AI+Machine+Learning&team=Software
-  description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
-  salary_range: $300,000 - $350,000+
-  source: company
-  company: Apple AI
-- job_title: Senior Software Engineer, SDLC AnalyticsSoftware and ServicesApr 09, 2026LocationCupertinoActions
-  location: Bay Area / Remote
-  job_url: https://jobs.apple.com/en-us/details/200650958-0836/senior-software-engineer-sdlc-analytics?team=SFTWR
   description_snippet: Explore all United States jobs at Apple. Create a profile and apply today.
   salary_range: $300,000 - $350,000+
   source: company
@@ -2249,28 +1930,182 @@ high_paying_jobs:
 - job_title: var _F_cssRowKey = 'boq-hiring.HiringCportalFrontendUi.f2OXrstgGD8.L.W.O';var _F_combinedSignature = 'AIJKeT4BXj1w1vijsv4LvKlXVyyN7Sd78Q';function _DumpException(e) {throw e;}
   location: Bay Area / Remote
   job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-  description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
   salary_range: $300,000 - $350,000+
   source: company
   company: Google DeepMind
 - job_title: AI/ML Senior Software Engineer, Data Optimization and Platform
   location: Bay Area / Remote
   job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-  description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
   salary_range: $300,000 - $400,000+
   source: company
   company: Google DeepMind
 - job_title: AI/ML Engineer, National Security, Google Public Sector
   location: Bay Area / Remote
   job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-  description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
   salary_range: $300,000 - $350,000+
   source: company
   company: Google DeepMind
 - job_title: 6 years of experience building machine learning solutions and working with technical customers.
   location: Bay Area / Remote
   job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
-  description_snippet: "Find your next job at Google \u2014 Careers at Google. Search by location, role, skills, and more."
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
   salary_range: $300,000 - $350,000+
   source: company
   company: Google DeepMind
+- job_title: Experience with frameworks for deep learning (e.g., Tensorflow, Jax, PyTorch, Ray, etc.), AI accelerators (e.g., TPUs, GPUs), model architectures (e.g., encoders, decoders, transformers), and using machine learning APIs.
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Software Engineer III, AI/ML, Google Workspace
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Experience with core GenAI concepts (LLM, Multi-Modal, Large Vision Models) and text, image, video, or audio generation.
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Senior Software Engineer, AI/ML, Platforms and Devices
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $400,000+
+  source: company
+  company: Google DeepMind
+- job_title: Software Engineer AI/ML Networking
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Experience with core GenAI concepts (e.g., LLM, Multi-Modal) and with text, image, or audio generation.
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Experience in machine learning or artificial intelligence.
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Staff Software Engineer, Generative AI, Core ML
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $400,000+
+  source: company
+  company: Google DeepMind
+- job_title: 2 years of experience with GenAI techniques (e.g., Large Language Models (LLMs), Multi-Modal, Large Vision Models) or with GenAI-related concepts (language modeling, computer vision).
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Experience in Reinforcement Learning (RLHF, RLAIF) and LLM post-training techniques (SFT, DPO, PPO).
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: 1 year of experience with state of the art GenAI techniques (e.g., LLMs, Multi-Modal, Large Vision Models) or with GenAI-related concepts (language modeling, computer vision).
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Experience with core GenAI concepts (LLM, Multi-Modal, Large Vision Models) and experience with text, image, video, or audio generation.
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Senior Software Engineer, AI/ML GenAI, Core
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $400,000+
+  source: company
+  company: Google DeepMind
+- job_title: 1 year of experience with state of the art GenAI techniques (e.g., LLMs, Multi-Modal, Large Vision Models) or with GenAI-related concepts (language modeling, computer vision).
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Software Engineer III, AI/ML, Core
+  location: Bay Area / Remote
+  job_url: https://careers.google.com/jobs/results/?distance=50&hl=en&jlo=LOC&lc=San+Francisco&q=AI%2C+ML
+  description_snippet: Find your next job at Google — Careers at Google. Search by location, role, skills, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Google DeepMind
+- job_title: Software Engineering
+  location: Bay Area / Remote
+  job_url: https://www.metacareers.com/jobs/?teams[0]=Engineering&locations[0]=Menlo+Park
+  description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Meta
+- job_title: Software Engineering
+  location: Bay Area / Remote
+  job_url: https://www.metacareers.com/jobs/?teams[0]=Engineering&locations[0]=Menlo+Park
+  description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Meta
+- job_title: Software Engineering
+  location: Bay Area / Remote
+  job_url: https://www.metacareers.com/jobs/?teams[0]=Engineering&locations[0]=Menlo+Park
+  description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Meta
+- job_title: Software Engineering
+  location: Bay Area / Remote
+  job_url: https://www.metacareers.com/jobs/?teams[0]=Engineering&locations[0]=Menlo+Park
+  description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Meta
+- job_title: Software Engineering
+  location: Bay Area / Remote
+  job_url: https://www.metacareers.com/teams/technology/software-engineering
+  description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Meta
+- job_title: Software Engineering
+  location: Bay Area / Remote
+  job_url: https://www.metacareers.com/teams/technology/software-engineering
+  description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Meta
+- job_title: Software Engineering
+  location: Bay Area / Remote
+  job_url: https://www.metacareers.com/teams/technology/software-engineering
+  description_snippet: Search open positions at Meta across AI, engineering, research, product, design, and more.
+  salary_range: $300,000 - $350,000+
+  source: company
+  company: Meta
