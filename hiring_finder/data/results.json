@@ -1,7 +1,7 @@
 {
   "summary": {
-    "total_jobs": 10138,
-    "total_filtered": 164,
+    "total_jobs": 10163,
+    "total_filtered": 171,
     "companies_scraped": 44,
     "companies_with_jobs": 41,
     "companies_with_filtered_jobs": 20,
@@ -14,16 +14,16 @@
       "include_interns": false,
       "ai_ml_keywords": "ai engineer|ml|machine learning|llm|agent|data scientist|research|platform|sre"
     },
-    "generated_at": "2026-04-09 01:13",
+    "generated_at": "2026-04-09 20:45",
     "sources": {
-      "greenhouse_api": 9896,
-      "lever_api": 242
+      "greenhouse_api": 9922,
+      "lever_api": 241
     }
   },
   "companies": {
     "Airbnb": {
-      "count": 238,
-      "ai_ml_count": 11,
+      "count": 237,
+      "ai_ml_count": 10,
       "jobs": [
         {
           "title": "Engineering Manager, Network Infrastructure (Cloud)",
@@ -34,18 +34,6 @@
           "seniority": "mid",
           "role": [
             "infrastructure"
-          ],
-          "tags": []
-        },
-        {
-          "title": "Senior Machine Learning Engineer, Trust",
-          "location": "Remote-USA",
-          "url": "https://careers.airbnb.com/positions/7700249?gh_jid=7700249",
-          "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2",
-          "source": "greenhouse_api",
-          "seniority": "senior",
-          "role": [
-            "ml-engineer"
           ],
           "tags": []
         },
@@ -160,7 +148,7 @@
       ]
     },
     "Airtable": {
-      "count": 57,
+      "count": 56,
       "ai_ml_count": 3,
       "jobs": [
         {
@@ -202,7 +190,7 @@
       ]
     },
     "Anduril": {
-      "count": 1801,
+      "count": 1816,
       "ai_ml_count": 1,
       "jobs": [
         {
@@ -220,7 +208,7 @@
       ]
     },
     "Anthropic": {
-      "count": 421,
+      "count": 425,
       "ai_ml_count": 8,
       "jobs": [
         {
@@ -322,28 +310,28 @@
       ]
     },
     "Asana": {
-      "count": 149,
+      "count": 148,
       "ai_ml_count": 0,
       "jobs": []
     },
     "Braze": {
-      "count": 182,
+      "count": 183,
       "ai_ml_count": 0,
       "jobs": []
     },
     "Brex": {
-      "count": 252,
+      "count": 258,
       "ai_ml_count": 0,
       "jobs": []
     },
     "ClickHouse": {
-      "count": 167,
+      "count": 168,
       "ai_ml_count": 14,
       "jobs": [
         {
           "title": "Cloud Platform Engineer - Control Plane",
-          "location": "United States (remote)",
-          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5802320004",
+          "location": "Netherlands (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5802319004",
           "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
           "source": "greenhouse_api",
           "seniority": "mid",
@@ -354,8 +342,8 @@
         },
         {
           "title": "Cloud Platform Engineer - Control Plane",
-          "location": "Netherlands (remote)",
-          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5802319004",
+          "location": "United States (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5802320004",
           "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
           "source": "greenhouse_api",
           "seniority": "mid",
@@ -379,18 +367,6 @@
         },
         {
           "title": "Senior Infrastructure Engineer - Postgres",
-          "location": "United States (remote)",
-          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5706417004",
-          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
-          "source": "greenhouse_api",
-          "seniority": "senior",
-          "role": [
-            "infrastructure"
-          ],
-          "tags": []
-        },
-        {
-          "title": "Senior Infrastructure Engineer - Postgres",
           "location": "India (remote)",
           "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5717944004",
           "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
@@ -402,9 +378,9 @@
           "tags": []
         },
         {
-          "title": "Senior Software Engineer - Cloud Infrastructure",
-          "location": "United States(Remote)",
-          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5819674004",
+          "title": "Senior Infrastructure Engineer - Postgres",
+          "location": "United States (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5706417004",
           "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
           "source": "greenhouse_api",
           "seniority": "senior",
@@ -439,6 +415,18 @@
         },
         {
           "title": "Senior Software Engineer - Cloud Infrastructure",
+          "location": "London(Remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5819677004",
+          "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
+          "source": "greenhouse_api",
+          "seniority": "senior",
+          "role": [
+            "infrastructure"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Senior Software Engineer - Cloud Infrastructure",
           "location": "Amsterdam(Remote)",
           "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5819678004",
           "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
@@ -451,8 +439,8 @@
         },
         {
           "title": "Senior Software Engineer - Cloud Infrastructure",
-          "location": "London(Remote)",
-          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5819677004",
+          "location": "United States(Remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5819674004",
           "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
           "source": "greenhouse_api",
           "seniority": "senior",
@@ -475,8 +463,8 @@
         },
         {
           "title": "Senior Software Engineer (Infrastructure) - HyperDX",
-          "location": "United States (remote)",
-          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5727344004",
+          "location": "United Kingdom (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5727346004",
           "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
           "source": "greenhouse_api",
           "seniority": "senior",
@@ -499,8 +487,8 @@
         },
         {
           "title": "Senior Software Engineer (Infrastructure) - HyperDX",
-          "location": "United Kingdom (remote)",
-          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5727346004",
+          "location": "United States (remote)",
+          "url": "https://job-boards.greenhouse.io/clickhouse/jobs/5727344004",
           "description": "About ClickHouse Recognized on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over",
           "source": "greenhouse_api",
           "seniority": "senior",
@@ -512,12 +500,12 @@
       ]
     },
     "Cloudflare": {
-      "count": 505,
+      "count": 510,
       "ai_ml_count": 0,
       "jobs": []
     },
     "Coinbase": {
-      "count": 166,
+      "count": 160,
       "ai_ml_count": 6,
       "jobs": [
         {
@@ -595,7 +583,7 @@
       ]
     },
     "Databricks": {
-      "count": 590,
+      "count": 592,
       "ai_ml_count": 1,
       "jobs": [
         {
@@ -615,7 +603,7 @@
       ]
     },
     "Datadog": {
-      "count": 430,
+      "count": 434,
       "ai_ml_count": 6,
       "jobs": [
         {
@@ -668,8 +656,8 @@
         },
         {
           "title": "Staff AI Engineer - Notebooks ",
-          "location": "Portugal, Remote",
-          "url": "https://careers.datadoghq.com/detail/7627445/?gh_jid=7627445",
+          "location": "France, Remote; Germany, Remote; Ireland, Remote; Italy, Remote; Spain, Remote; Switzerland, Remote",
+          "url": "https://careers.datadoghq.com/detail/7627429/?gh_jid=7627429",
           "description": "We're looking for a Staff Software Engineer with deep experience in AI/ML to join the Notebooks team. Datadog Notebooks provide a flexible tool for ad-hoc data analysis, collaborative investigations, and technical documentation. Its fluidity makes it an ideal surface for agents a",
           "source": "greenhouse_api",
           "seniority": "senior",
@@ -680,8 +668,8 @@
         },
         {
           "title": "Staff AI Engineer - Notebooks ",
-          "location": "France, Remote; Germany, Remote; Ireland, Remote; Italy, Remote; Spain, Remote; Switzerland, Remote",
-          "url": "https://careers.datadoghq.com/detail/7627429/?gh_jid=7627429",
+          "location": "Portugal, Remote",
+          "url": "https://careers.datadoghq.com/detail/7627445/?gh_jid=7627445",
           "description": "We're looking for a Staff Software Engineer with deep experience in AI/ML to join the Notebooks team. Datadog Notebooks provide a flexible tool for ad-hoc data analysis, collaborative investigations, and technical documentation. Its fluidity makes it an ideal surface for agents a",
           "source": "greenhouse_api",
           "seniority": "senior",
@@ -693,21 +681,9 @@
       ]
     },
     "Dropbox": {
-      "count": 101,
-      "ai_ml_count": 15,
+      "count": 104,
+      "ai_ml_count": 17,
       "jobs": [
-        {
-          "title": "Atlassian Cloud Platform Engineer",
-          "location": "Remote - Mexico",
-          "url": "https://jobs.dropbox.com/listing/7626205?gh_jid=7626205",
-          "description": "Role Description Dropbox Corporate IT is looking for an Atlassian Cloud Administrator to own and evolve our Atlassian ecosystem, including Jira Cloud, C",
-          "source": "greenhouse_api",
-          "seniority": "mid",
-          "role": [
-            "infrastructure"
-          ],
-          "tags": []
-        },
         {
           "title": "Atlassian Cloud Platform Engineer",
           "location": "Remote - Poland",
@@ -721,14 +697,14 @@
           "tags": []
         },
         {
-          "title": "Data Scientist",
-          "location": "Remote - Canada: Select locations",
-          "url": "https://jobs.dropbox.com/listing/7762007?gh_jid=7762007",
-          "description": "Role Description We're looking for a <span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qovvz",
+          "title": "Atlassian Cloud Platform Engineer",
+          "location": "Remote - Mexico",
+          "url": "https://jobs.dropbox.com/listing/7626205?gh_jid=7626205",
+          "description": "Role Description Dropbox Corporate IT is looking for an Atlassian Cloud Administrator to own and evolve our Atlassian ecosystem, including Jira Cloud, C",
           "source": "greenhouse_api",
           "seniority": "mid",
           "role": [
-            "data"
+            "infrastructure"
           ],
           "tags": []
         },
@@ -748,6 +724,18 @@
           "title": "Data Scientist",
           "location": "Remote - Mexico",
           "url": "https://jobs.dropbox.com/listing/7762009?gh_jid=7762009",
+          "description": "Role Description We're looking for a <span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qovvz",
+          "source": "greenhouse_api",
+          "seniority": "mid",
+          "role": [
+            "data"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Data Scientist",
+          "location": "Remote - Canada: Select locations",
+          "url": "https://jobs.dropbox.com/listing/7762007?gh_jid=7762007",
           "description": "Role Description We're looking for a <span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qovvz",
           "source": "greenhouse_api",
           "seniority": "mid",
@@ -782,8 +770,8 @@
         },
         {
           "title": "Infrastructure Software Engineer, Telemetry",
-          "location": "Remote - Mexico",
-          "url": "https://jobs.dropbox.com/listing/7684429?gh_jid=7684429",
+          "location": "Remote - Poland",
+          "url": "https://jobs.dropbox.com/listing/7684426?gh_jid=7684426",
           "description": "Role Description <",
           "source": "greenhouse_api",
           "seniority": "mid",
@@ -794,8 +782,8 @@
         },
         {
           "title": "Infrastructure Software Engineer, Telemetry",
-          "location": "Remote - Poland",
-          "url": "https://jobs.dropbox.com/listing/7684426?gh_jid=7684426",
+          "location": "Remote - Mexico",
+          "url": "https://jobs.dropbox.com/listing/7684429?gh_jid=7684429",
           "description": "Role Description <",
           "source": "greenhouse_api",
           "seniority": "mid",
@@ -829,10 +817,22 @@
           "tags": []
         },
         {
-          "title": "Senior Data Scientist, Marketing",
+          "title": "Senior Data Scientist, AI Products",
+          "location": "Remote - US: Select locations",
+          "url": "https://jobs.dropbox.com/listing/7789386?gh_jid=7789386",
+          "description": "Role Description How many times do you get the opportunity to be on the ground floor of a big and important mission? What if you",
+          "source": "greenhouse_api",
+          "seniority": "senior",
+          "role": [
+            "data"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Senior Data Scientist, AI Products",
           "location": "Remote - Canada: Select locations",
-          "url": "https://jobs.dropbox.com/listing/7680914?gh_jid=7680914",
-          "description": "Role Description We're looking for a Senior Data Scientist to partner with Marketing, Brand, Product and Finance teams to answer key questions about the effectiveness of marketing across all our paid and owned channels. We solve challenging problems and boost busine",
+          "url": "https://jobs.dropbox.com/listing/7789389?gh_jid=7789389",
+          "description": "Role Description How many times do you get the opportunity to be on the ground floor of a big and important mission? What if you",
           "source": "greenhouse_api",
           "seniority": "senior",
           "role": [
@@ -844,6 +844,18 @@
           "title": "Senior Data Scientist, Marketing",
           "location": "Remote - US: Select locations",
           "url": "https://jobs.dropbox.com/listing/7680911?gh_jid=7680911",
+          "description": "Role Description We're looking for a Senior Data Scientist to partner with Marketing, Brand, Product and Finance teams to answer key questions about the effectiveness of marketing across all our paid and owned channels. We solve challenging problems and boost busine",
+          "source": "greenhouse_api",
+          "seniority": "senior",
+          "role": [
+            "data"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Senior Data Scientist, Marketing",
+          "location": "Remote - Canada: Select locations",
+          "url": "https://jobs.dropbox.com/listing/7680914?gh_jid=7680914",
           "description": "Role Description We're looking for a Senior Data Scientist to partner with Marketing, Brand, Product and Finance teams to answer key questions about the effectiveness of marketing across all our paid and owned channels. We solve challenging problems and boost busine",
           "source": "greenhouse_api",
           "seniority": "senior",
@@ -879,22 +891,22 @@
       ]
     },
     "Elastic": {
-      "count": 172,
+      "count": 169,
       "ai_ml_count": 0,
       "jobs": []
     },
     "Figma": {
-      "count": 156,
+      "count": 158,
       "ai_ml_count": 0,
       "jobs": []
     },
     "Fivetran": {
-      "count": 93,
+      "count": 94,
       "ai_ml_count": 0,
       "jobs": []
     },
     "GitLab": {
-      "count": 182,
+      "count": 183,
       "ai_ml_count": 10,
       "jobs": [
         {
@@ -1030,8 +1042,8 @@
       "jobs": []
     },
     "Instacart": {
-      "count": 96,
-      "ai_ml_count": 12,
+      "count": 99,
+      "ai_ml_count": 13,
       "jobs": [
         {
           "title": "Engineering Manager, Machine Learning (Caper)",
@@ -1071,8 +1083,8 @@
         },
         {
           "title": "Senior Data Scientist - Ads Auctions",
-          "location": "United States - Remote",
-          "url": "https://instacart.careers/job/?gh_jid=7762552",
+          "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+          "url": "https://instacart.careers/job/?gh_jid=7762531",
           "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
           "source": "greenhouse_api",
           "seniority": "senior",
@@ -1130,6 +1142,18 @@
           "tags": []
         },
         {
+          "title": "Senior Machine Learning Engineer, Operations Research",
+          "location": "United States - Remote",
+          "url": "https://instacart.careers/job/?gh_jid=7793089",
+          "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
+          "source": "greenhouse_api",
+          "seniority": "senior",
+          "role": [
+            "ml-engineer"
+          ],
+          "tags": []
+        },
+        {
           "title": "Senior Staff Machine Learning Engineer, Ads Quality",
           "location": "United States - Remote",
           "url": "https://instacart.careers/job/?gh_jid=6967732",
@@ -1167,8 +1191,8 @@
         },
         {
           "title": "Senior Staff Software Engineer, Data Infrastructure",
-          "location": "United States - Remote",
-          "url": "https://instacart.careers/job/?gh_jid=7766600",
+          "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+          "url": "https://instacart.careers/job/?gh_jid=7766602",
           "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food the",
           "source": "greenhouse_api",
           "seniority": "senior",
@@ -1180,12 +1204,12 @@
       ]
     },
     "Klaviyo": {
-      "count": 169,
+      "count": 172,
       "ai_ml_count": 0,
       "jobs": []
     },
     "Lyft": {
-      "count": 155,
+      "count": 151,
       "ai_ml_count": 0,
       "jobs": []
     },
@@ -1196,7 +1220,7 @@
     },
     "Mercury": {
       "count": 58,
-      "ai_ml_count": 4,
+      "ai_ml_count": 5,
       "jobs": [
         {
           "title": "Senior Data Scientist - Banking",
@@ -1246,6 +1270,21 @@
             "product"
           ],
           "tags": []
+        },
+        {
+          "title": "Senior Software Engineer - AI Engineering",
+          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+          "url": "https://job-boards.greenhouse.io/mercury/jobs/5850044004",
+          "description": "In 1600, William Gilbert published&nbsp; De Magnete \u2014the first systematic study of magnetism. He didn't just theorize; he built instruments, ran experiments, and shared what he learned so that others could go further. Three centuries later, those foundations helpe",
+          "source": "greenhouse_api",
+          "seniority": "senior",
+          "role": [
+            "general"
+          ],
+          "tags": [],
+          "tech_stack": [
+            "go"
+          ]
         }
       ]
     },
@@ -1589,12 +1628,12 @@
       "jobs": []
     },
     "New Relic": {
-      "count": 57,
+      "count": 59,
       "ai_ml_count": 0,
       "jobs": []
     },
     "Okta": {
-      "count": 369,
+      "count": 361,
       "ai_ml_count": 0,
       "jobs": []
     },
@@ -1604,8 +1643,8 @@
       "jobs": []
     },
     "Pinterest": {
-      "count": 128,
-      "ai_ml_count": 19,
+      "count": 133,
+      "ai_ml_count": 20,
       "jobs": [
         {
           "title": "Director, Machine Learning Engineering \u2013 Growth ",
@@ -1659,6 +1698,18 @@
           "title": "Manager II, Machine Learning-Content Success",
           "location": "San Francisco, CA, US; Remote, US",
           "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7528427",
+          "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
+          "source": "greenhouse_api",
+          "seniority": "mid",
+          "role": [
+            "general"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Manager II, Machine Learning Engineering",
+          "location": "San Francisco, CA, US; Remote, US",
+          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7752846",
           "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on",
           "source": "greenhouse_api",
           "seniority": "mid",
@@ -1838,7 +1889,7 @@
       ]
     },
     "Plaid": {
-      "count": 95,
+      "count": 94,
       "ai_ml_count": 6,
       "jobs": [
         {
@@ -1917,7 +1968,7 @@
       ]
     },
     "Robinhood": {
-      "count": 152,
+      "count": 149,
       "ai_ml_count": 0,
       "jobs": []
     },
@@ -1927,12 +1978,12 @@
       "jobs": []
     },
     "Scale AI": {
-      "count": 168,
+      "count": 169,
       "ai_ml_count": 0,
       "jobs": []
     },
     "SpaceX": {
-      "count": 1547,
+      "count": 1550,
       "ai_ml_count": 0,
       "jobs": []
     },
@@ -1942,7 +1993,7 @@
       "jobs": []
     },
     "Stability AI": {
-      "count": 15,
+      "count": 14,
       "ai_ml_count": 3,
       "jobs": [
         {
@@ -1990,7 +2041,7 @@
       ]
     },
     "Stripe": {
-      "count": 462,
+      "count": 457,
       "ai_ml_count": 5,
       "jobs": [
         {
@@ -2063,8 +2114,8 @@
       "jobs": []
     },
     "Twilio": {
-      "count": 137,
-      "ai_ml_count": 8,
+      "count": 139,
+      "ai_ml_count": 10,
       "jobs": [
         {
           "title": "Machine Learning Engineer",
@@ -2079,6 +2130,18 @@
           "tags": []
         },
         {
+          "title": "Principal Machine Learning & Data Engineer ",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7155492",
+          "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
+          "source": "greenhouse_api",
+          "seniority": "senior",
+          "role": [
+            "data"
+          ],
+          "tags": []
+        },
+        {
           "title": "Senior Infrastructure Engineer",
           "location": "Remote - US",
           "url": "https://job-boards.greenhouse.io/twilio/jobs/7474040",
@@ -2087,6 +2150,18 @@
           "seniority": "senior",
           "role": [
             "infrastructure"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Senior Manager, Machine Learning",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7066029",
+          "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
+          "source": "greenhouse_api",
+          "seniority": "senior",
+          "role": [
+            "general"
           ],
           "tags": []
         },
@@ -2128,8 +2203,8 @@
         },
         {
           "title": "Staff Machine Learning Engineer (L4)",
-          "location": "Remote - US",
-          "url": "https://job-boards.greenhouse.io/twilio/jobs/7716287",
+          "location": "Remote - India",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7520997",
           "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
           "source": "greenhouse_api",
           "seniority": "senior",
@@ -2140,8 +2215,8 @@
         },
         {
           "title": "Staff Machine Learning Engineer (L4)",
-          "location": "Remote - India",
-          "url": "https://job-boards.greenhouse.io/twilio/jobs/7520997",
+          "location": "Remote - US",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/7716287",
           "description": "Who we are&nbsp; At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://custo",
           "source": "greenhouse_api",
           "seniority": "senior",
@@ -2165,13 +2240,13 @@
       ]
     },
     "Vercel": {
-      "count": 79,
+      "count": 78,
       "ai_ml_count": 0,
       "jobs": []
     },
     "Webflow": {
-      "count": 47,
-      "ai_ml_count": 4,
+      "count": 50,
+      "ai_ml_count": 5,
       "jobs": [
         {
           "title": "Lead AI Engineer, Enterprise AI Operations",
@@ -2182,6 +2257,20 @@
           "seniority": "mid",
           "role": [
             "ml-engineer"
+          ],
+          "tags": [
+            "remote"
+          ]
+        },
+        {
+          "title": "Senior Infrastructure Engineer",
+          "location": "Argentina Remote",
+          "url": "https://job-boards.greenhouse.io/webflow/jobs/7293932",
+          "description": "At Webflow, we\u2019re building the world\u2019s leading AI-native Digital Experience Platform, and we\u2019re doing it as a remote-first company built on trust, transparency, and a whole lot of creativity. This work takes grit, because we move fast, without ever sacrificing craft or quality. O",
+          "source": "greenhouse_api",
+          "seniority": "senior",
+          "role": [
+            "infrastructure"
           ],
           "tags": [
             "remote"
@@ -2256,7 +2345,7 @@
       "jobs": []
     },
     "xAI": {
-      "count": 252,
+      "count": 245,
       "ai_ml_count": 0,
       "jobs": []
     }

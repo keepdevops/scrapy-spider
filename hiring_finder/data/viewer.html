@@ -48,14 +48,7 @@
         .results-header h2 { color: #60a5fa; }
         .results-header .actions { display: flex; gap: 10px; }
         
-        .companies { display: grid; gap: 15px; }
-        .company-card { background: #1e293b; border-radius: 12px; overflow: hidden; }
-        .company-header { background: #334155; padding: 15px 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: background 0.2s; }
-        .company-header:hover { background: #475569; }
-        .company-header h3 { font-size: 1.1rem; }
-        .company-header .count { background: #3b82f6; padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; }
-        .company-jobs { display: none; padding: 15px 20px; }
-        .company-jobs.expanded { display: block; }
+        .companies { display: grid; gap: 6px; }
         
         .job-card { background: #0f172a; border-radius: 6px; padding: 10px; margin-bottom: 6px; border-left: 3px solid #3b82f6; transition: transform 0.2s; }
         .job-card:hover { transform: translateX(5px); }
@@ -144,7 +137,6 @@
         <div class="results-header">
             <h2 id="resultsCount">Results</h2>
             <div class="actions">
-                <button class="secondary" onclick="expandAll()">Expand All</button>
                 <button class="success" onclick="exportCSV()">Export CSV</button>
                 <button class="success" onclick="exportJSON()">Export JSON</button>
             </div>
@@ -241,81 +233,60 @@
             let totalJobs = 0;
             let html = '';
             
-            const companies = Object.entries(data.companies)
-                .filter(([name]) => !companyFilter || name === companyFilter)
-                .filter(([name, info]) => info.jobs && info.jobs.length > 0)
-                .sort((a, b) => (b[1].ai_ml_count || b[1].count) - (a[1].ai_ml_count || a[1].count));
-            
-            for (const [company, info] of companies) {
-                const jobs = info.jobs.filter(job => {
-                    if (!job) return false;
-                    const title = (job.title || '').toLowerCase();
-                    const desc = (job.description || '').toLowerCase();
+            // Collect all jobs flat
+            let allJobsFiltered = [];
+            for (const [company, info] of Object.entries(data.companies || {})) {
+                if (companyFilter && company !== companyFilter) continue;
+                if (!info.jobs || info.jobs.length === 0) continue;
+                
+                for (const job of info.jobs) {
+                    if (!job) continue;
+                    const title = (job.job_title || '').toLowerCase();
+                    const desc = (job.description_snippet || '').toLowerCase();
                     const loc = (job.location || '').toLowerCase();
                     const searchStr = title + desc + company.toLowerCase();
                     
-                    if (searchText && !searchStr.includes(searchText)) return false;
-                    if (currentFilter && !title.includes(currentFilter)) return false;
-                    if (sourceFilter && job.source !== sourceFilter) return false;
+                    if (searchText && !searchStr.includes(searchText)) continue;
+                    if (currentFilter && !title.includes(currentFilter)) continue;
+                    if (sourceFilter && job.source !== sourceFilter) continue;
                     if (salaryFilter) {
                         const salary = job.salary_range || '';
                         const minSalary = parseInt(salaryFilter) * 1000;
                         const match = salary.match(/\$(\d{2,3})/);
-                        if (!match || parseInt(match[1]) * 1000 < minSalary) return false;
+                        if (!match || parseInt(match[1]) * 1000 < minSalary) continue;
                     }
-                    if (locationFilter && !loc.includes(locationFilter)) return false;
+                    if (locationFilter && !loc.includes(locationFilter)) continue;
                     
-                    return true;
-                });
-                
-                if (jobs.length === 0) continue;
-                totalJobs += jobs.length;
-                
-                html += `
-                    <div class="company-card">
-                        <div class="company-header" onclick="toggleCompany(this)">
-                            <h3>${company}</h3>
-                            <span class="count">${jobs.length} jobs</span>
-                        </div>
-                        <div class="company-jobs">
-                            ${jobs.map(job => `
-                                <div class="job-card">
-                                    <h4><a href="${job.job_url || '#'}" target="_blank">${job.job_title || 'N/A'}</a></h4>
-                                    ${job.salary_range ? `<div class="meta"><span class="salary">${job.salary_range}</span></div>` : ''}
-                                    <div class="meta">
-                                        <span>📍 ${job.location || 'N/A'}</span>
-                                        <span>🏢 ${company}</span>
-                                    </div>
-                                    ${job.description_snippet ? `<div class="description">${job.description_snippet.substring(0, 150)}...</div>` : ''}
-                                    <div class="footer">
-                                        <span class="source">${job.source || 'unknown'}</span>
-                                        <a href="${job.job_url || '#'}" target="_blank" class="btn">Apply →</a>
-                                    </div>
-                                </div>
-                            `).join('')}
-                        </div>
-                    </div>
-                `;
+                    allJobsFiltered.push({...job, company});
+                    totalJobs++;
+                }
             }
             
-            document.getElementById('resultsCount').textContent = `${totalJobs} jobs from ${companies.length} companies`;
+            if (totalJobs > 0) {
+                html = allJobsFiltered.map(job => `
+                    <div class="job-card">
+                        <h4><a href="${job.job_url || '#'}" target="_blank">${job.job_title || 'N/A'}</a></h4>
+                        ${job.salary_range ? `<div class="meta"><span class="salary">${job.salary_range}</span></div>` : ''}
+                        <div class="meta">
+                            <span>📍 ${job.location || 'N/A'}</span>
+                            <span>🏢 ${job.company}</span>
+                        </div>
+                        ${job.description_snippet ? `<div class="description">${job.description_snippet.substring(0, 150)}...</div>` : ''}
+                        <div class="footer">
+                            <span class="source">${job.source || 'unknown'}</span>
+                            <a href="${job.job_url || '#'}" target="_blank" class="btn">Apply →</a>
+                        </div>
+                    </div>
+                `).join('');
+            }
             
+            document.getElementById('resultsCount').textContent = `${totalJobs} jobs`;
+
             if (totalJobs === 0) {
                 html = `<div class="no-results"><h3>No matching jobs</h3><p>Try adjusting your filters.</p></div>`;
             }
             
             document.getElementById('companies').innerHTML = html;
-        }
-        
-        function toggleCompany(header) {
-            header.nextElementSibling.classList.toggle('expanded');
-        }
-        
-        function expandAll() {
-            const expanded = document.querySelector('.company-jobs.expanded') === null;
-            document.querySelectorAll('.company-jobs').forEach(el => {
-                el.classList.toggle('expanded', expanded);
-            });
         }
         
         function clearFilters() {
